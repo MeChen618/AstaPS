@@ -403,7 +403,7 @@ public final class HomePictureFrameInfoNotifyOuterClass extends com.google.proto
           pictureFrameInfoList_.makeImmutable();
           result.pictureFrameInfoList_ = pictureFrameInfoList_;
         } else {
-          result.pictureFrameInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(pictureFrameInfoListBuilder_.buildProtobufList());
+          result.pictureFrameInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(pictureFrameInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

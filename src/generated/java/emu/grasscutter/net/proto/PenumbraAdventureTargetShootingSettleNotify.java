@@ -678,7 +678,7 @@ public final class PenumbraAdventureTargetShootingSettleNotify extends com.googl
           settleInfoList_.makeImmutable();
           result.settleInfoList_ = settleInfoList_;
         } else {
-          result.settleInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(settleInfoListBuilder_.buildProtobufList());
+          result.settleInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(settleInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {

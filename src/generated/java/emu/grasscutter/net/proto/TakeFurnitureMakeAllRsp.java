@@ -691,7 +691,7 @@ public final class TakeFurnitureMakeAllRsp extends com.google.protobuf.Generated
           outputItemList_.makeImmutable();
           result.outputItemList_ = outputItemList_;
         } else {
-          result.outputItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(outputItemListBuilder_.buildProtobufList());
+          result.outputItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(outputItemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -703,7 +703,7 @@ public final class TakeFurnitureMakeAllRsp extends com.google.protobuf.Generated
           returnItemList_.makeImmutable();
           result.returnItemList_ = returnItemList_;
         } else {
-          result.returnItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(returnItemListBuilder_.buildProtobufList());
+          result.returnItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(returnItemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {

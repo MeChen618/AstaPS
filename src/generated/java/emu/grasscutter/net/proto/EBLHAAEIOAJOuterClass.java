@@ -428,7 +428,7 @@ public final class EBLHAAEIOAJOuterClass extends com.google.protobuf.GeneratedFi
           avatarInfoList_.makeImmutable();
           result.avatarInfoList_ = avatarInfoList_;
         } else {
-          result.avatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(avatarInfoListBuilder_.buildProtobufList());
+          result.avatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(avatarInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

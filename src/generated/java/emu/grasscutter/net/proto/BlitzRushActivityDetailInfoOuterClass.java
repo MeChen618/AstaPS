@@ -553,7 +553,7 @@ public final class BlitzRushActivityDetailInfoOuterClass extends com.google.prot
           stageList_.makeImmutable();
           result.stageList_ = stageList_;
         } else {
-          result.stageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(stageListBuilder_.buildProtobufList());
+          result.stageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(stageListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -565,7 +565,7 @@ public final class BlitzRushActivityDetailInfoOuterClass extends com.google.prot
           parkourLevelInfoList_.makeImmutable();
           result.parkourLevelInfoList_ = parkourLevelInfoList_;
         } else {
-          result.parkourLevelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(parkourLevelInfoListBuilder_.buildProtobufList());
+          result.parkourLevelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(parkourLevelInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

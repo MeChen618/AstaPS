@@ -436,7 +436,7 @@ public final class PlayerRechargeDataNotifyOuterClass extends com.google.protobu
           productPriceTierList_.makeImmutable();
           result.productPriceTierList_ = productPriceTierList_;
         } else {
-          result.productPriceTierList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(productPriceTierListBuilder_.buildProtobufList());
+          result.productPriceTierList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(productPriceTierListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

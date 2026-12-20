@@ -871,7 +871,7 @@ public final class GEGDDIFEENGOuterClass extends com.google.protobuf.GeneratedFi
           MonsterCardList_.makeImmutable();
           result.MonsterCardList_ = MonsterCardList_;
         } else {
-          result.MonsterCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(MonsterCardListBuilder_.buildProtobufList());
+          result.MonsterCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(MonsterCardListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

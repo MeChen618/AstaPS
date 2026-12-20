@@ -798,7 +798,7 @@ public final class BeyondBattlePassSchedule extends com.google.protobuf.Generate
           rewardTakenList_.makeImmutable();
           result.rewardTakenList_ = rewardTakenList_;
         } else {
-          result.rewardTakenList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(rewardTakenListBuilder_.buildProtobufList());
+          result.rewardTakenList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(rewardTakenListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {

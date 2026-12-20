@@ -462,7 +462,7 @@ public final class CutSceneBeginNotifyOuterClass extends com.google.protobuf.Gen
           extraParamList_.makeImmutable();
           result.extraParamList_ = extraParamList_;
         } else {
-          result.extraParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(extraParamListBuilder_.buildProtobufList());
+          result.extraParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(extraParamListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

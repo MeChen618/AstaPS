@@ -424,7 +424,7 @@ public final class HomeCustomFurnitureInfoOuterClass extends com.google.protobuf
           subFurnitureList_.makeImmutable();
           result.subFurnitureList_ = subFurnitureList_;
         } else {
-          result.subFurnitureList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(subFurnitureListBuilder_.buildProtobufList());
+          result.subFurnitureList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(subFurnitureListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

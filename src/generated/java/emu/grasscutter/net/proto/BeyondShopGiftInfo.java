@@ -634,7 +634,7 @@ public final class BeyondShopGiftInfo extends com.google.protobuf.GeneratedFile 
           discountInfoList_.makeImmutable();
           result.discountInfoList_ = discountInfoList_;
         } else {
-          result.discountInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(discountInfoListBuilder_.buildProtobufList());
+          result.discountInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(discountInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

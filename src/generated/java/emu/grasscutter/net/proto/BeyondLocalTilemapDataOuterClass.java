@@ -588,7 +588,7 @@ public final class BeyondLocalTilemapDataOuterClass extends com.google.protobuf.
           hNDKMAGFBMJ_.makeImmutable();
           result.hNDKMAGFBMJ_ = hNDKMAGFBMJ_;
         } else {
-          result.hNDKMAGFBMJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(hNDKMAGFBMJBuilder_.buildProtobufList());
+          result.hNDKMAGFBMJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(hNDKMAGFBMJBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

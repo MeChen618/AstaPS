@@ -470,7 +470,7 @@ public final class GetInvestigationMonsterRspOuterClass extends com.google.proto
           monsterList_.makeImmutable();
           result.monsterList_ = monsterList_;
         } else {
-          result.monsterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(monsterListBuilder_.buildProtobufList());
+          result.monsterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(monsterListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

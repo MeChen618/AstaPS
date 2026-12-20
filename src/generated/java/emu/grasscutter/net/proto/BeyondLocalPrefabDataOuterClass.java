@@ -718,7 +718,7 @@ public final class BeyondLocalPrefabDataOuterClass extends com.google.protobuf.G
           clientPropertyList_.makeImmutable();
           result.clientPropertyList_ = clientPropertyList_;
         } else {
-          result.clientPropertyList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(clientPropertyListBuilder_.buildProtobufList());
+          result.clientPropertyList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(clientPropertyListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -726,7 +726,7 @@ public final class BeyondLocalPrefabDataOuterClass extends com.google.protobuf.G
           propertyList_.makeImmutable();
           result.propertyList_ = propertyList_;
         } else {
-          result.propertyList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(propertyListBuilder_.buildProtobufList());
+          result.propertyList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(propertyListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -734,7 +734,7 @@ public final class BeyondLocalPrefabDataOuterClass extends com.google.protobuf.G
           componentList_.makeImmutable();
           result.componentList_ = componentList_;
         } else {
-          result.componentList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(componentListBuilder_.buildProtobufList());
+          result.componentList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(componentListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {

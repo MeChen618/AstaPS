@@ -395,7 +395,7 @@ public final class EquipStuffBagCompOuterClass extends com.google.protobuf.Gener
           dIBLLGGLIOP_.makeImmutable();
           result.dIBLLGGLIOP_ = dIBLLGGLIOP_;
         } else {
-          result.dIBLLGGLIOP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dIBLLGGLIOPBuilder_.buildProtobufList());
+          result.dIBLLGGLIOP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(dIBLLGGLIOPBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

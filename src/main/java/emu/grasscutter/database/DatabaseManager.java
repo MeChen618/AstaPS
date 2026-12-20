@@ -106,7 +106,7 @@ public final class DatabaseManager {
     @SuppressWarnings("removal") // See initialize(); indexes are applied after mapping at runtime.
     private static void ensureIndexes(Datastore datastore) {
         try {
-            datastore.ensureIndexes();
+            applyIndexes(datastore);
         } catch (MongoCommandException e) {
             Grasscutter.getLogger().info("Mongo index error: ", e);
             // Duplicate index error
@@ -117,8 +117,17 @@ public final class DatabaseManager {
                     datastore.getDatabase().getCollection(name).dropIndexes();
                 }
                 // Add back indexes
-                datastore.ensureIndexes();
+                applyIndexes(datastore);
             }
+        }
+    }
+
+    private static void applyIndexes(Datastore datastore) {
+        if (datastore instanceof DatastoreImpl impl) {
+            impl.applyIndexes();
+        } else {
+            throw new IllegalArgumentException(
+                    "Morphia datastore implementation must be DatastoreImpl");
         }
     }
 

@@ -1249,7 +1249,7 @@ public final class NatlanTourDetailInfo extends com.google.protobuf.GeneratedFil
             levelInfoList_.makeImmutable();
             result.levelInfoList_ = levelInfoList_;
           } else {
-            result.levelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(levelInfoListBuilder_.buildProtobufList());
+            result.levelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(levelInfoListBuilder_.buildProtobufList());
           }
           }
           if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -1257,7 +1257,7 @@ public final class NatlanTourDetailInfo extends com.google.protobuf.GeneratedFil
             mKLFFDJGGPN_.makeImmutable();
             result.mKLFFDJGGPN_ = mKLFFDJGGPN_;
           } else {
-            result.mKLFFDJGGPN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mKLFFDJGGPNBuilder_.buildProtobufList());
+            result.mKLFFDJGGPN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(mKLFFDJGGPNBuilder_.buildProtobufList());
           }
           }
           if (((from_bitField0_ & 0x00000004) != 0)) {

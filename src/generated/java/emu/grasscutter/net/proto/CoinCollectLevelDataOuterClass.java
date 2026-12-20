@@ -800,7 +800,7 @@ public final class CoinCollectLevelDataOuterClass extends com.google.protobuf.Ge
           doubleBestTeamInfoList_.makeImmutable();
           result.doubleBestTeamInfoList_ = doubleBestTeamInfoList_;
         } else {
-          result.doubleBestTeamInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(doubleBestTeamInfoListBuilder_.buildProtobufList());
+          result.doubleBestTeamInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(doubleBestTeamInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {

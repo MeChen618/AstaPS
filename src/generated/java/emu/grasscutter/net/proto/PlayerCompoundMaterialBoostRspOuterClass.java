@@ -580,7 +580,7 @@ public final class PlayerCompoundMaterialBoostRspOuterClass extends com.google.p
           compoundQueDataList_.makeImmutable();
           result.compoundQueDataList_ = compoundQueDataList_;
         } else {
-          result.compoundQueDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(compoundQueDataListBuilder_.buildProtobufList());
+          result.compoundQueDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(compoundQueDataListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -588,7 +588,7 @@ public final class PlayerCompoundMaterialBoostRspOuterClass extends com.google.p
           takeItemList_.makeImmutable();
           result.takeItemList_ = takeItemList_;
         } else {
-          result.takeItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(takeItemListBuilder_.buildProtobufList());
+          result.takeItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(takeItemListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

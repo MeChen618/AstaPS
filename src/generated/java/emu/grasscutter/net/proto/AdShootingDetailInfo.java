@@ -589,7 +589,7 @@ public final class AdShootingDetailInfo extends com.google.protobuf.GeneratedFil
             aFKNMAJHPKC_.makeImmutable();
             result.aFKNMAJHPKC_ = aFKNMAJHPKC_;
           } else {
-            result.aFKNMAJHPKC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(aFKNMAJHPKCBuilder_.buildProtobufList());
+            result.aFKNMAJHPKC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(aFKNMAJHPKCBuilder_.buildProtobufList());
           }
           }
           if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -1440,7 +1440,7 @@ public final class AdShootingDetailInfo extends com.google.protobuf.GeneratedFil
           levelInfoList_.makeImmutable();
           result.levelInfoList_ = levelInfoList_;
         } else {
-          result.levelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(levelInfoListBuilder_.buildProtobufList());
+          result.levelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(levelInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

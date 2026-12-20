@@ -851,7 +851,7 @@ public final class GachaActivityDetailInfoOuterClass extends com.google.protobuf
           gachaStageDataList_.makeImmutable();
           result.gachaStageDataList_ = gachaStageDataList_;
         } else {
-          result.gachaStageDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(gachaStageDataListBuilder_.buildProtobufList());
+          result.gachaStageDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(gachaStageDataListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

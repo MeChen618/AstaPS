@@ -469,7 +469,7 @@ public final class TakeResinCardDailyRewardRspOuterClass extends com.google.prot
           itemVec_.makeImmutable();
           result.itemVec_ = itemVec_;
         } else {
-          result.itemVec_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(itemVecBuilder_.buildProtobufList());
+          result.itemVec_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(itemVecBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

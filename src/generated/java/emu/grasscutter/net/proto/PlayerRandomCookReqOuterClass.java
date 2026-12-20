@@ -403,7 +403,7 @@ public final class PlayerRandomCookReqOuterClass extends com.google.protobuf.Gen
           materialList_.makeImmutable();
           result.materialList_ = materialList_;
         } else {
-          result.materialList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(materialListBuilder_.buildProtobufList());
+          result.materialList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(materialListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -395,7 +395,7 @@ public final class SumoDungeonTeamOuterClass extends com.google.protobuf.Generat
           dungeonAvatarList_.makeImmutable();
           result.dungeonAvatarList_ = dungeonAvatarList_;
         } else {
-          result.dungeonAvatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dungeonAvatarListBuilder_.buildProtobufList());
+          result.dungeonAvatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(dungeonAvatarListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -1092,7 +1092,7 @@ public final class LeyLineChallengeStageNotifyOuterClass extends com.google.prot
           playerList_.makeImmutable();
           result.playerList_ = playerList_;
         } else {
-          result.playerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(playerListBuilder_.buildProtobufList());
+          result.playerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(playerListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -1116,7 +1116,7 @@ public final class LeyLineChallengeStageNotifyOuterClass extends com.google.prot
           recordList_.makeImmutable();
           result.recordList_ = recordList_;
         } else {
-          result.recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(recordListBuilder_.buildProtobufList());
+          result.recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(recordListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
@@ -1128,7 +1128,7 @@ public final class LeyLineChallengeStageNotifyOuterClass extends com.google.prot
           teamBuilderPlayerList_.makeImmutable();
           result.teamBuilderPlayerList_ = teamBuilderPlayerList_;
         } else {
-          result.teamBuilderPlayerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(teamBuilderPlayerListBuilder_.buildProtobufList());
+          result.teamBuilderPlayerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(teamBuilderPlayerListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000400) != 0)) {

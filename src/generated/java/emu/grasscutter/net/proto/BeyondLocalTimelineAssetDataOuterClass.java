@@ -568,7 +568,7 @@ public final class BeyondLocalTimelineAssetDataOuterClass extends com.google.pro
           elements_.makeImmutable();
           result.elements_ = elements_;
         } else {
-          result.elements_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(elementsBuilder_.buildProtobufList());
+          result.elements_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(elementsBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

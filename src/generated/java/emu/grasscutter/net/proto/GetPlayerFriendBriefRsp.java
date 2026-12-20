@@ -461,7 +461,7 @@ public final class GetPlayerFriendBriefRsp extends com.google.protobuf.Generated
           playerBriefList_.makeImmutable();
           result.playerBriefList_ = playerBriefList_;
         } else {
-          result.playerBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(playerBriefListBuilder_.buildProtobufList());
+          result.playerBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(playerBriefListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

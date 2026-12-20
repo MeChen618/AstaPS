@@ -556,7 +556,7 @@ public final class SumoSwitchTeamRspOuterClass extends com.google.protobuf.Gener
           dungeonTeamList_.makeImmutable();
           result.dungeonTeamList_ = dungeonTeamList_;
         } else {
-          result.dungeonTeamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dungeonTeamListBuilder_.buildProtobufList());
+          result.dungeonTeamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(dungeonTeamListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {

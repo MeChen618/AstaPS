@@ -10727,7 +10727,7 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
           componentDataList_.makeImmutable();
           result.componentDataList_ = componentDataList_;
         } else {
-          result.componentDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(componentDataListBuilder_.buildProtobufList());
+          result.componentDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(componentDataListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

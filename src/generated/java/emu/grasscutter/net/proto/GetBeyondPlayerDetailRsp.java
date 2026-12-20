@@ -545,7 +545,7 @@ public final class GetBeyondPlayerDetailRsp extends com.google.protobuf.Generate
           BeyondPlayerDetailList_.makeImmutable();
           result.BeyondPlayerDetailList_ = BeyondPlayerDetailList_;
         } else {
-          result.BeyondPlayerDetailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(BeyondPlayerDetailListBuilder_.buildProtobufList());
+          result.BeyondPlayerDetailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(BeyondPlayerDetailListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

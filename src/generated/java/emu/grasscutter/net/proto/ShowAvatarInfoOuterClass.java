@@ -1747,7 +1747,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
           equipList_.makeImmutable();
           result.equipList_ = equipList_;
         } else {
-          result.equipList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(equipListBuilder_.buildProtobufList());
+          result.equipList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(equipListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00002000) != 0)) {

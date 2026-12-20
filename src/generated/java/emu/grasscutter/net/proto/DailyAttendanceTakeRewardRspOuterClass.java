@@ -465,7 +465,7 @@ public final class DailyAttendanceTakeRewardRspOuterClass extends com.google.pro
           itemList_.makeImmutable();
           result.itemList_ = itemList_;
         } else {
-          result.itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(itemListBuilder_.buildProtobufList());
+          result.itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(itemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

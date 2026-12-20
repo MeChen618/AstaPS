@@ -611,7 +611,7 @@ public final class ExpeditionActivityDetailInfoOuterClass extends com.google.pro
           pathInfoList_.makeImmutable();
           result.pathInfoList_ = pathInfoList_;
         } else {
-          result.pathInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(pathInfoListBuilder_.buildProtobufList());
+          result.pathInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(pathInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -623,7 +623,7 @@ public final class ExpeditionActivityDetailInfoOuterClass extends com.google.pro
           challengeInfoList_.makeImmutable();
           result.challengeInfoList_ = challengeInfoList_;
         } else {
-          result.challengeInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(challengeInfoListBuilder_.buildProtobufList());
+          result.challengeInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(challengeInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

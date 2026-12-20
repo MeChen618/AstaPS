@@ -428,7 +428,7 @@ public final class IrodoriMasterLevelInfoOuterClass extends com.google.protobuf.
           detailInfo_.makeImmutable();
           result.detailInfo_ = detailInfo_;
         } else {
-          result.detailInfo_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(detailInfoBuilder_.buildProtobufList());
+          result.detailInfo_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(detailInfoBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

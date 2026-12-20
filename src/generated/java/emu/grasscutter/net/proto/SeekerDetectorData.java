@@ -395,7 +395,7 @@ public final class SeekerDetectorData extends com.google.protobuf.GeneratedFile 
           ConfigList_.makeImmutable();
           result.ConfigList_ = ConfigList_;
         } else {
-          result.ConfigList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(ConfigListBuilder_.buildProtobufList());
+          result.ConfigList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(ConfigListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -840,7 +840,7 @@ public final class InitInfo extends com.google.protobuf.GeneratedFile {
           memberList_.makeImmutable();
           result.memberList_ = memberList_;
         } else {
-          result.memberList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(memberListBuilder_.buildProtobufList());
+          result.memberList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(memberListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {

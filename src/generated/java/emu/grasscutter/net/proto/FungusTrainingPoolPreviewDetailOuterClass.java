@@ -428,7 +428,7 @@ public final class FungusTrainingPoolPreviewDetailOuterClass extends com.google.
           monsterPreviewDetailList_.makeImmutable();
           result.monsterPreviewDetailList_ = monsterPreviewDetailList_;
         } else {
-          result.monsterPreviewDetailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(monsterPreviewDetailListBuilder_.buildProtobufList());
+          result.monsterPreviewDetailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(monsterPreviewDetailListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

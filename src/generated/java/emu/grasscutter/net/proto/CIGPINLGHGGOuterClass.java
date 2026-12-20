@@ -521,7 +521,7 @@ public final class CIGPINLGHGGOuterClass extends com.google.protobuf.GeneratedFi
           fEEIKBBFJAJ_.makeImmutable();
           result.fEEIKBBFJAJ_ = fEEIKBBFJAJ_;
         } else {
-          result.fEEIKBBFJAJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(fEEIKBBFJAJBuilder_.buildProtobufList());
+          result.fEEIKBBFJAJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(fEEIKBBFJAJBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

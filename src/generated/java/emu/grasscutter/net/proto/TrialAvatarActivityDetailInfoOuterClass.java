@@ -424,7 +424,7 @@ public final class TrialAvatarActivityDetailInfoOuterClass extends com.google.pr
           rewardInfoList_.makeImmutable();
           result.rewardInfoList_ = rewardInfoList_;
         } else {
-          result.rewardInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(rewardInfoListBuilder_.buildProtobufList());
+          result.rewardInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(rewardInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

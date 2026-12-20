@@ -395,7 +395,7 @@ public final class BeyondShopAllBuyBackGoodsConfigOuterClass extends com.google.
           fNFIPMMCIPM_.makeImmutable();
           result.fNFIPMMCIPM_ = fNFIPMMCIPM_;
         } else {
-          result.fNFIPMMCIPM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(fNFIPMMCIPMBuilder_.buildProtobufList());
+          result.fNFIPMMCIPM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(fNFIPMMCIPMBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -478,7 +478,7 @@ public final class ModifyNodeType extends com.google.protobuf.GeneratedFile {
           mJFOCDDHJEL_.makeImmutable();
           result.mJFOCDDHJEL_ = mJFOCDDHJEL_;
         } else {
-          result.mJFOCDDHJEL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mJFOCDDHJELBuilder_.buildProtobufList());
+          result.mJFOCDDHJEL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(mJFOCDDHJELBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -533,7 +533,7 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
           aMKPJNAIDHP_.makeImmutable();
           result.aMKPJNAIDHP_ = aMKPJNAIDHP_;
         } else {
-          result.aMKPJNAIDHP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(aMKPJNAIDHPBuilder_.buildProtobufList());
+          result.aMKPJNAIDHP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(aMKPJNAIDHPBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

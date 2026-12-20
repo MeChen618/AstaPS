@@ -586,7 +586,7 @@ public final class GCGTavernNpcInfoNotifyOuterClass extends com.google.protobuf.
           oOCCEHMCLEM_.makeImmutable();
           result.oOCCEHMCLEM_ = oOCCEHMCLEM_;
         } else {
-          result.oOCCEHMCLEM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(oOCCEHMCLEMBuilder_.buildProtobufList());
+          result.oOCCEHMCLEM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(oOCCEHMCLEMBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -594,7 +594,7 @@ public final class GCGTavernNpcInfoNotifyOuterClass extends com.google.protobuf.
           nBNKHCLKNPC_.makeImmutable();
           result.nBNKHCLKNPC_ = nBNKHCLKNPC_;
         } else {
-          result.nBNKHCLKNPC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(nBNKHCLKNPCBuilder_.buildProtobufList());
+          result.nBNKHCLKNPC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(nBNKHCLKNPCBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

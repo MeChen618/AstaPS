@@ -496,7 +496,7 @@ public final class JJKDEHHJONNOuterClass extends com.google.protobuf.GeneratedFi
           gFNCACFEDLO_.makeImmutable();
           result.gFNCACFEDLO_ = gFNCACFEDLO_;
         } else {
-          result.gFNCACFEDLO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(gFNCACFEDLOBuilder_.buildProtobufList());
+          result.gFNCACFEDLO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(gFNCACFEDLOBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

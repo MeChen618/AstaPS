@@ -395,7 +395,7 @@ public final class HomeRacingRecordOuterClass extends com.google.protobuf.Genera
           recordList_.makeImmutable();
           result.recordList_ = recordList_;
         } else {
-          result.recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(recordListBuilder_.buildProtobufList());
+          result.recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(recordListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

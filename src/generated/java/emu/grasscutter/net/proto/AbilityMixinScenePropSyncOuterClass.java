@@ -509,7 +509,7 @@ public final class AbilityMixinScenePropSyncOuterClass extends com.google.protob
           massivePropList_.makeImmutable();
           result.massivePropList_ = massivePropList_;
         } else {
-          result.massivePropList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(massivePropListBuilder_.buildProtobufList());
+          result.massivePropList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(massivePropListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

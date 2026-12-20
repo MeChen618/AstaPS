@@ -600,7 +600,7 @@ public final class InBattleMechanicusSettleInfoOuterClass extends com.google.pro
           watcherList_.makeImmutable();
           result.watcherList_ = watcherList_;
         } else {
-          result.watcherList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(watcherListBuilder_.buildProtobufList());
+          result.watcherList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(watcherListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

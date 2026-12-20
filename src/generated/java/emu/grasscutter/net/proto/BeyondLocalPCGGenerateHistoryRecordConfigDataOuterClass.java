@@ -395,7 +395,7 @@ public final class BeyondLocalPCGGenerateHistoryRecordConfigDataOuterClass exten
           eJLDONAKOBN_.makeImmutable();
           result.eJLDONAKOBN_ = eJLDONAKOBN_;
         } else {
-          result.eJLDONAKOBN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eJLDONAKOBNBuilder_.buildProtobufList());
+          result.eJLDONAKOBN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(eJLDONAKOBNBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

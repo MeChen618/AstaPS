@@ -395,7 +395,7 @@ public final class BeyondLocalArchiveAbsoluteRouteCollectionOuterClass extends c
           routeList_.makeImmutable();
           result.routeList_ = routeList_;
         } else {
-          result.routeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(routeListBuilder_.buildProtobufList());
+          result.routeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(routeListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

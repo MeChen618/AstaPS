@@ -838,7 +838,7 @@ public final class BeyondLocalShopConfigTemplateDataOuterClass extends com.googl
           kIEHKFLACAM_.makeImmutable();
           result.kIEHKFLACAM_ = kIEHKFLACAM_;
         } else {
-          result.kIEHKFLACAM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(kIEHKFLACAMBuilder_.buildProtobufList());
+          result.kIEHKFLACAM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(kIEHKFLACAMBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {

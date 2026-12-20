@@ -976,7 +976,7 @@ public final class BeyondAvatarDisturberConfigOuterClass extends com.google.prot
           colliderList_.makeImmutable();
           result.colliderList_ = colliderList_;
         } else {
-          result.colliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(colliderListBuilder_.buildProtobufList());
+          result.colliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(colliderListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

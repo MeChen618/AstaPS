@@ -432,7 +432,7 @@ public final class PullPrivateChatRspOuterClass extends com.google.protobuf.Gene
           chatInfo_.makeImmutable();
           result.chatInfo_ = chatInfo_;
         } else {
-          result.chatInfo_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(chatInfoBuilder_.buildProtobufList());
+          result.chatInfo_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(chatInfoBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

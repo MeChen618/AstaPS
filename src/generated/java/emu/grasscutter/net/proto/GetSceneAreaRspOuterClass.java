@@ -537,7 +537,7 @@ public final class GetSceneAreaRspOuterClass extends com.google.protobuf.Generat
           cityInfoList_.makeImmutable();
           result.cityInfoList_ = cityInfoList_;
         } else {
-          result.cityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cityInfoListBuilder_.buildProtobufList());
+          result.cityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(cityInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

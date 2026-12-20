@@ -395,7 +395,7 @@ public final class GLJIIFBFHEEOuterClass extends com.google.protobuf.GeneratedFi
           nBGAAMLENNF_.makeImmutable();
           result.nBGAAMLENNF_ = nBGAAMLENNF_;
         } else {
-          result.nBGAAMLENNF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(nBGAAMLENNFBuilder_.buildProtobufList());
+          result.nBGAAMLENNF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(nBGAAMLENNFBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

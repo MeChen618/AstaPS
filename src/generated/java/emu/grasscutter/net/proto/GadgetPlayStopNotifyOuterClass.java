@@ -565,7 +565,7 @@ public final class GadgetPlayStopNotifyOuterClass extends com.google.protobuf.Ge
           uidInfoList_.makeImmutable();
           result.uidInfoList_ = uidInfoList_;
         } else {
-          result.uidInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(uidInfoListBuilder_.buildProtobufList());
+          result.uidInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(uidInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {

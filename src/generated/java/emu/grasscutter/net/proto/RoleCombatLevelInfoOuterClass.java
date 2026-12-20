@@ -457,7 +457,7 @@ public final class RoleCombatLevelInfoOuterClass extends com.google.protobuf.Gen
           targetList_.makeImmutable();
           result.targetList_ = targetList_;
         } else {
-          result.targetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(targetListBuilder_.buildProtobufList());
+          result.targetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(targetListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

@@ -546,7 +546,7 @@ public final class BeyondLocalPCGGenerateRecordConfigDataOuterClass extends com.
           iIEMGECMAIC_.makeImmutable();
           result.iIEMGECMAIC_ = iIEMGECMAIC_;
         } else {
-          result.iIEMGECMAIC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(iIEMGECMAICBuilder_.buildProtobufList());
+          result.iIEMGECMAIC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(iIEMGECMAICBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

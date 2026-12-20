@@ -462,7 +462,7 @@ public final class ClientAbilityChangeNotifyOuterClass extends com.google.protob
           invokes_.makeImmutable();
           result.invokes_ = invokes_;
         } else {
-          result.invokes_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(invokesBuilder_.buildProtobufList());
+          result.invokes_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(invokesBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

@@ -403,7 +403,7 @@ public final class CoopChapterUpdateNotifyOuterClass extends com.google.protobuf
           chapterList_.makeImmutable();
           result.chapterList_ = chapterList_;
         } else {
-          result.chapterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(chapterListBuilder_.buildProtobufList());
+          result.chapterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(chapterListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

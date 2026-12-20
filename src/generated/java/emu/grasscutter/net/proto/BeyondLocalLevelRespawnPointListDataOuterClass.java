@@ -395,7 +395,7 @@ public final class BeyondLocalLevelRespawnPointListDataOuterClass extends com.go
           lGOLHIJNOMB_.makeImmutable();
           result.lGOLHIJNOMB_ = lGOLHIJNOMB_;
         } else {
-          result.lGOLHIJNOMB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(lGOLHIJNOMBBuilder_.buildProtobufList());
+          result.lGOLHIJNOMB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(lGOLHIJNOMBBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

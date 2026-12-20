@@ -529,7 +529,7 @@ public final class ItemHintOuterClass extends com.google.protobuf.GeneratedFile 
           hILDIJBEGAF_.makeImmutable();
           result.hILDIJBEGAF_ = hILDIJBEGAF_;
         } else {
-          result.hILDIJBEGAF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(hILDIJBEGAFBuilder_.buildProtobufList());
+          result.hILDIJBEGAF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(hILDIJBEGAFBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

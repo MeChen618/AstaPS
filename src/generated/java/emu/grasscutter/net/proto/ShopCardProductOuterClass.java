@@ -613,7 +613,7 @@ public final class ShopCardProductOuterClass extends com.google.protobuf.Generat
             baseItemList_.makeImmutable();
             result.baseItemList_ = baseItemList_;
           } else {
-            result.baseItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(baseItemListBuilder_.buildProtobufList());
+            result.baseItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(baseItemListBuilder_.buildProtobufList());
           }
           }
           if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -621,7 +621,7 @@ public final class ShopCardProductOuterClass extends com.google.protobuf.Generat
             perDayItemList_.makeImmutable();
             result.perDayItemList_ = perDayItemList_;
           } else {
-            result.perDayItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(perDayItemListBuilder_.buildProtobufList());
+            result.perDayItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(perDayItemListBuilder_.buildProtobufList());
           }
           }
           result.bitField0_ |= to_bitField0_;

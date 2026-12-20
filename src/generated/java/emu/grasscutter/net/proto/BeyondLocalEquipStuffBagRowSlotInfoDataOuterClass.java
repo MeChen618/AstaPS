@@ -395,7 +395,7 @@ public final class BeyondLocalEquipStuffBagRowSlotInfoDataOuterClass extends com
           slotInfoList_.makeImmutable();
           result.slotInfoList_ = slotInfoList_;
         } else {
-          result.slotInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(slotInfoListBuilder_.buildProtobufList());
+          result.slotInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(slotInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

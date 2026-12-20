@@ -874,7 +874,7 @@ public final class BomberV3EntitySnapshotOuterClass extends com.google.protobuf.
           kAOBCJNHINA_.makeImmutable();
           result.kAOBCJNHINA_ = kAOBCJNHINA_;
         } else {
-          result.kAOBCJNHINA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(kAOBCJNHINABuilder_.buildProtobufList());
+          result.kAOBCJNHINA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(kAOBCJNHINABuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {

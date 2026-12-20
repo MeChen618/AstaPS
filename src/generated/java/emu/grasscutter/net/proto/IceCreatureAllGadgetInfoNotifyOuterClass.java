@@ -436,7 +436,7 @@ public final class IceCreatureAllGadgetInfoNotifyOuterClass extends com.google.p
           iceCreatureGadgetInfoList_.makeImmutable();
           result.iceCreatureGadgetInfoList_ = iceCreatureGadgetInfoList_;
         } else {
-          result.iceCreatureGadgetInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(iceCreatureGadgetInfoListBuilder_.buildProtobufList());
+          result.iceCreatureGadgetInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(iceCreatureGadgetInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

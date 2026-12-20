@@ -395,7 +395,7 @@ public final class WindowRuntimeInfoOuterClass extends com.google.protobuf.Gener
           aLDABNJGMMB_.makeImmutable();
           result.aLDABNJGMMB_ = aLDABNJGMMB_;
         } else {
-          result.aLDABNJGMMB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(aLDABNJGMMBBuilder_.buildProtobufList());
+          result.aLDABNJGMMB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(aLDABNJGMMBBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -428,7 +428,7 @@ public final class FireworksReformDataOuterClass extends com.google.protobuf.Gen
           reformParamList_.makeImmutable();
           result.reformParamList_ = reformParamList_;
         } else {
-          result.reformParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(reformParamListBuilder_.buildProtobufList());
+          result.reformParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(reformParamListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

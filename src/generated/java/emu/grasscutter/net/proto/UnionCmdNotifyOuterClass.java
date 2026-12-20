@@ -403,7 +403,7 @@ public final class UnionCmdNotifyOuterClass extends com.google.protobuf.Generate
           cmdList_.makeImmutable();
           result.cmdList_ = cmdList_;
         } else {
-          result.cmdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cmdListBuilder_.buildProtobufList());
+          result.cmdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(cmdListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

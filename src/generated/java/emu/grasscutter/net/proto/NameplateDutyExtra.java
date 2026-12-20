@@ -395,7 +395,7 @@ public final class NameplateDutyExtra extends com.google.protobuf.GeneratedFile 
           fDCCOELOAPF_.makeImmutable();
           result.fDCCOELOAPF_ = fDCCOELOAPF_;
         } else {
-          result.fDCCOELOAPF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(fDCCOELOAPFBuilder_.buildProtobufList());
+          result.fDCCOELOAPF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(fDCCOELOAPFBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

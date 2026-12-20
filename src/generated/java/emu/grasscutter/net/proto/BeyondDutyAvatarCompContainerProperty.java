@@ -425,7 +425,7 @@ public final class BeyondDutyAvatarCompContainerProperty extends com.google.prot
           dOCGAGPECFI_.makeImmutable();
           result.dOCGAGPECFI_ = dOCGAGPECFI_;
         } else {
-          result.dOCGAGPECFI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dOCGAGPECFIBuilder_.buildProtobufList());
+          result.dOCGAGPECFI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(dOCGAGPECFIBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

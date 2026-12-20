@@ -465,7 +465,7 @@ public final class ActivityGetFriendGiftWishListRspOuterClass extends com.google
           friendGiftWishList_.makeImmutable();
           result.friendGiftWishList_ = friendGiftWishList_;
         } else {
-          result.friendGiftWishList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(friendGiftWishListBuilder_.buildProtobufList());
+          result.friendGiftWishList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(friendGiftWishListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

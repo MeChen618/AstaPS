@@ -893,7 +893,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
           cIGCGOCIIAK_.makeImmutable();
           result.cIGCGOCIIAK_ = cIGCGOCIIAK_;
         } else {
-          result.cIGCGOCIIAK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cIGCGOCIIAKBuilder_.buildProtobufList());
+          result.cIGCGOCIIAK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(cIGCGOCIIAKBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {

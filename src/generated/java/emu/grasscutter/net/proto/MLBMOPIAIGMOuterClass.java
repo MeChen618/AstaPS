@@ -424,7 +424,7 @@ public final class MLBMOPIAIGMOuterClass extends com.google.protobuf.GeneratedFi
           jBOPPCGAGML_.makeImmutable();
           result.jBOPPCGAGML_ = jBOPPCGAGML_;
         } else {
-          result.jBOPPCGAGML_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(jBOPPCGAGMLBuilder_.buildProtobufList());
+          result.jBOPPCGAGML_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(jBOPPCGAGMLBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

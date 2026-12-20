@@ -479,7 +479,7 @@ public final class PushTipsChangeNotifyOuterClass extends com.google.protobuf.Ge
           pushTipsList_.makeImmutable();
           result.pushTipsList_ = pushTipsList_;
         } else {
-          result.pushTipsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(pushTipsListBuilder_.buildProtobufList());
+          result.pushTipsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(pushTipsListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

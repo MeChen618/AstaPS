@@ -432,7 +432,7 @@ public final class GetBeyondActivityScheduleRsp extends com.google.protobuf.Gene
           activityScheduleList_.makeImmutable();
           result.activityScheduleList_ = activityScheduleList_;
         } else {
-          result.activityScheduleList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(activityScheduleListBuilder_.buildProtobufList());
+          result.activityScheduleList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(activityScheduleListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

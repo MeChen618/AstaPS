@@ -776,7 +776,7 @@ public final class LoliGolfDungeonSettleInfo extends com.google.protobuf.Generat
           iJHFBHPABGD_.makeImmutable();
           result.iJHFBHPABGD_ = iJHFBHPABGD_;
         } else {
-          result.iJHFBHPABGD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(iJHFBHPABGDBuilder_.buildProtobufList());
+          result.iJHFBHPABGD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(iJHFBHPABGDBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
@@ -800,7 +800,7 @@ public final class LoliGolfDungeonSettleInfo extends com.google.protobuf.Generat
           pPIMEIGJCMG_.makeImmutable();
           result.pPIMEIGJCMG_ = pPIMEIGJCMG_;
         } else {
-          result.pPIMEIGJCMG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(pPIMEIGJCMGBuilder_.buildProtobufList());
+          result.pPIMEIGJCMG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(pPIMEIGJCMGBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

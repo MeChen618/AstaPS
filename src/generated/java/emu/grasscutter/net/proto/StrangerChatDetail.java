@@ -428,7 +428,7 @@ public final class StrangerChatDetail extends com.google.protobuf.GeneratedFile 
           ChatInfoList_.makeImmutable();
           result.ChatInfoList_ = ChatInfoList_;
         } else {
-          result.ChatInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(ChatInfoListBuilder_.buildProtobufList());
+          result.ChatInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(ChatInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

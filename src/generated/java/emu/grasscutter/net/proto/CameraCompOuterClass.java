@@ -395,7 +395,7 @@ public final class CameraCompOuterClass extends com.google.protobuf.GeneratedFil
           aOFAHGDCIMD_.makeImmutable();
           result.aOFAHGDCIMD_ = aOFAHGDCIMD_;
         } else {
-          result.aOFAHGDCIMD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(aOFAHGDCIMDBuilder_.buildProtobufList());
+          result.aOFAHGDCIMD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(aOFAHGDCIMDBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

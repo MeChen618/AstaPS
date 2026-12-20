@@ -845,7 +845,7 @@ emu.grasscutter.net.proto.NNCLBDLIPDNOuterClass.NNCLBDLIPDN defaultValue) {
           fKMJHPAKJDH_.makeImmutable();
           result.fKMJHPAKJDH_ = fKMJHPAKJDH_;
         } else {
-          result.fKMJHPAKJDH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(fKMJHPAKJDHBuilder_.buildProtobufList());
+          result.fKMJHPAKJDH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(fKMJHPAKJDHBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -856,7 +856,7 @@ emu.grasscutter.net.proto.NNCLBDLIPDNOuterClass.NNCLBDLIPDN defaultValue) {
           tagList_.makeImmutable();
           result.tagList_ = tagList_;
         } else {
-          result.tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(tagListBuilder_.buildProtobufList());
+          result.tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(tagListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

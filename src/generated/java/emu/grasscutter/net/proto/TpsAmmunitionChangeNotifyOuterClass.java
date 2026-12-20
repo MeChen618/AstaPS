@@ -403,7 +403,7 @@ public final class TpsAmmunitionChangeNotifyOuterClass extends com.google.protob
           ammunitionList_.makeImmutable();
           result.ammunitionList_ = ammunitionList_;
         } else {
-          result.ammunitionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(ammunitionListBuilder_.buildProtobufList());
+          result.ammunitionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(ammunitionListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

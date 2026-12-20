@@ -852,7 +852,7 @@ public final class _HideAndSeekV4SettleNotifyOuterClass extends com.google.proto
           settleInfoList_.makeImmutable();
           result.settleInfoList_ = settleInfoList_;
         } else {
-          result.settleInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(settleInfoListBuilder_.buildProtobufList());
+          result.settleInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(settleInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
@@ -868,7 +868,7 @@ public final class _HideAndSeekV4SettleNotifyOuterClass extends com.google.proto
           scoreList_.makeImmutable();
           result.scoreList_ = scoreList_;
         } else {
-          result.scoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(scoreListBuilder_.buildProtobufList());
+          result.scoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(scoreListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

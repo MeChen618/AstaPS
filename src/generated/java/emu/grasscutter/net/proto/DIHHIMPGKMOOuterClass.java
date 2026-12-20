@@ -428,7 +428,7 @@ public final class DIHHIMPGKMOOuterClass extends com.google.protobuf.GeneratedFi
           jNOEJBAAIEF_.makeImmutable();
           result.jNOEJBAAIEF_ = jNOEJBAAIEF_;
         } else {
-          result.jNOEJBAAIEF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(jNOEJBAAIEFBuilder_.buildProtobufList());
+          result.jNOEJBAAIEF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(jNOEJBAAIEFBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

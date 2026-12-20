@@ -403,7 +403,7 @@ public final class WidgetGadgetAllDataNotifyOuterClass extends com.google.protob
           widgetGadgetData_.makeImmutable();
           result.widgetGadgetData_ = widgetGadgetData_;
         } else {
-          result.widgetGadgetData_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(widgetGadgetDataBuilder_.buildProtobufList());
+          result.widgetGadgetData_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(widgetGadgetDataBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

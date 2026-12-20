@@ -527,7 +527,7 @@ public final class BeyondLocalAbsoluteRouteDataOuterClass extends com.google.pro
           fBICDANDIHH_.makeImmutable();
           result.fBICDANDIHH_ = fBICDANDIHH_;
         } else {
-          result.fBICDANDIHH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(fBICDANDIHHBuilder_.buildProtobufList());
+          result.fBICDANDIHH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(fBICDANDIHHBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -535,7 +535,7 @@ public final class BeyondLocalAbsoluteRouteDataOuterClass extends com.google.pro
           gBILBOGEJJD_.makeImmutable();
           result.gBILBOGEJJD_ = gBILBOGEJJD_;
         } else {
-          result.gBILBOGEJJD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(gBILBOGEJJDBuilder_.buildProtobufList());
+          result.gBILBOGEJJD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(gBILBOGEJJDBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

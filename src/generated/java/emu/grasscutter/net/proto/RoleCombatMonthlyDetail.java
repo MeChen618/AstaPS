@@ -853,7 +853,7 @@ public final class RoleCombatMonthlyDetail extends com.google.protobuf.Generated
           finishedLevelList_.makeImmutable();
           result.finishedLevelList_ = finishedLevelList_;
         } else {
-          result.finishedLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(finishedLevelListBuilder_.buildProtobufList());
+          result.finishedLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(finishedLevelListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -865,7 +865,7 @@ public final class RoleCombatMonthlyDetail extends com.google.protobuf.Generated
           avatarInfoList_.makeImmutable();
           result.avatarInfoList_ = avatarInfoList_;
         } else {
-          result.avatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(avatarInfoListBuilder_.buildProtobufList());
+          result.avatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(avatarInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {

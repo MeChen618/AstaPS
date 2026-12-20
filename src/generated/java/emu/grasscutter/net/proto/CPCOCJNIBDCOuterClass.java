@@ -424,7 +424,7 @@ public final class CPCOCJNIBDCOuterClass extends com.google.protobuf.GeneratedFi
           oFBEGOICLJL_.makeImmutable();
           result.oFBEGOICLJL_ = oFBEGOICLJL_;
         } else {
-          result.oFBEGOICLJL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(oFBEGOICLJLBuilder_.buildProtobufList());
+          result.oFBEGOICLJL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(oFBEGOICLJLBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

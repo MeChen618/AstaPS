@@ -433,7 +433,7 @@ public final class SceneTeamUpdateNotifyOuterClass extends com.google.protobuf.G
           sceneTeamAvatarList_.makeImmutable();
           result.sceneTeamAvatarList_ = sceneTeamAvatarList_;
         } else {
-          result.sceneTeamAvatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(sceneTeamAvatarListBuilder_.buildProtobufList());
+          result.sceneTeamAvatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(sceneTeamAvatarListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

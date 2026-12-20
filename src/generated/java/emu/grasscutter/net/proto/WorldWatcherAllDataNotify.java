@@ -403,7 +403,7 @@ public final class WorldWatcherAllDataNotify extends com.google.protobuf.Generat
           watcherInfoList_.makeImmutable();
           result.watcherInfoList_ = watcherInfoList_;
         } else {
-          result.watcherInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(watcherInfoListBuilder_.buildProtobufList());
+          result.watcherInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(watcherInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

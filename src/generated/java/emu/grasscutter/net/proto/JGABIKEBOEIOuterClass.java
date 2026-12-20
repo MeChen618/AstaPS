@@ -395,7 +395,7 @@ public final class JGABIKEBOEIOuterClass extends com.google.protobuf.GeneratedFi
           nDEJMHELKDJ_.makeImmutable();
           result.nDEJMHELKDJ_ = nDEJMHELKDJ_;
         } else {
-          result.nDEJMHELKDJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(nDEJMHELKDJBuilder_.buildProtobufList());
+          result.nDEJMHELKDJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(nDEJMHELKDJBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

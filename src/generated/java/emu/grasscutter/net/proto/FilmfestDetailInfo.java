@@ -623,7 +623,7 @@ public final class FilmfestDetailInfo extends com.google.protobuf.GeneratedFile 
           pMCABPLJKPI_.makeImmutable();
           result.pMCABPLJKPI_ = pMCABPLJKPI_;
         } else {
-          result.pMCABPLJKPI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(pMCABPLJKPIBuilder_.buildProtobufList());
+          result.pMCABPLJKPI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(pMCABPLJKPIBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -631,7 +631,7 @@ public final class FilmfestDetailInfo extends com.google.protobuf.GeneratedFile 
           gBMDMEALOKN_.makeImmutable();
           result.gBMDMEALOKN_ = gBMDMEALOKN_;
         } else {
-          result.gBMDMEALOKN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(gBMDMEALOKNBuilder_.buildProtobufList());
+          result.gBMDMEALOKN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(gBMDMEALOKNBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -643,7 +643,7 @@ public final class FilmfestDetailInfo extends com.google.protobuf.GeneratedFile 
           jPILEKLECHP_.makeImmutable();
           result.jPILEKLECHP_ = jPILEKLECHP_;
         } else {
-          result.jPILEKLECHP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(jPILEKLECHPBuilder_.buildProtobufList());
+          result.jPILEKLECHP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(jPILEKLECHPBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

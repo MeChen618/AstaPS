@@ -792,7 +792,7 @@ public final class BeyondLocalSequenceMoverMgrDefaultConfigDataOuterClass extend
           eHJBBHCLNNG_.makeImmutable();
           result.eHJBBHCLNNG_ = eHJBBHCLNNG_;
         } else {
-          result.eHJBBHCLNNG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eHJBBHCLNNGBuilder_.buildProtobufList());
+          result.eHJBBHCLNNG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(eHJBBHCLNNGBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {

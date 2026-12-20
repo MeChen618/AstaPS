@@ -395,7 +395,7 @@ public final class RefreshSeedOuterClass extends com.google.protobuf.GeneratedFi
           posList_.makeImmutable();
           result.posList_ = posList_;
         } else {
-          result.posList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(posListBuilder_.buildProtobufList());
+          result.posList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(posListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -395,7 +395,7 @@ public final class BeyondPlayerSocialDisplayCostumeInfoOuterClass extends com.go
           hDODNBPMCPN_.makeImmutable();
           result.hDODNBPMCPN_ = hDODNBPMCPN_;
         } else {
-          result.hDODNBPMCPN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(hDODNBPMCPNBuilder_.buildProtobufList());
+          result.hDODNBPMCPN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(hDODNBPMCPNBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

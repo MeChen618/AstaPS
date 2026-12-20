@@ -395,7 +395,7 @@ public final class HitDetectionCompOuterClass extends com.google.protobuf.Genera
           nLIJKNLFPOL_.makeImmutable();
           result.nLIJKNLFPOL_ = nLIJKNLFPOL_;
         } else {
-          result.nLIJKNLFPOL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(nLIJKNLFPOLBuilder_.buildProtobufList());
+          result.nLIJKNLFPOL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(nLIJKNLFPOLBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

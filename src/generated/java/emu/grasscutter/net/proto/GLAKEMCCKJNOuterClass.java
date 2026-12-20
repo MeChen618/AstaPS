@@ -436,7 +436,7 @@ public final class GLAKEMCCKJNOuterClass extends com.google.protobuf.GeneratedFi
           ePPMABIGGDG_.makeImmutable();
           result.ePPMABIGGDG_ = ePPMABIGGDG_;
         } else {
-          result.ePPMABIGGDG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(ePPMABIGGDGBuilder_.buildProtobufList());
+          result.ePPMABIGGDG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(ePPMABIGGDGBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

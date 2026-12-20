@@ -666,7 +666,7 @@ public final class BeyondCustomShopSellGoodConfigOuterClass extends com.google.p
           iKBMOIFJFEM_.makeImmutable();
           result.iKBMOIFJFEM_ = iKBMOIFJFEM_;
         } else {
-          result.iKBMOIFJFEM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(iKBMOIFJFEMBuilder_.buildProtobufList());
+          result.iKBMOIFJFEM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(iKBMOIFJFEMBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {

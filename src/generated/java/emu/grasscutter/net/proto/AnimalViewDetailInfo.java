@@ -395,7 +395,7 @@ public final class AnimalViewDetailInfo extends com.google.protobuf.GeneratedFil
           iBPBBPMAHIN_.makeImmutable();
           result.iBPBBPMAHIN_ = iBPBBPMAHIN_;
         } else {
-          result.iBPBBPMAHIN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(iBPBBPMAHINBuilder_.buildProtobufList());
+          result.iBPBBPMAHIN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(iBPBBPMAHINBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -395,7 +395,7 @@ public final class BeyondLocalUgcAiSkillParameterDataOuterClass extends com.goog
           hLGFGNFKMKP_.makeImmutable();
           result.hLGFGNFKMKP_ = hLGFGNFKMKP_;
         } else {
-          result.hLGFGNFKMKP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(hLGFGNFKMKPBuilder_.buildProtobufList());
+          result.hLGFGNFKMKP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(hLGFGNFKMKPBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

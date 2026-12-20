@@ -1485,7 +1485,7 @@ public final class OnlinePlayerInfoOuterClass extends com.google.protobuf.Genera
           BeyondProfileTagList_.makeImmutable();
           result.BeyondProfileTagList_ = BeyondProfileTagList_;
         } else {
-          result.BeyondProfileTagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(BeyondProfileTagListBuilder_.buildProtobufList());
+          result.BeyondProfileTagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(BeyondProfileTagListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00200000) != 0)) {

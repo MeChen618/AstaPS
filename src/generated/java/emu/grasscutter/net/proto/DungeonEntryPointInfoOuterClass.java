@@ -523,7 +523,7 @@ public final class DungeonEntryPointInfoOuterClass extends com.google.protobuf.G
           dungeonEntryList_.makeImmutable();
           result.dungeonEntryList_ = dungeonEntryList_;
         } else {
-          result.dungeonEntryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dungeonEntryListBuilder_.buildProtobufList());
+          result.dungeonEntryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(dungeonEntryListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {

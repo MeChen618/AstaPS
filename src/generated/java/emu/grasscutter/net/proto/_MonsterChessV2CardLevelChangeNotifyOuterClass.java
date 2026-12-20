@@ -438,7 +438,7 @@ public final class _MonsterChessV2CardLevelChangeNotifyOuterClass extends com.go
           kAOBCJNHINA_.makeImmutable();
           result.kAOBCJNHINA_ = kAOBCJNHINA_;
         } else {
-          result.kAOBCJNHINA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(kAOBCJNHINABuilder_.buildProtobufList());
+          result.kAOBCJNHINA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(kAOBCJNHINABuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -525,7 +525,7 @@ public final class BeyondPCGGeneratorConfigDataRuleOuterClass extends com.google
           aHNNGLDCBND_.makeImmutable();
           result.aHNNGLDCBND_ = aHNNGLDCBND_;
         } else {
-          result.aHNNGLDCBND_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(aHNNGLDCBNDBuilder_.buildProtobufList());
+          result.aHNNGLDCBND_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(aHNNGLDCBNDBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

@@ -395,7 +395,7 @@ public final class MuqadasPotionActivityDetailInfoOuterClass extends com.google.
           muqadasPotionLevelDataList_.makeImmutable();
           result.muqadasPotionLevelDataList_ = muqadasPotionLevelDataList_;
         } else {
-          result.muqadasPotionLevelDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(muqadasPotionLevelDataListBuilder_.buildProtobufList());
+          result.muqadasPotionLevelDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(muqadasPotionLevelDataListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -395,7 +395,7 @@ public final class BeyondMonsterAiParamTemplateData__LocalOuterClass extends com
           iAPFHJELKBM_.makeImmutable();
           result.iAPFHJELKBM_ = iAPFHJELKBM_;
         } else {
-          result.iAPFHJELKBM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(iAPFHJELKBMBuilder_.buildProtobufList());
+          result.iAPFHJELKBM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(iAPFHJELKBMBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

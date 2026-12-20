@@ -475,7 +475,7 @@ public final class NameplateCompOuterClass extends com.google.protobuf.Generated
           gJDAFMEEKOO_.makeImmutable();
           result.gJDAFMEEKOO_ = gJDAFMEEKOO_;
         } else {
-          result.gJDAFMEEKOO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(gJDAFMEEKOOBuilder_.buildProtobufList());
+          result.gJDAFMEEKOO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(gJDAFMEEKOOBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

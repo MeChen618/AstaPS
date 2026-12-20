@@ -583,7 +583,7 @@ public final class BeyondLocalChatConfigDataOuterClass extends com.google.protob
           channelList_.makeImmutable();
           result.channelList_ = channelList_;
         } else {
-          result.channelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(channelListBuilder_.buildProtobufList());
+          result.channelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(channelListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

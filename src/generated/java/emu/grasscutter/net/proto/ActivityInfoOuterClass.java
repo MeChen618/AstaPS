@@ -13827,7 +13827,7 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
           watcherInfoList_.makeImmutable();
           result.watcherInfoList_ = watcherInfoList_;
         } else {
-          result.watcherInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(watcherInfoListBuilder_.buildProtobufList());
+          result.watcherInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(watcherInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
@@ -13871,7 +13871,7 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
           activityPushTipsDataList_.makeImmutable();
           result.activityPushTipsDataList_ = activityPushTipsDataList_;
         } else {
-          result.activityPushTipsDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(activityPushTipsDataListBuilder_.buildProtobufList());
+          result.activityPushTipsDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(activityPushTipsDataListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00020000) != 0)) {

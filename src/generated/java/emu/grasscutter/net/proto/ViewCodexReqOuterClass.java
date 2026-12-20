@@ -403,7 +403,7 @@ public final class ViewCodexReqOuterClass extends com.google.protobuf.GeneratedF
           typeDataList_.makeImmutable();
           result.typeDataList_ = typeDataList_;
         } else {
-          result.typeDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(typeDataListBuilder_.buildProtobufList());
+          result.typeDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(typeDataListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

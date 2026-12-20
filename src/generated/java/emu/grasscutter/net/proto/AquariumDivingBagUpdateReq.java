@@ -653,7 +653,7 @@ public final class AquariumDivingBagUpdateReq extends com.google.protobuf.Genera
           PickupItemList_.makeImmutable();
           result.PickupItemList_ = PickupItemList_;
         } else {
-          result.PickupItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(PickupItemListBuilder_.buildProtobufList());
+          result.PickupItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(PickupItemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -661,7 +661,7 @@ public final class AquariumDivingBagUpdateReq extends com.google.protobuf.Genera
           dropItemList_.makeImmutable();
           result.dropItemList_ = dropItemList_;
         } else {
-          result.dropItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dropItemListBuilder_.buildProtobufList());
+          result.dropItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(dropItemListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

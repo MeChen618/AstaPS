@@ -469,7 +469,7 @@ public final class GCGGetArenaHonorCharacterInfoRspOuterClass extends com.google
           aPKNHNNGFAN_.makeImmutable();
           result.aPKNHNNGFAN_ = aPKNHNNGFAN_;
         } else {
-          result.aPKNHNNGFAN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(aPKNHNNGFANBuilder_.buildProtobufList());
+          result.aPKNHNNGFAN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(aPKNHNNGFANBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -561,7 +561,7 @@ public final class CharMasterInfoUpdateNotify extends com.google.protobuf.Genera
           CharMasterKeyInfoList_.makeImmutable();
           result.CharMasterKeyInfoList_ = CharMasterKeyInfoList_;
         } else {
-          result.CharMasterKeyInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(CharMasterKeyInfoListBuilder_.buildProtobufList());
+          result.CharMasterKeyInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(CharMasterKeyInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -569,7 +569,7 @@ public final class CharMasterInfoUpdateNotify extends com.google.protobuf.Genera
           levelInfoList_.makeImmutable();
           result.levelInfoList_ = levelInfoList_;
         } else {
-          result.levelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(levelInfoListBuilder_.buildProtobufList());
+          result.levelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(levelInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

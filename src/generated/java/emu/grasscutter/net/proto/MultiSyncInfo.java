@@ -395,7 +395,7 @@ public final class MultiSyncInfo extends com.google.protobuf.GeneratedFile {
           eLGONCMEGDA_.makeImmutable();
           result.eLGONCMEGDA_ = eLGONCMEGDA_;
         } else {
-          result.eLGONCMEGDA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eLGONCMEGDABuilder_.buildProtobufList());
+          result.eLGONCMEGDA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(eLGONCMEGDABuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -395,7 +395,7 @@ public final class WelfareDetailInfo extends com.google.protobuf.GeneratedFile {
           oJBDDDLJNLO_.makeImmutable();
           result.oJBDDDLJNLO_ = oJBDDDLJNLO_;
         } else {
-          result.oJBDDDLJNLO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(oJBDDDLJNLOBuilder_.buildProtobufList());
+          result.oJBDDDLJNLO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(oJBDDDLJNLOBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -563,7 +563,7 @@ public final class BeyondLocalAnnouncementRuleDataOuterClass extends com.google.
           pIBJILGGEFH_.makeImmutable();
           result.pIBJILGGEFH_ = pIBJILGGEFH_;
         } else {
-          result.pIBJILGGEFH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(pIBJILGGEFHBuilder_.buildProtobufList());
+          result.pIBJILGGEFH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(pIBJILGGEFHBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

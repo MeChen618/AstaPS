@@ -2257,7 +2257,7 @@ public final class InstructionGraphNodeConfigOuterClass extends com.google.proto
           cAJPAEIDCNE_.makeImmutable();
           result.cAJPAEIDCNE_ = cAJPAEIDCNE_;
         } else {
-          result.cAJPAEIDCNE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cAJPAEIDCNEBuilder_.buildProtobufList());
+          result.cAJPAEIDCNE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(cAJPAEIDCNEBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -2265,7 +2265,7 @@ public final class InstructionGraphNodeConfigOuterClass extends com.google.proto
           inPinList_.makeImmutable();
           result.inPinList_ = inPinList_;
         } else {
-          result.inPinList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(inPinListBuilder_.buildProtobufList());
+          result.inPinList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(inPinListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -2273,7 +2273,7 @@ public final class InstructionGraphNodeConfigOuterClass extends com.google.proto
           outPinList_.makeImmutable();
           result.outPinList_ = outPinList_;
         } else {
-          result.outPinList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(outPinListBuilder_.buildProtobufList());
+          result.outPinList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(outPinListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -2281,7 +2281,7 @@ public final class InstructionGraphNodeConfigOuterClass extends com.google.proto
           inParamList_.makeImmutable();
           result.inParamList_ = inParamList_;
         } else {
-          result.inParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(inParamListBuilder_.buildProtobufList());
+          result.inParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(inParamListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
@@ -2289,7 +2289,7 @@ public final class InstructionGraphNodeConfigOuterClass extends com.google.proto
           outParamList_.makeImmutable();
           result.outParamList_ = outParamList_;
         } else {
-          result.outParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(outParamListBuilder_.buildProtobufList());
+          result.outParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(outParamListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
@@ -2297,7 +2297,7 @@ public final class InstructionGraphNodeConfigOuterClass extends com.google.proto
           lNFGNKBNILC_.makeImmutable();
           result.lNFGNKBNILC_ = lNFGNKBNILC_;
         } else {
-          result.lNFGNKBNILC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(lNFGNKBNILCBuilder_.buildProtobufList());
+          result.lNFGNKBNILC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(lNFGNKBNILCBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
@@ -2305,7 +2305,7 @@ public final class InstructionGraphNodeConfigOuterClass extends com.google.proto
           extraParamList_.makeImmutable();
           result.extraParamList_ = extraParamList_;
         } else {
-          result.extraParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(extraParamListBuilder_.buildProtobufList());
+          result.extraParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(extraParamListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
@@ -2313,7 +2313,7 @@ public final class InstructionGraphNodeConfigOuterClass extends com.google.proto
           tagList_.makeImmutable();
           result.tagList_ = tagList_;
         } else {
-          result.tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(tagListBuilder_.buildProtobufList());
+          result.tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(tagListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
@@ -2353,7 +2353,7 @@ public final class InstructionGraphNodeConfigOuterClass extends com.google.proto
           CardText_.makeImmutable();
           result.CardText_ = CardText_;
         } else {
-          result.CardText_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(CardTextBuilder_.buildProtobufList());
+          result.CardText_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(CardTextBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00040000) != 0)) {

@@ -531,7 +531,7 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
           playerLocList_.makeImmutable();
           result.playerLocList_ = playerLocList_;
         } else {
-          result.playerLocList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(playerLocListBuilder_.buildProtobufList());
+          result.playerLocList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(playerLocListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -539,7 +539,7 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
           vehicleLocList_.makeImmutable();
           result.vehicleLocList_ = vehicleLocList_;
         } else {
-          result.vehicleLocList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(vehicleLocListBuilder_.buildProtobufList());
+          result.vehicleLocList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(vehicleLocListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

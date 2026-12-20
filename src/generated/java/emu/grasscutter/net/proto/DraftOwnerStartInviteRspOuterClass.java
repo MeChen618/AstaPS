@@ -498,7 +498,7 @@ public final class DraftOwnerStartInviteRspOuterClass extends com.google.protobu
           inviteFailInfoList_.makeImmutable();
           result.inviteFailInfoList_ = inviteFailInfoList_;
         } else {
-          result.inviteFailInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(inviteFailInfoListBuilder_.buildProtobufList());
+          result.inviteFailInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(inviteFailInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

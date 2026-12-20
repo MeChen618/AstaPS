@@ -600,7 +600,7 @@ public final class MultiCharacterDungeonSettleInfo extends com.google.protobuf.G
           teamInfoList_.makeImmutable();
           result.teamInfoList_ = teamInfoList_;
         } else {
-          result.teamInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(teamInfoListBuilder_.buildProtobufList());
+          result.teamInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(teamInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {

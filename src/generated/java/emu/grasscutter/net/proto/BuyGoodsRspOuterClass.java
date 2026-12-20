@@ -490,7 +490,7 @@ public final class BuyGoodsRspOuterClass extends com.google.protobuf.GeneratedFi
           goodsList_.makeImmutable();
           result.goodsList_ = goodsList_;
         } else {
-          result.goodsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(goodsListBuilder_.buildProtobufList());
+          result.goodsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(goodsListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

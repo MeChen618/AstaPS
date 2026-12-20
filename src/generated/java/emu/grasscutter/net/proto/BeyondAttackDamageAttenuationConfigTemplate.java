@@ -395,7 +395,7 @@ public final class BeyondAttackDamageAttenuationConfigTemplate extends com.googl
           aBKPBIAFCBI_.makeImmutable();
           result.aBKPBIAFCBI_ = aBKPBIAFCBI_;
         } else {
-          result.aBKPBIAFCBI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(aBKPBIAFCBIBuilder_.buildProtobufList());
+          result.aBKPBIAFCBI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(aBKPBIAFCBIBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

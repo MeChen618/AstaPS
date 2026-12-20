@@ -437,7 +437,7 @@ public final class RoleCombatGetRentalAvatarInfoReqOuterClass extends com.google
           rentalAvatarQueryList_.makeImmutable();
           result.rentalAvatarQueryList_ = rentalAvatarQueryList_;
         } else {
-          result.rentalAvatarQueryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(rentalAvatarQueryListBuilder_.buildProtobufList());
+          result.rentalAvatarQueryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(rentalAvatarQueryListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

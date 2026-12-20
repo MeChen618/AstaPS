@@ -395,7 +395,7 @@ public final class BeyondLocalLevelMeasureLineListDataOuterClass extends com.goo
           measureLines_.makeImmutable();
           result.measureLines_ = measureLines_;
         } else {
-          result.measureLines_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(measureLinesBuilder_.buildProtobufList());
+          result.measureLines_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(measureLinesBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -395,7 +395,7 @@ public final class TemplateText extends com.google.protobuf.GeneratedFile {
           iHDGFICOGAB_.makeImmutable();
           result.iHDGFICOGAB_ = iHDGFICOGAB_;
         } else {
-          result.iHDGFICOGAB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(iHDGFICOGABBuilder_.buildProtobufList());
+          result.iHDGFICOGAB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(iHDGFICOGABBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -760,7 +760,7 @@ public final class QueryPathRspOuterClass extends com.google.protobuf.GeneratedF
           dMPIHLPKKBN_.makeImmutable();
           result.dMPIHLPKKBN_ = dMPIHLPKKBN_;
         } else {
-          result.dMPIHLPKKBN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dMPIHLPKKBNBuilder_.buildProtobufList());
+          result.dMPIHLPKKBN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(dMPIHLPKKBNBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -776,7 +776,7 @@ public final class QueryPathRspOuterClass extends com.google.protobuf.GeneratedF
           corners_.makeImmutable();
           result.corners_ = corners_;
         } else {
-          result.corners_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cornersBuilder_.buildProtobufList());
+          result.corners_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(cornersBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {

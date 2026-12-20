@@ -494,7 +494,7 @@ public final class UgcVennessaEventBattleBriefInfo extends com.google.protobuf.G
           hCAEJHFJAOK_.makeImmutable();
           result.hCAEJHFJAOK_ = hCAEJHFJAOK_;
         } else {
-          result.hCAEJHFJAOK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(hCAEJHFJAOKBuilder_.buildProtobufList());
+          result.hCAEJHFJAOK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(hCAEJHFJAOKBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

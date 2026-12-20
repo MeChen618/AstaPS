@@ -746,7 +746,7 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
           routePoints_.makeImmutable();
           result.routePoints_ = routePoints_;
         } else {
-          result.routePoints_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(routePointsBuilder_.buildProtobufList());
+          result.routePoints_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(routePointsBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

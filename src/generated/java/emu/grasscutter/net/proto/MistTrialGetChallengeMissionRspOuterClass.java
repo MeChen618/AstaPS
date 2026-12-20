@@ -465,7 +465,7 @@ public final class MistTrialGetChallengeMissionRspOuterClass extends com.google.
           missionInfoList_.makeImmutable();
           result.missionInfoList_ = missionInfoList_;
         } else {
-          result.missionInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(missionInfoListBuilder_.buildProtobufList());
+          result.missionInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(missionInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

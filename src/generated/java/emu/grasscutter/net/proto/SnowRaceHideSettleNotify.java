@@ -774,7 +774,7 @@ public final class SnowRaceHideSettleNotify extends com.google.protobuf.Generate
           scoreList_.makeImmutable();
           result.scoreList_ = scoreList_;
         } else {
-          result.scoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(scoreListBuilder_.buildProtobufList());
+          result.scoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(scoreListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
@@ -786,7 +786,7 @@ public final class SnowRaceHideSettleNotify extends com.google.protobuf.Generate
           SettleList_.makeImmutable();
           result.SettleList_ = SettleList_;
         } else {
-          result.SettleList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(SettleListBuilder_.buildProtobufList());
+          result.SettleList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(SettleListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {

@@ -444,7 +444,7 @@ public final class ShowMessageNotifyOuterClass extends com.google.protobuf.Gener
           params_.makeImmutable();
           result.params_ = params_;
         } else {
-          result.params_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(paramsBuilder_.buildProtobufList());
+          result.params_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(paramsBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

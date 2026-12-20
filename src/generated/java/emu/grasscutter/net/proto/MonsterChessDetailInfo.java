@@ -395,7 +395,7 @@ public final class MonsterChessDetailInfo extends com.google.protobuf.GeneratedF
           MonsterChessRecordInfo_.makeImmutable();
           result.MonsterChessRecordInfo_ = MonsterChessRecordInfo_;
         } else {
-          result.MonsterChessRecordInfo_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(MonsterChessRecordInfoBuilder_.buildProtobufList());
+          result.MonsterChessRecordInfo_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(MonsterChessRecordInfoBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

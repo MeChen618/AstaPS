@@ -1001,7 +1001,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
           RewardPlanOptionList_.makeImmutable();
           result.RewardPlanOptionList_ = RewardPlanOptionList_;
         } else {
-          result.RewardPlanOptionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(RewardPlanOptionListBuilder_.buildProtobufList());
+          result.RewardPlanOptionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(RewardPlanOptionListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
@@ -1041,7 +1041,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
           rewardTakenList_.makeImmutable();
           result.rewardTakenList_ = rewardTakenList_;
         } else {
-          result.rewardTakenList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(rewardTakenListBuilder_.buildProtobufList());
+          result.rewardTakenList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(rewardTakenListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -395,7 +395,7 @@ public final class BeyondLocalArchiveGlobalTimerCollectionOuterClass extends com
           countdownList_.makeImmutable();
           result.countdownList_ = countdownList_;
         } else {
-          result.countdownList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(countdownListBuilder_.buildProtobufList());
+          result.countdownList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(countdownListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

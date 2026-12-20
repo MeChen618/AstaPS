@@ -463,7 +463,7 @@ public final class EquipStuff extends com.google.protobuf.GeneratedFile {
           gCCNFAJDJHI_.makeImmutable();
           result.gCCNFAJDJHI_ = gCCNFAJDJHI_;
         } else {
-          result.gCCNFAJDJHI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(gCCNFAJDJHIBuilder_.buildProtobufList());
+          result.gCCNFAJDJHI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(gCCNFAJDJHIBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -666,7 +666,7 @@ public final class LeyLineChallengeCommitRecordRspOuterClass extends com.google.
           recordList_.makeImmutable();
           result.recordList_ = recordList_;
         } else {
-          result.recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(recordListBuilder_.buildProtobufList());
+          result.recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(recordListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -678,7 +678,7 @@ public final class LeyLineChallengeCommitRecordRspOuterClass extends com.google.
           avatarRecordList_.makeImmutable();
           result.avatarRecordList_ = avatarRecordList_;
         } else {
-          result.avatarRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(avatarRecordListBuilder_.buildProtobufList());
+          result.avatarRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(avatarRecordListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

@@ -473,7 +473,7 @@ public final class SceneEntityUpdateNotifyOuterClass extends com.google.protobuf
           entityList_.makeImmutable();
           result.entityList_ = entityList_;
         } else {
-          result.entityList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(entityListBuilder_.buildProtobufList());
+          result.entityList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(entityListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

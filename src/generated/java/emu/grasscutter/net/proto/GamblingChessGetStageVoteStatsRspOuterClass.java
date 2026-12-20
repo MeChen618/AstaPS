@@ -465,7 +465,7 @@ public final class GamblingChessGetStageVoteStatsRspOuterClass extends com.googl
           voteStatsList_.makeImmutable();
           result.voteStatsList_ = voteStatsList_;
         } else {
-          result.voteStatsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(voteStatsListBuilder_.buildProtobufList());
+          result.voteStatsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(voteStatsListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

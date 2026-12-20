@@ -428,7 +428,7 @@ public final class BeyondChipCustomEntryTrialConfigOuterClass extends com.google
           structList_.makeImmutable();
           result.structList_ = structList_;
         } else {
-          result.structList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(structListBuilder_.buildProtobufList());
+          result.structList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(structListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

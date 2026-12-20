@@ -661,7 +661,7 @@ public final class LODCKAGDJMLOuterClass extends com.google.protobuf.GeneratedFi
           lNFGNKBNILC_.makeImmutable();
           result.lNFGNKBNILC_ = lNFGNKBNILC_;
         } else {
-          result.lNFGNKBNILC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(lNFGNKBNILCBuilder_.buildProtobufList());
+          result.lNFGNKBNILC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(lNFGNKBNILCBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {

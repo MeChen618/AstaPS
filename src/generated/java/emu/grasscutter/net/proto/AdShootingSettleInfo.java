@@ -671,7 +671,7 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
           gDAHNEDFMPK_.makeImmutable();
           result.gDAHNEDFMPK_ = gDAHNEDFMPK_;
         } else {
-          result.gDAHNEDFMPK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(gDAHNEDFMPKBuilder_.buildProtobufList());
+          result.gDAHNEDFMPK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(gDAHNEDFMPKBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

@@ -1544,7 +1544,7 @@ public final class FriendBriefOuterClass extends com.google.protobuf.GeneratedFi
           showAvatarInfoList_.makeImmutable();
           result.showAvatarInfoList_ = showAvatarInfoList_;
         } else {
-          result.showAvatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(showAvatarInfoListBuilder_.buildProtobufList());
+          result.showAvatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(showAvatarInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00040000) != 0)) {

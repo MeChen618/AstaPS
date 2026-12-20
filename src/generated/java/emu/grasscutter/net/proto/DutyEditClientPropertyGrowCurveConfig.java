@@ -395,7 +395,7 @@ public final class DutyEditClientPropertyGrowCurveConfig extends com.google.prot
           cIPBKFFMJLI_.makeImmutable();
           result.cIPBKFFMJLI_ = cIPBKFFMJLI_;
         } else {
-          result.cIPBKFFMJLI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cIPBKFFMJLIBuilder_.buildProtobufList());
+          result.cIPBKFFMJLI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(cIPBKFFMJLIBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

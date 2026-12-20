@@ -403,7 +403,7 @@ public final class BeyondChatChannelDataNotify extends com.google.protobuf.Gener
           BeyondChannelInfoList_.makeImmutable();
           result.BeyondChannelInfoList_ = BeyondChannelInfoList_;
         } else {
-          result.BeyondChannelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(BeyondChannelInfoListBuilder_.buildProtobufList());
+          result.BeyondChannelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(BeyondChannelInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

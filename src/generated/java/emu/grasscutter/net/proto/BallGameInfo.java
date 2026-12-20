@@ -1149,7 +1149,7 @@ public final class BallGameInfo extends com.google.protobuf.GeneratedFile {
           playerInfoList_.makeImmutable();
           result.playerInfoList_ = playerInfoList_;
         } else {
-          result.playerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(playerInfoListBuilder_.buildProtobufList());
+          result.playerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(playerInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -1157,7 +1157,7 @@ public final class BallGameInfo extends com.google.protobuf.GeneratedFile {
           hPGJLPBPNIJ_.makeImmutable();
           result.hPGJLPBPNIJ_ = hPGJLPBPNIJ_;
         } else {
-          result.hPGJLPBPNIJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(hPGJLPBPNIJBuilder_.buildProtobufList());
+          result.hPGJLPBPNIJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(hPGJLPBPNIJBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

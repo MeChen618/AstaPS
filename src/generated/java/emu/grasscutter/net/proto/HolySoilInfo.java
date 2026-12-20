@@ -512,7 +512,7 @@ public final class HolySoilInfo extends com.google.protobuf.GeneratedFile {
           StateInfoList_.makeImmutable();
           result.StateInfoList_ = StateInfoList_;
         } else {
-          result.StateInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(StateInfoListBuilder_.buildProtobufList());
+          result.StateInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(StateInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

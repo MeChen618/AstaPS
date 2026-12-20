@@ -674,7 +674,7 @@ public final class ObstacleModifyNotifyOuterClass extends com.google.protobuf.Ge
           addObstacles_.makeImmutable();
           result.addObstacles_ = addObstacles_;
         } else {
-          result.addObstacles_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(addObstaclesBuilder_.buildProtobufList());
+          result.addObstacles_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(addObstaclesBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

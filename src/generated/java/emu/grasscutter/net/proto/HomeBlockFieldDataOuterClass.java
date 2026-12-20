@@ -613,7 +613,7 @@ public final class HomeBlockFieldDataOuterClass extends com.google.protobuf.Gene
           subFieldList_.makeImmutable();
           result.subFieldList_ = subFieldList_;
         } else {
-          result.subFieldList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(subFieldListBuilder_.buildProtobufList());
+          result.subFieldList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(subFieldListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

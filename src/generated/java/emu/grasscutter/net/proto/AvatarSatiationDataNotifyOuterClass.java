@@ -403,7 +403,7 @@ public final class AvatarSatiationDataNotifyOuterClass extends com.google.protob
           satiationDataList_.makeImmutable();
           result.satiationDataList_ = satiationDataList_;
         } else {
-          result.satiationDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(satiationDataListBuilder_.buildProtobufList());
+          result.satiationDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(satiationDataListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

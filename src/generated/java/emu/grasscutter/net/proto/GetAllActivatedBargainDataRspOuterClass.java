@@ -432,7 +432,7 @@ public final class GetAllActivatedBargainDataRspOuterClass extends com.google.pr
           snapshotList_.makeImmutable();
           result.snapshotList_ = snapshotList_;
         } else {
-          result.snapshotList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(snapshotListBuilder_.buildProtobufList());
+          result.snapshotList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(snapshotListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

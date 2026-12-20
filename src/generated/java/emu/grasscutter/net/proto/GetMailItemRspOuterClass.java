@@ -607,7 +607,7 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
           itemList_.makeImmutable();
           result.itemList_ = itemList_;
         } else {
-          result.itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(itemListBuilder_.buildProtobufList());
+          result.itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(itemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -619,7 +619,7 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
           BeyondItemHint_.makeImmutable();
           result.BeyondItemHint_ = BeyondItemHint_;
         } else {
-          result.BeyondItemHint_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(BeyondItemHintBuilder_.buildProtobufList());
+          result.BeyondItemHint_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(BeyondItemHintBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

@@ -520,7 +520,7 @@ public final class InBattleMechanicusPlayerInfoOuterClass extends com.google.pro
           buildingList_.makeImmutable();
           result.buildingList_ = buildingList_;
         } else {
-          result.buildingList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(buildingListBuilder_.buildProtobufList());
+          result.buildingList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(buildingListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

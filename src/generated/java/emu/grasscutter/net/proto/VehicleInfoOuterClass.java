@@ -544,7 +544,7 @@ public final class VehicleInfoOuterClass extends com.google.protobuf.GeneratedFi
           memberList_.makeImmutable();
           result.memberList_ = memberList_;
         } else {
-          result.memberList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(memberListBuilder_.buildProtobufList());
+          result.memberList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(memberListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

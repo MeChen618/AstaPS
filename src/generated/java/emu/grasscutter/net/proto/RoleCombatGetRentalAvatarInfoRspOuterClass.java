@@ -546,7 +546,7 @@ public final class RoleCombatGetRentalAvatarInfoRspOuterClass extends com.google
           showAvatarInfoList_.makeImmutable();
           result.showAvatarInfoList_ = showAvatarInfoList_;
         } else {
-          result.showAvatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(showAvatarInfoListBuilder_.buildProtobufList());
+          result.showAvatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(showAvatarInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

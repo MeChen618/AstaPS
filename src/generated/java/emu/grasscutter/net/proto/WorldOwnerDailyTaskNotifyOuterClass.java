@@ -469,7 +469,7 @@ public final class WorldOwnerDailyTaskNotifyOuterClass extends com.google.protob
           taskList_.makeImmutable();
           result.taskList_ = taskList_;
         } else {
-          result.taskList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(taskListBuilder_.buildProtobufList());
+          result.taskList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(taskListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -10581,7 +10581,7 @@ public final class BeyondExportAssetOuterClass extends com.google.protobuf.Gener
           dependencyGuidList_.makeImmutable();
           result.dependencyGuidList_ = dependencyGuidList_;
         } else {
-          result.dependencyGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dependencyGuidListBuilder_.buildProtobufList());
+          result.dependencyGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(dependencyGuidListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

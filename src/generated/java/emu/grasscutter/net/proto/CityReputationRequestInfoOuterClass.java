@@ -425,7 +425,7 @@ public final class CityReputationRequestInfoOuterClass extends com.google.protob
           requestInfoList_.makeImmutable();
           result.requestInfoList_ = requestInfoList_;
         } else {
-          result.requestInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(requestInfoListBuilder_.buildProtobufList());
+          result.requestInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(requestInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

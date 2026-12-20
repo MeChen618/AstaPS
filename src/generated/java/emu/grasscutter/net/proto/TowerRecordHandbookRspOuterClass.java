@@ -432,7 +432,7 @@ public final class TowerRecordHandbookRspOuterClass extends com.google.protobuf.
           monthlyDetailList_.makeImmutable();
           result.monthlyDetailList_ = monthlyDetailList_;
         } else {
-          result.monthlyDetailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(monthlyDetailListBuilder_.buildProtobufList());
+          result.monthlyDetailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(monthlyDetailListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

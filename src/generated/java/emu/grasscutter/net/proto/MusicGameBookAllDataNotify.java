@@ -987,7 +987,7 @@ public final class MusicGameBookAllDataNotify extends com.google.protobuf.Genera
           recordList_.makeImmutable();
           result.recordList_ = recordList_;
         } else {
-          result.recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(recordListBuilder_.buildProtobufList());
+          result.recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(recordListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {

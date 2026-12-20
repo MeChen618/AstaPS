@@ -570,7 +570,7 @@ public final class AquariumSellSettleInfo extends com.google.protobuf.GeneratedF
           eMPDAPEKOAH_.makeImmutable();
           result.eMPDAPEKOAH_ = eMPDAPEKOAH_;
         } else {
-          result.eMPDAPEKOAH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eMPDAPEKOAHBuilder_.buildProtobufList());
+          result.eMPDAPEKOAH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(eMPDAPEKOAHBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

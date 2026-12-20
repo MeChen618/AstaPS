@@ -403,7 +403,7 @@ public final class CoopRewardUpdateNotifyOuterClass extends com.google.protobuf.
           rewardList_.makeImmutable();
           result.rewardList_ = rewardList_;
         } else {
-          result.rewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(rewardListBuilder_.buildProtobufList());
+          result.rewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(rewardListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

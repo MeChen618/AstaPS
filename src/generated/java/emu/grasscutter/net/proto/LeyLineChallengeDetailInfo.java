@@ -980,7 +980,7 @@ public final class LeyLineChallengeDetailInfo extends com.google.protobuf.Genera
           leyLineChallengeScheduleRecordList_.makeImmutable();
           result.leyLineChallengeScheduleRecordList_ = leyLineChallengeScheduleRecordList_;
         } else {
-          result.leyLineChallengeScheduleRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(leyLineChallengeScheduleRecordListBuilder_.buildProtobufList());
+          result.leyLineChallengeScheduleRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(leyLineChallengeScheduleRecordListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -992,7 +992,7 @@ public final class LeyLineChallengeDetailInfo extends com.google.protobuf.Genera
           difficultyInfoList_.makeImmutable();
           result.difficultyInfoList_ = difficultyInfoList_;
         } else {
-          result.difficultyInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(difficultyInfoListBuilder_.buildProtobufList());
+          result.difficultyInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(difficultyInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
@@ -1000,7 +1000,7 @@ public final class LeyLineChallengeDetailInfo extends com.google.protobuf.Genera
           avatarSelectionList_.makeImmutable();
           result.avatarSelectionList_ = avatarSelectionList_;
         } else {
-          result.avatarSelectionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(avatarSelectionListBuilder_.buildProtobufList());
+          result.avatarSelectionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(avatarSelectionListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {

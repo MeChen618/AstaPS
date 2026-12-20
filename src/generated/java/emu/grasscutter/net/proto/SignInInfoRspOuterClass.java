@@ -432,7 +432,7 @@ public final class SignInInfoRspOuterClass extends com.google.protobuf.Generated
           signInInfoList_.makeImmutable();
           result.signInInfoList_ = signInInfoList_;
         } else {
-          result.signInInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(signInInfoListBuilder_.buildProtobufList());
+          result.signInInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(signInInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

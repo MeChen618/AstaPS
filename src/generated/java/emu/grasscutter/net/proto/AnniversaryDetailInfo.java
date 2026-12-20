@@ -796,7 +796,7 @@ public final class AnniversaryDetailInfo extends com.google.protobuf.GeneratedFi
           AnniversaryLevelVoteList_.makeImmutable();
           result.AnniversaryLevelVoteList_ = AnniversaryLevelVoteList_;
         } else {
-          result.AnniversaryLevelVoteList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(AnniversaryLevelVoteListBuilder_.buildProtobufList());
+          result.AnniversaryLevelVoteList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(AnniversaryLevelVoteListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {

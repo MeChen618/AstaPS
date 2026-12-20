@@ -426,7 +426,7 @@ public final class PolygonRegionSizeOuterClass extends com.google.protobuf.Gener
           pointList_.makeImmutable();
           result.pointList_ = pointList_;
         } else {
-          result.pointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(pointListBuilder_.buildProtobufList());
+          result.pointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(pointListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

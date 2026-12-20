@@ -496,7 +496,7 @@ public final class BeyondSequenceMoverMgrDefaultConfigOuterClass extends com.goo
           eHJBBHCLNNG_.makeImmutable();
           result.eHJBBHCLNNG_ = eHJBBHCLNNG_;
         } else {
-          result.eHJBBHCLNNG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eHJBBHCLNNGBuilder_.buildProtobufList());
+          result.eHJBBHCLNNG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(eHJBBHCLNNGBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

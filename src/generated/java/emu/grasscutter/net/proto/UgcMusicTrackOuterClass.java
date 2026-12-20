@@ -395,7 +395,7 @@ public final class UgcMusicTrackOuterClass extends com.google.protobuf.Generated
           musicNoteList_.makeImmutable();
           result.musicNoteList_ = musicNoteList_;
         } else {
-          result.musicNoteList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(musicNoteListBuilder_.buildProtobufList());
+          result.musicNoteList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(musicNoteListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

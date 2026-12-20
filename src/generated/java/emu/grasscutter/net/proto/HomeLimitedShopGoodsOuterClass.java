@@ -610,7 +610,7 @@ public final class HomeLimitedShopGoodsOuterClass extends com.google.protobuf.Ge
           costItemList_.makeImmutable();
           result.costItemList_ = costItemList_;
         } else {
-          result.costItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(costItemListBuilder_.buildProtobufList());
+          result.costItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(costItemListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

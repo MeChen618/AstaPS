@@ -478,7 +478,7 @@ public final class DiversityBattleSocialBrief extends com.google.protobuf.Genera
             cGKMPBLDLJG_.makeImmutable();
             result.cGKMPBLDLJG_ = cGKMPBLDLJG_;
           } else {
-            result.cGKMPBLDLJG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cGKMPBLDLJGBuilder_.buildProtobufList());
+            result.cGKMPBLDLJG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(cGKMPBLDLJGBuilder_.buildProtobufList());
           }
           }
           result.bitField0_ |= to_bitField0_;
@@ -1207,7 +1207,7 @@ public final class DiversityBattleSocialBrief extends com.google.protobuf.Genera
           teamList_.makeImmutable();
           result.teamList_ = teamList_;
         } else {
-          result.teamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(teamListBuilder_.buildProtobufList());
+          result.teamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(teamListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

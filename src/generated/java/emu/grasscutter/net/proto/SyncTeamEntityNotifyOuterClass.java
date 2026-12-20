@@ -436,7 +436,7 @@ public final class SyncTeamEntityNotifyOuterClass extends com.google.protobuf.Ge
           teamEntityInfoList_.makeImmutable();
           result.teamEntityInfoList_ = teamEntityInfoList_;
         } else {
-          result.teamEntityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(teamEntityInfoListBuilder_.buildProtobufList());
+          result.teamEntityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(teamEntityInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -395,7 +395,7 @@ public final class BreakoutSyncCreateConnectOuterClass extends com.google.protob
           uidInfoList_.makeImmutable();
           result.uidInfoList_ = uidInfoList_;
         } else {
-          result.uidInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(uidInfoListBuilder_.buildProtobufList());
+          result.uidInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(uidInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

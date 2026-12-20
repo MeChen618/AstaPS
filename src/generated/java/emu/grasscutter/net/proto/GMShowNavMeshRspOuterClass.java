@@ -461,7 +461,7 @@ public final class GMShowNavMeshRspOuterClass extends com.google.protobuf.Genera
           tiles_.makeImmutable();
           result.tiles_ = tiles_;
         } else {
-          result.tiles_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(tilesBuilder_.buildProtobufList());
+          result.tiles_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(tilesBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

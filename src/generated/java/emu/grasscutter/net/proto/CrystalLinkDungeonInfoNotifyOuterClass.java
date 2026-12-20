@@ -623,7 +623,7 @@ public final class CrystalLinkDungeonInfoNotifyOuterClass extends com.google.pro
           dungeonAvatarInfoList_.makeImmutable();
           result.dungeonAvatarInfoList_ = dungeonAvatarInfoList_;
         } else {
-          result.dungeonAvatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dungeonAvatarInfoListBuilder_.buildProtobufList());
+          result.dungeonAvatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(dungeonAvatarInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -631,7 +631,7 @@ public final class CrystalLinkDungeonInfoNotifyOuterClass extends com.google.pro
           buffInfoList_.makeImmutable();
           result.buffInfoList_ = buffInfoList_;
         } else {
-          result.buffInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(buffInfoListBuilder_.buildProtobufList());
+          result.buffInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(buffInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {

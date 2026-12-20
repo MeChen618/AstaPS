@@ -645,7 +645,7 @@ public final class BeyondLocalShopSellGoodConfigDataOuterClass extends com.googl
           sellPriceList_.makeImmutable();
           result.sellPriceList_ = sellPriceList_;
         } else {
-          result.sellPriceList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(sellPriceListBuilder_.buildProtobufList());
+          result.sellPriceList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(sellPriceListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

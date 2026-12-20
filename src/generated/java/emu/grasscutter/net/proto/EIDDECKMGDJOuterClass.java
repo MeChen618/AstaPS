@@ -486,7 +486,7 @@ public final class EIDDECKMGDJOuterClass extends com.google.protobuf.GeneratedFi
           cJHPOEGBCLK_.makeImmutable();
           result.cJHPOEGBCLK_ = cJHPOEGBCLK_;
         } else {
-          result.cJHPOEGBCLK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cJHPOEGBCLKBuilder_.buildProtobufList());
+          result.cJHPOEGBCLK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(cJHPOEGBCLKBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

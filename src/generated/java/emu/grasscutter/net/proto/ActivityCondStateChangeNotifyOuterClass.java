@@ -691,7 +691,7 @@ public final class ActivityCondStateChangeNotifyOuterClass extends com.google.pr
           disableTransferPointInteractionList_.makeImmutable();
           result.disableTransferPointInteractionList_ = disableTransferPointInteractionList_;
         } else {
-          result.disableTransferPointInteractionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(disableTransferPointInteractionListBuilder_.buildProtobufList());
+          result.disableTransferPointInteractionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(disableTransferPointInteractionListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

@@ -494,7 +494,7 @@ public final class BeyondCostumeSetDetail extends com.google.protobuf.GeneratedF
           PieceInfo_.makeImmutable();
           result.PieceInfo_ = PieceInfo_;
         } else {
-          result.PieceInfo_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(PieceInfoBuilder_.buildProtobufList());
+          result.PieceInfo_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(PieceInfoBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -502,7 +502,7 @@ public final class BeyondCostumeSetDetail extends com.google.protobuf.GeneratedF
           PieceAdjustment_.makeImmutable();
           result.PieceAdjustment_ = PieceAdjustment_;
         } else {
-          result.PieceAdjustment_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(PieceAdjustmentBuilder_.buildProtobufList());
+          result.PieceAdjustment_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(PieceAdjustmentBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

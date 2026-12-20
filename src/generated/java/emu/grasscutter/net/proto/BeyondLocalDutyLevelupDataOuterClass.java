@@ -560,7 +560,7 @@ public final class BeyondLocalDutyLevelupDataOuterClass extends com.google.proto
           eAEECBDPEJO_.makeImmutable();
           result.eAEECBDPEJO_ = eAEECBDPEJO_;
         } else {
-          result.eAEECBDPEJO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eAEECBDPEJOBuilder_.buildProtobufList());
+          result.eAEECBDPEJO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(eAEECBDPEJOBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

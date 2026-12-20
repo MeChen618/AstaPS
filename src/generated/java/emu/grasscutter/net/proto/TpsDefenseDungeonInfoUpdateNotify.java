@@ -479,7 +479,7 @@ public final class TpsDefenseDungeonInfoUpdateNotify extends com.google.protobuf
           TrapList_.makeImmutable();
           result.TrapList_ = TrapList_;
         } else {
-          result.TrapList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(TrapListBuilder_.buildProtobufList());
+          result.TrapList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(TrapListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

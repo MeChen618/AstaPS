@@ -436,7 +436,7 @@ public final class GetAvatarReliquaryFilterRspOuterClass extends com.google.prot
           paramList_.makeImmutable();
           result.paramList_ = paramList_;
         } else {
-          result.paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(paramListBuilder_.buildProtobufList());
+          result.paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(paramListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

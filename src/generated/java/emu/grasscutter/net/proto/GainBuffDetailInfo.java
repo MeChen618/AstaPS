@@ -672,7 +672,7 @@ public final class GainBuffDetailInfo extends com.google.protobuf.GeneratedFile 
             hPLBMFLHGCG_.makeImmutable();
             result.hPLBMFLHGCG_ = hPLBMFLHGCG_;
           } else {
-            result.hPLBMFLHGCG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(hPLBMFLHGCGBuilder_.buildProtobufList());
+            result.hPLBMFLHGCG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(hPLBMFLHGCGBuilder_.buildProtobufList());
           }
           }
           result.bitField0_ |= to_bitField0_;
@@ -1614,7 +1614,7 @@ public final class GainBuffDetailInfo extends com.google.protobuf.GeneratedFile 
           levelInfoList_.makeImmutable();
           result.levelInfoList_ = levelInfoList_;
         } else {
-          result.levelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(levelInfoListBuilder_.buildProtobufList());
+          result.levelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(levelInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

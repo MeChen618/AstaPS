@@ -424,7 +424,7 @@ public final class OAAOAPJEEGFOuterClass extends com.google.protobuf.GeneratedFi
           costList_.makeImmutable();
           result.costList_ = costList_;
         } else {
-          result.costList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(costListBuilder_.buildProtobufList());
+          result.costList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(costListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

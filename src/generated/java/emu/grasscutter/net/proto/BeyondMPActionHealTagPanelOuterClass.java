@@ -395,7 +395,7 @@ public final class BeyondMPActionHealTagPanelOuterClass extends com.google.proto
           fNJMKLLGHBL_.makeImmutable();
           result.fNJMKLLGHBL_ = fNJMKLLGHBL_;
         } else {
-          result.fNJMKLLGHBL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(fNJMKLLGHBLBuilder_.buildProtobufList());
+          result.fNJMKLLGHBL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(fNJMKLLGHBLBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

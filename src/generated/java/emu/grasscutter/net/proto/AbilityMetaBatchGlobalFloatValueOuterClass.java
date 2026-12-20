@@ -395,7 +395,7 @@ public final class AbilityMetaBatchGlobalFloatValueOuterClass extends com.google
           scalarValueEntries_.makeImmutable();
           result.scalarValueEntries_ = scalarValueEntries_;
         } else {
-          result.scalarValueEntries_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(scalarValueEntriesBuilder_.buildProtobufList());
+          result.scalarValueEntries_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(scalarValueEntriesBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

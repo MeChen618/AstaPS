@@ -395,7 +395,7 @@ public final class SeaLampV3CampInfoOuterClass extends com.google.protobuf.Gener
           stageInfoList_.makeImmutable();
           result.stageInfoList_ = stageInfoList_;
         } else {
-          result.stageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(stageInfoListBuilder_.buildProtobufList());
+          result.stageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(stageInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -751,7 +751,7 @@ public final class GCGReplayListEntryOuterClass extends com.google.protobuf.Gene
           playerBriefList_.makeImmutable();
           result.playerBriefList_ = playerBriefList_;
         } else {
-          result.playerBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(playerBriefListBuilder_.buildProtobufList());
+          result.playerBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(playerBriefListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -771,7 +771,7 @@ public final class GCGReplayListEntryOuterClass extends com.google.protobuf.Gene
           dAAGNNHJPHL_.makeImmutable();
           result.dAAGNNHJPHL_ = dAAGNNHJPHL_;
         } else {
-          result.dAAGNNHJPHL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dAAGNNHJPHLBuilder_.buildProtobufList());
+          result.dAAGNNHJPHL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(dAAGNNHJPHLBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {

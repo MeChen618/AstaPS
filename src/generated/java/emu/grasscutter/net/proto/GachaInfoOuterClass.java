@@ -1661,7 +1661,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
           gachaUpInfoList_.makeImmutable();
           result.gachaUpInfoList_ = gachaUpInfoList_;
         } else {
-          result.gachaUpInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(gachaUpInfoListBuilder_.buildProtobufList());
+          result.gachaUpInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(gachaUpInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x08000000) != 0)) {

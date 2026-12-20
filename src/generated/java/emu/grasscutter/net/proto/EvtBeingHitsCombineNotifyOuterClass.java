@@ -448,7 +448,7 @@ public final class EvtBeingHitsCombineNotifyOuterClass extends com.google.protob
           evtBeingHitInfoList_.makeImmutable();
           result.evtBeingHitInfoList_ = evtBeingHitInfoList_;
         } else {
-          result.evtBeingHitInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(evtBeingHitInfoListBuilder_.buildProtobufList());
+          result.evtBeingHitInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(evtBeingHitInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -454,7 +454,7 @@ public final class BounceConjuringActivityDetailInfoOuterClass extends com.googl
           chapterInfoList_.makeImmutable();
           result.chapterInfoList_ = chapterInfoList_;
         } else {
-          result.chapterInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(chapterInfoListBuilder_.buildProtobufList());
+          result.chapterInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(chapterInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

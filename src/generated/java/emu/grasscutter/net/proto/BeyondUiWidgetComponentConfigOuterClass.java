@@ -10727,7 +10727,7 @@ public final class BeyondUiWidgetComponentConfigOuterClass extends com.google.pr
           componentConfigList_.makeImmutable();
           result.componentConfigList_ = componentConfigList_;
         } else {
-          result.componentConfigList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(componentConfigListBuilder_.buildProtobufList());
+          result.componentConfigList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(componentConfigListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

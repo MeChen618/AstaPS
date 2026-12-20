@@ -459,7 +459,7 @@ public final class _UgcV2DetailInfoOuterClass extends com.google.protobuf.Genera
           OfficialLevelDataList_.makeImmutable();
           result.OfficialLevelDataList_ = OfficialLevelDataList_;
         } else {
-          result.OfficialLevelDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(OfficialLevelDataListBuilder_.buildProtobufList());
+          result.OfficialLevelDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(OfficialLevelDataListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

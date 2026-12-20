@@ -395,7 +395,7 @@ public final class AbilityMetaUpdateResourceGlobalValueOuterClass extends com.go
           UpdateValueList_.makeImmutable();
           result.UpdateValueList_ = UpdateValueList_;
         } else {
-          result.UpdateValueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(UpdateValueListBuilder_.buildProtobufList());
+          result.UpdateValueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(UpdateValueListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

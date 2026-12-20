@@ -491,7 +491,7 @@ public final class ComboJump extends com.google.protobuf.GeneratedFile {
           intervals_.makeImmutable();
           result.intervals_ = intervals_;
         } else {
-          result.intervals_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(intervalsBuilder_.buildProtobufList());
+          result.intervals_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(intervalsBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

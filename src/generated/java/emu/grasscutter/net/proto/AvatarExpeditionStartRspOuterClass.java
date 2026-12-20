@@ -683,7 +683,7 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
           ExpeditionBasicInfoList_.makeImmutable();
           result.ExpeditionBasicInfoList_ = ExpeditionBasicInfoList_;
         } else {
-          result.ExpeditionBasicInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(ExpeditionBasicInfoListBuilder_.buildProtobufList());
+          result.ExpeditionBasicInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(ExpeditionBasicInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

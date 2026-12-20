@@ -532,7 +532,7 @@ public final class GetUgcRecordBriefInfoRspOuterClass extends com.google.protobu
             briefInfoList_.makeImmutable();
             result.briefInfoList_ = briefInfoList_;
           } else {
-            result.briefInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(briefInfoListBuilder_.buildProtobufList());
+            result.briefInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(briefInfoListBuilder_.buildProtobufList());
           }
           }
           result.bitField0_ |= to_bitField0_;
@@ -1498,7 +1498,7 @@ public final class GetUgcRecordBriefInfoRspOuterClass extends com.google.protobu
           recordBriefInfoList_.makeImmutable();
           result.recordBriefInfoList_ = recordBriefInfoList_;
         } else {
-          result.recordBriefInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(recordBriefInfoListBuilder_.buildProtobufList());
+          result.recordBriefInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(recordBriefInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {

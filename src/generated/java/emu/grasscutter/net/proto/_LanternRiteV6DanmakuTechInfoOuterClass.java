@@ -541,7 +541,7 @@ public final class _LanternRiteV6DanmakuTechInfoOuterClass extends com.google.pr
           TechNodeIdLevelList_.makeImmutable();
           result.TechNodeIdLevelList_ = TechNodeIdLevelList_;
         } else {
-          result.TechNodeIdLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(TechNodeIdLevelListBuilder_.buildProtobufList());
+          result.TechNodeIdLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(TechNodeIdLevelListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

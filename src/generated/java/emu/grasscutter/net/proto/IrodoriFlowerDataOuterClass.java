@@ -471,7 +471,7 @@ public final class IrodoriFlowerDataOuterClass extends com.google.protobuf.Gener
           usedFlowerList_.makeImmutable();
           result.usedFlowerList_ = usedFlowerList_;
         } else {
-          result.usedFlowerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(usedFlowerListBuilder_.buildProtobufList());
+          result.usedFlowerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(usedFlowerListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

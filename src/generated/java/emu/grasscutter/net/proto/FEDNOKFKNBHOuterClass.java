@@ -395,7 +395,7 @@ public final class FEDNOKFKNBHOuterClass extends com.google.protobuf.GeneratedFi
           iLMEIBHADGK_.makeImmutable();
           result.iLMEIBHADGK_ = iLMEIBHADGK_;
         } else {
-          result.iLMEIBHADGK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(iLMEIBHADGKBuilder_.buildProtobufList());
+          result.iLMEIBHADGK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(iLMEIBHADGKBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

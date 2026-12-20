@@ -560,7 +560,7 @@ public final class GCGMsgPhaseChangeOuterClass extends com.google.protobuf.Gener
           allowControllerList_.makeImmutable();
           result.allowControllerList_ = allowControllerList_;
         } else {
-          result.allowControllerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(allowControllerListBuilder_.buildProtobufList());
+          result.allowControllerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(allowControllerListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

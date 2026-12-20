@@ -516,7 +516,7 @@ public final class GetLocalLegendInfoRsp extends com.google.protobuf.GeneratedFi
           monsterInfoList_.makeImmutable();
           result.monsterInfoList_ = monsterInfoList_;
         } else {
-          result.monsterInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(monsterInfoListBuilder_.buildProtobufList());
+          result.monsterInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(monsterInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

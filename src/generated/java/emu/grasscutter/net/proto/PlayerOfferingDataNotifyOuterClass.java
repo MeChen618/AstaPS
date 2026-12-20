@@ -403,7 +403,7 @@ public final class PlayerOfferingDataNotifyOuterClass extends com.google.protobu
           offeringDataList_.makeImmutable();
           result.offeringDataList_ = offeringDataList_;
         } else {
-          result.offeringDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(offeringDataListBuilder_.buildProtobufList());
+          result.offeringDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(offeringDataListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

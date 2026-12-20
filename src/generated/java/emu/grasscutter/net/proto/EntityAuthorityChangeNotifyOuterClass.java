@@ -403,7 +403,7 @@ public final class EntityAuthorityChangeNotifyOuterClass extends com.google.prot
           authorityChangeList_.makeImmutable();
           result.authorityChangeList_ = authorityChangeList_;
         } else {
-          result.authorityChangeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(authorityChangeListBuilder_.buildProtobufList());
+          result.authorityChangeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(authorityChangeListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -500,7 +500,7 @@ public final class BeyondLocalClientMultiLanguagePacketDataOuterClass extends co
           dataList_.makeImmutable();
           result.dataList_ = dataList_;
         } else {
-          result.dataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dataListBuilder_.buildProtobufList());
+          result.dataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(dataListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

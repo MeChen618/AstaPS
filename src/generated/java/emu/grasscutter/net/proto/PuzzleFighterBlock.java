@@ -457,7 +457,7 @@ public final class PuzzleFighterBlock extends com.google.protobuf.GeneratedFile 
           PuzzleFighterBrickTagList_.makeImmutable();
           result.PuzzleFighterBrickTagList_ = PuzzleFighterBrickTagList_;
         } else {
-          result.PuzzleFighterBrickTagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(PuzzleFighterBrickTagListBuilder_.buildProtobufList());
+          result.PuzzleFighterBrickTagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(PuzzleFighterBrickTagListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

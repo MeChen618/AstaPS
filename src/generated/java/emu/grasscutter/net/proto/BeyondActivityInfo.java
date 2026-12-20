@@ -1573,7 +1573,7 @@ public final class BeyondActivityInfo extends com.google.protobuf.GeneratedFile 
           watcherInfoList_.makeImmutable();
           result.watcherInfoList_ = watcherInfoList_;
         } else {
-          result.watcherInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(watcherInfoListBuilder_.buildProtobufList());
+          result.watcherInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(watcherInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {

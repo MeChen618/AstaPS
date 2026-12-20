@@ -621,7 +621,7 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
           avatarEnterInfo_.makeImmutable();
           result.avatarEnterInfo_ = avatarEnterInfo_;
         } else {
-          result.avatarEnterInfo_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(avatarEnterInfoBuilder_.buildProtobufList());
+          result.avatarEnterInfo_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(avatarEnterInfoBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

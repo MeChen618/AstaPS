@@ -494,7 +494,7 @@ public final class LostSamachurlDetailInfo extends com.google.protobuf.Generated
           cMGBGGCJDLB_.makeImmutable();
           result.cMGBGGCJDLB_ = cMGBGGCJDLB_;
         } else {
-          result.cMGBGGCJDLB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cMGBGGCJDLBBuilder_.buildProtobufList());
+          result.cMGBGGCJDLB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(cMGBGGCJDLBBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -502,7 +502,7 @@ public final class LostSamachurlDetailInfo extends com.google.protobuf.Generated
           mNEICNPKPAM_.makeImmutable();
           result.mNEICNPKPAM_ = mNEICNPKPAM_;
         } else {
-          result.mNEICNPKPAM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mNEICNPKPAMBuilder_.buildProtobufList());
+          result.mNEICNPKPAM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(mNEICNPKPAMBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -565,7 +565,7 @@ public final class LPJMEOOIPKCOuterClass extends com.google.protobuf.GeneratedFi
           gNGPEGENLCN_.makeImmutable();
           result.gNGPEGENLCN_ = gNGPEGENLCN_;
         } else {
-          result.gNGPEGENLCN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(gNGPEGENLCNBuilder_.buildProtobufList());
+          result.gNGPEGENLCN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(gNGPEGENLCNBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

@@ -403,7 +403,7 @@ public final class OneoffGatherPointDetectorDataNotifyOuterClass extends com.goo
           oneoffGatherPointDetectorDataList_.makeImmutable();
           result.oneoffGatherPointDetectorDataList_ = oneoffGatherPointDetectorDataList_;
         } else {
-          result.oneoffGatherPointDetectorDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(oneoffGatherPointDetectorDataListBuilder_.buildProtobufList());
+          result.oneoffGatherPointDetectorDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(oneoffGatherPointDetectorDataListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -403,7 +403,7 @@ public final class ClientAbilitiesInitFinishCombineNotifyOuterClass extends com.
           entityInvokeList_.makeImmutable();
           result.entityInvokeList_ = entityInvokeList_;
         } else {
-          result.entityInvokeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(entityInvokeListBuilder_.buildProtobufList());
+          result.entityInvokeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(entityInvokeListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

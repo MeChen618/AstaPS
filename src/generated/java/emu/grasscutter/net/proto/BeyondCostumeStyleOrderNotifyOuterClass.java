@@ -437,7 +437,7 @@ public final class BeyondCostumeStyleOrderNotifyOuterClass extends com.google.pr
           styleOrderList_.makeImmutable();
           result.styleOrderList_ = styleOrderList_;
         } else {
-          result.styleOrderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(styleOrderListBuilder_.buildProtobufList());
+          result.styleOrderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(styleOrderListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

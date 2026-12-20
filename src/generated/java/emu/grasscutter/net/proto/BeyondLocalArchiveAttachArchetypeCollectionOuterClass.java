@@ -494,7 +494,7 @@ public final class BeyondLocalArchiveAttachArchetypeCollectionOuterClass extends
           kLFCEDBNIFH_.makeImmutable();
           result.kLFCEDBNIFH_ = kLFCEDBNIFH_;
         } else {
-          result.kLFCEDBNIFH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(kLFCEDBNIFHBuilder_.buildProtobufList());
+          result.kLFCEDBNIFH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(kLFCEDBNIFHBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -502,7 +502,7 @@ public final class BeyondLocalArchiveAttachArchetypeCollectionOuterClass extends
           lOKFJJLFGBN_.makeImmutable();
           result.lOKFJJLFGBN_ = lOKFJJLFGBN_;
         } else {
-          result.lOKFJJLFGBN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(lOKFJJLFGBNBuilder_.buildProtobufList());
+          result.lOKFJJLFGBN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(lOKFJJLFGBNBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

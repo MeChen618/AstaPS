@@ -395,7 +395,7 @@ public final class BeyondClientEnvironmentLightInfoConfigOuterClass extends com.
           lightTemplateReference_.makeImmutable();
           result.lightTemplateReference_ = lightTemplateReference_;
         } else {
-          result.lightTemplateReference_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(lightTemplateReferenceBuilder_.buildProtobufList());
+          result.lightTemplateReference_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(lightTemplateReferenceBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

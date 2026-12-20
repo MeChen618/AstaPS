@@ -403,7 +403,7 @@ public final class PlayerInvestigationTargetNotifyOuterClass extends com.google.
           investigationTargetList_.makeImmutable();
           result.investigationTargetList_ = investigationTargetList_;
         } else {
-          result.investigationTargetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(investigationTargetListBuilder_.buildProtobufList());
+          result.investigationTargetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(investigationTargetListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -494,7 +494,7 @@ public final class LunaRiteDetailInfoOuterClass extends com.google.protobuf.Gene
           areaInfoList_.makeImmutable();
           result.areaInfoList_ = areaInfoList_;
         } else {
-          result.areaInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(areaInfoListBuilder_.buildProtobufList());
+          result.areaInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(areaInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -502,7 +502,7 @@ public final class LunaRiteDetailInfoOuterClass extends com.google.protobuf.Gene
           hintPoint_.makeImmutable();
           result.hintPoint_ = hintPoint_;
         } else {
-          result.hintPoint_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(hintPointBuilder_.buildProtobufList());
+          result.hintPoint_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(hintPointBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -1017,7 +1017,7 @@ public final class BeyondLocalDutyCustomSkillConfigDataOuterClass extends com.go
           pIHGODIGABM_.makeImmutable();
           result.pIHGODIGABM_ = pIHGODIGABM_;
         } else {
-          result.pIHGODIGABM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(pIHGODIGABMBuilder_.buildProtobufList());
+          result.pIHGODIGABM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(pIHGODIGABMBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
@@ -1029,7 +1029,7 @@ public final class BeyondLocalDutyCustomSkillConfigDataOuterClass extends com.go
           iPHDALCCEEI_.makeImmutable();
           result.iPHDALCCEEI_ = iPHDALCCEEI_;
         } else {
-          result.iPHDALCCEEI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(iPHDALCCEEIBuilder_.buildProtobufList());
+          result.iPHDALCCEEI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(iPHDALCCEEIBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
@@ -1045,7 +1045,7 @@ public final class BeyondLocalDutyCustomSkillConfigDataOuterClass extends com.go
           dNLEPILCKCO_.makeImmutable();
           result.dNLEPILCKCO_ = dNLEPILCKCO_;
         } else {
-          result.dNLEPILCKCO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dNLEPILCKCOBuilder_.buildProtobufList());
+          result.dNLEPILCKCO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(dNLEPILCKCOBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000800) != 0)) {

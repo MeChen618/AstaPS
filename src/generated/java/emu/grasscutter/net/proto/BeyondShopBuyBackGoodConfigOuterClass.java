@@ -545,7 +545,7 @@ public final class BeyondShopBuyBackGoodConfigOuterClass extends com.google.prot
           buyBackPriceList_.makeImmutable();
           result.buyBackPriceList_ = buyBackPriceList_;
         } else {
-          result.buyBackPriceList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(buyBackPriceListBuilder_.buildProtobufList());
+          result.buyBackPriceList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(buyBackPriceListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

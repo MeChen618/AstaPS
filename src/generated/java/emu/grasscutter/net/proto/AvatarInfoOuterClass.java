@@ -2823,7 +2823,7 @@ emu.grasscutter.net.proto.AvatarSkillInfoOuterClass.AvatarSkillInfo defaultValue
           equipAffixList_.makeImmutable();
           result.equipAffixList_ = equipAffixList_;
         } else {
-          result.equipAffixList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(equipAffixListBuilder_.buildProtobufList());
+          result.equipAffixList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(equipAffixListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x01000000) != 0)) {
@@ -2881,7 +2881,7 @@ emu.grasscutter.net.proto.AvatarSkillInfoOuterClass.AvatarSkillInfo defaultValue
           weaponList_.makeImmutable();
           result.weaponList_ = weaponList_;
         } else {
-          result.weaponList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(weaponListBuilder_.buildProtobufList());
+          result.weaponList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(weaponListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField1_ & 0x00000010) != 0)) {

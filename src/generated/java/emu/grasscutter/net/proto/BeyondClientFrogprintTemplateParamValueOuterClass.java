@@ -2419,7 +2419,7 @@ public final class BeyondClientFrogprintTemplateParamValueOuterClass extends com
             valueList_.makeImmutable();
             result.valueList_ = valueList_;
           } else {
-            result.valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(valueListBuilder_.buildProtobufList());
+            result.valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(valueListBuilder_.buildProtobufList());
           }
           }
           result.bitField0_ |= to_bitField0_;
@@ -3169,7 +3169,7 @@ public final class BeyondClientFrogprintTemplateParamValueOuterClass extends com
             pairList_.makeImmutable();
             result.pairList_ = pairList_;
           } else {
-            result.pairList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(pairListBuilder_.buildProtobufList());
+            result.pairList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(pairListBuilder_.buildProtobufList());
           }
           }
           result.bitField0_ |= to_bitField0_;
@@ -7461,7 +7461,7 @@ public final class BeyondClientFrogprintTemplateParamValueOuterClass extends com
             valueList_.makeImmutable();
             result.valueList_ = valueList_;
           } else {
-            result.valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(valueListBuilder_.buildProtobufList());
+            result.valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(valueListBuilder_.buildProtobufList());
           }
           }
           result.bitField0_ |= to_bitField0_;
@@ -15464,7 +15464,7 @@ public final class BeyondClientFrogprintTemplateParamValueOuterClass extends com
           memberList_.makeImmutable();
           result.memberList_ = memberList_;
         } else {
-          result.memberList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(memberListBuilder_.buildProtobufList());
+          result.memberList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(memberListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -16214,7 +16214,7 @@ public final class BeyondClientFrogprintTemplateParamValueOuterClass extends com
           valueList_.makeImmutable();
           result.valueList_ = valueList_;
         } else {
-          result.valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(valueListBuilder_.buildProtobufList());
+          result.valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(valueListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

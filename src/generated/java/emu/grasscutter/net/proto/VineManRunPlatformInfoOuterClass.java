@@ -716,7 +716,7 @@ public final class VineManRunPlatformInfoOuterClass extends com.google.protobuf.
           curveGroupList_.makeImmutable();
           result.curveGroupList_ = curveGroupList_;
         } else {
-          result.curveGroupList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(curveGroupListBuilder_.buildProtobufList());
+          result.curveGroupList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(curveGroupListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {

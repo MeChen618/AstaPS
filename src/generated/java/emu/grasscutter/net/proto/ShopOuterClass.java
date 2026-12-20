@@ -1023,7 +1023,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
           cardProductList_.makeImmutable();
           result.cardProductList_ = cardProductList_;
         } else {
-          result.cardProductList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cardProductListBuilder_.buildProtobufList());
+          result.cardProductList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(cardProductListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -1039,7 +1039,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
           concertProductList_.makeImmutable();
           result.concertProductList_ = concertProductList_;
         } else {
-          result.concertProductList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(concertProductListBuilder_.buildProtobufList());
+          result.concertProductList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(concertProductListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
@@ -1059,7 +1059,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
           goodsList_.makeImmutable();
           result.goodsList_ = goodsList_;
         } else {
-          result.goodsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(goodsListBuilder_.buildProtobufList());
+          result.goodsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(goodsListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
@@ -1067,7 +1067,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
           BeyondMcoinProductList_.makeImmutable();
           result.BeyondMcoinProductList_ = BeyondMcoinProductList_;
         } else {
-          result.BeyondMcoinProductList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(BeyondMcoinProductListBuilder_.buildProtobufList());
+          result.BeyondMcoinProductList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(BeyondMcoinProductListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000400) != 0)) {
@@ -1075,7 +1075,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
           mcoinProductList_.makeImmutable();
           result.mcoinProductList_ = mcoinProductList_;
         } else {
-          result.mcoinProductList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mcoinProductListBuilder_.buildProtobufList());
+          result.mcoinProductList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(mcoinProductListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

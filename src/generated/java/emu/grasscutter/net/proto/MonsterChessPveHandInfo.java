@@ -541,7 +541,7 @@ public final class MonsterChessPveHandInfo extends com.google.protobuf.Generated
           specialUnitIdCountList_.makeImmutable();
           result.specialUnitIdCountList_ = specialUnitIdCountList_;
         } else {
-          result.specialUnitIdCountList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(specialUnitIdCountListBuilder_.buildProtobufList());
+          result.specialUnitIdCountList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(specialUnitIdCountListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

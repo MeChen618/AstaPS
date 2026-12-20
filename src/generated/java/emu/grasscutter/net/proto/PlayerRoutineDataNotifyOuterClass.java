@@ -403,7 +403,7 @@ public final class PlayerRoutineDataNotifyOuterClass extends com.google.protobuf
           routineInfoList_.makeImmutable();
           result.routineInfoList_ = routineInfoList_;
         } else {
-          result.routineInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(routineInfoListBuilder_.buildProtobufList());
+          result.routineInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(routineInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

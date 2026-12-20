@@ -436,7 +436,7 @@ public final class BeyondProfileTagListUpdateRsp extends com.google.protobuf.Gen
           ProfileTagList_.makeImmutable();
           result.ProfileTagList_ = ProfileTagList_;
         } else {
-          result.ProfileTagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(ProfileTagListBuilder_.buildProtobufList());
+          result.ProfileTagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(ProfileTagListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

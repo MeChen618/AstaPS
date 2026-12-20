@@ -817,7 +817,7 @@ public final class MvMv2InLevelAvailableCardNotifyOuterClass extends com.google.
           gKNINKDIMBD_.makeImmutable();
           result.gKNINKDIMBD_ = gKNINKDIMBD_;
         } else {
-          result.gKNINKDIMBD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(gKNINKDIMBDBuilder_.buildProtobufList());
+          result.gKNINKDIMBD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(gKNINKDIMBDBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {

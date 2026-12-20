@@ -395,7 +395,7 @@ public final class BeyondDutyPlayerCompContainerProperty extends com.google.prot
           dOCGAGPECFI_.makeImmutable();
           result.dOCGAGPECFI_ = dOCGAGPECFI_;
         } else {
-          result.dOCGAGPECFI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dOCGAGPECFIBuilder_.buildProtobufList());
+          result.dOCGAGPECFI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(dOCGAGPECFIBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

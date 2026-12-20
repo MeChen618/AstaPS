@@ -403,7 +403,7 @@ public final class RemotePlayerWidgetNotifyOuterClass extends com.google.protobu
           playerWidgetInfoList_.makeImmutable();
           result.playerWidgetInfoList_ = playerWidgetInfoList_;
         } else {
-          result.playerWidgetInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(playerWidgetInfoListBuilder_.buildProtobufList());
+          result.playerWidgetInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(playerWidgetInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

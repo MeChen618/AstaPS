@@ -1421,7 +1421,7 @@ emu.grasscutter.net.proto.GCGZoneOuterClass.GCGZone defaultValue) {
           waitingList_.makeImmutable();
           result.waitingList_ = waitingList_;
         } else {
-          result.waitingList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(waitingListBuilder_.buildProtobufList());
+          result.waitingList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(waitingListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00001000) != 0)) {

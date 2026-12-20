@@ -395,7 +395,7 @@ public final class ADJNGOOFKGJOuterClass extends com.google.protobuf.GeneratedFi
           jBJHJGOKAKC_.makeImmutable();
           result.jBJHJGOKAKC_ = jBJHJGOKAKC_;
         } else {
-          result.jBJHJGOKAKC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(jBJHJGOKAKCBuilder_.buildProtobufList());
+          result.jBJHJGOKAKC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(jBJHJGOKAKCBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

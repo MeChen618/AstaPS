@@ -598,7 +598,7 @@ public final class NatlanDragonPartySettleInfo extends com.google.protobuf.Gener
             infoList_.makeImmutable();
             result.infoList_ = infoList_;
           } else {
-            result.infoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(infoListBuilder_.buildProtobufList());
+            result.infoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(infoListBuilder_.buildProtobufList());
           }
           }
           result.bitField0_ |= to_bitField0_;
@@ -1571,7 +1571,7 @@ public final class NatlanDragonPartySettleInfo extends com.google.protobuf.Gener
           cardList_.makeImmutable();
           result.cardList_ = cardList_;
         } else {
-          result.cardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cardListBuilder_.buildProtobufList());
+          result.cardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(cardListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -1583,7 +1583,7 @@ public final class NatlanDragonPartySettleInfo extends com.google.protobuf.Gener
           mBCIKHFHLNF_.makeImmutable();
           result.mBCIKHFHLNF_ = mBCIKHFHLNF_;
         } else {
-          result.mBCIKHFHLNF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mBCIKHFHLNFBuilder_.buildProtobufList());
+          result.mBCIKHFHLNF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(mBCIKHFHLNFBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

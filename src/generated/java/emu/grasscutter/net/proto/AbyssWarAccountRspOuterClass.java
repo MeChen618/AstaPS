@@ -432,7 +432,7 @@ public final class AbyssWarAccountRspOuterClass extends com.google.protobuf.Gene
           mINPDJOEMAN_.makeImmutable();
           result.mINPDJOEMAN_ = mINPDJOEMAN_;
         } else {
-          result.mINPDJOEMAN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mINPDJOEMANBuilder_.buildProtobufList());
+          result.mINPDJOEMAN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(mINPDJOEMANBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

@@ -582,7 +582,7 @@ public final class BeyondEntityClientTriggerConfigOuterClass extends com.google.
           colliderList_.makeImmutable();
           result.colliderList_ = colliderList_;
         } else {
-          result.colliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(colliderListBuilder_.buildProtobufList());
+          result.colliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(colliderListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

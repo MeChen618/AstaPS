@@ -478,7 +478,7 @@ public final class GearActivityDetailInfoOuterClass extends com.google.protobuf.
           gearLevelDataList_.makeImmutable();
           result.gearLevelDataList_ = gearLevelDataList_;
         } else {
-          result.gearLevelDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(gearLevelDataListBuilder_.buildProtobufList());
+          result.gearLevelDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(gearLevelDataListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

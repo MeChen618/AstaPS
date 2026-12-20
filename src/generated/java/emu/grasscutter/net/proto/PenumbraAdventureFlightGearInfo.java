@@ -395,7 +395,7 @@ public final class PenumbraAdventureFlightGearInfo extends com.google.protobuf.G
           FlightGearLevelInfoList_.makeImmutable();
           result.FlightGearLevelInfoList_ = FlightGearLevelInfoList_;
         } else {
-          result.FlightGearLevelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(FlightGearLevelInfoListBuilder_.buildProtobufList());
+          result.FlightGearLevelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(FlightGearLevelInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

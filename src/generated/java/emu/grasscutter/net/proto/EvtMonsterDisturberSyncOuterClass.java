@@ -588,7 +588,7 @@ public final class EvtMonsterDisturberSyncOuterClass extends com.google.protobuf
           MonsterDisturberSyncInfo_.makeImmutable();
           result.MonsterDisturberSyncInfo_ = MonsterDisturberSyncInfo_;
         } else {
-          result.MonsterDisturberSyncInfo_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(MonsterDisturberSyncInfoBuilder_.buildProtobufList());
+          result.MonsterDisturberSyncInfo_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(MonsterDisturberSyncInfoBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

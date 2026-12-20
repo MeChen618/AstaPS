@@ -781,7 +781,7 @@ public final class UgcDungeonSettleNotify extends com.google.protobuf.GeneratedF
           PersonalScoreList_.makeImmutable();
           result.PersonalScoreList_ = PersonalScoreList_;
         } else {
-          result.PersonalScoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(PersonalScoreListBuilder_.buildProtobufList());
+          result.PersonalScoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(PersonalScoreListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {

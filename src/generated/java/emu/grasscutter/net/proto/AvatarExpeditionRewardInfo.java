@@ -578,7 +578,7 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
           itemList_.makeImmutable();
           result.itemList_ = itemList_;
         } else {
-          result.itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(itemListBuilder_.buildProtobufList());
+          result.itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(itemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -586,7 +586,7 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
           extraItemList_.makeImmutable();
           result.extraItemList_ = extraItemList_;
         } else {
-          result.extraItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(extraItemListBuilder_.buildProtobufList());
+          result.extraItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(extraItemListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

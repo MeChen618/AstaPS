@@ -599,7 +599,7 @@ public final class SnezhnayaTrainSetDestRspOuterClass extends com.google.protobu
           curveGroupList_.makeImmutable();
           result.curveGroupList_ = curveGroupList_;
         } else {
-          result.curveGroupList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(curveGroupListBuilder_.buildProtobufList());
+          result.curveGroupList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(curveGroupListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

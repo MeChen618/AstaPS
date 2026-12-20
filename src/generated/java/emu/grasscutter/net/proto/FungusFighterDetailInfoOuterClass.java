@@ -918,7 +918,7 @@ public final class FungusFighterDetailInfoOuterClass extends com.google.protobuf
           fungusDetailList_.makeImmutable();
           result.fungusDetailList_ = fungusDetailList_;
         } else {
-          result.fungusDetailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(fungusDetailListBuilder_.buildProtobufList());
+          result.fungusDetailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(fungusDetailListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -934,7 +934,7 @@ public final class FungusFighterDetailInfoOuterClass extends com.google.protobuf
           plotStageDetailList_.makeImmutable();
           result.plotStageDetailList_ = plotStageDetailList_;
         } else {
-          result.plotStageDetailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(plotStageDetailListBuilder_.buildProtobufList());
+          result.plotStageDetailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(plotStageDetailListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -942,7 +942,7 @@ public final class FungusFighterDetailInfoOuterClass extends com.google.protobuf
           trainingDungeonDetailList_.makeImmutable();
           result.trainingDungeonDetailList_ = trainingDungeonDetailList_;
         } else {
-          result.trainingDungeonDetailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(trainingDungeonDetailListBuilder_.buildProtobufList());
+          result.trainingDungeonDetailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(trainingDungeonDetailListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
@@ -950,7 +950,7 @@ public final class FungusFighterDetailInfoOuterClass extends com.google.protobuf
           trainingDungeonProgressDetailList_.makeImmutable();
           result.trainingDungeonProgressDetailList_ = trainingDungeonProgressDetailList_;
         } else {
-          result.trainingDungeonProgressDetailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(trainingDungeonProgressDetailListBuilder_.buildProtobufList());
+          result.trainingDungeonProgressDetailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(trainingDungeonProgressDetailListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {

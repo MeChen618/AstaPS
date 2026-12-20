@@ -1147,7 +1147,7 @@ public final class JJMPCNALDBKOuterClass extends com.google.protobuf.GeneratedFi
           lPCDCDHDDAI_.makeImmutable();
           result.lPCDCDHDDAI_ = lPCDCDHDDAI_;
         } else {
-          result.lPCDCDHDDAI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(lPCDCDHDDAIBuilder_.buildProtobufList());
+          result.lPCDCDHDDAI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(lPCDCDHDDAIBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
@@ -1155,7 +1155,7 @@ public final class JJMPCNALDBKOuterClass extends com.google.protobuf.GeneratedFi
           bBELGFAMCOH_.makeImmutable();
           result.bBELGFAMCOH_ = bBELGFAMCOH_;
         } else {
-          result.bBELGFAMCOH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(bBELGFAMCOHBuilder_.buildProtobufList());
+          result.bBELGFAMCOH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(bBELGFAMCOHBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000400) != 0)) {

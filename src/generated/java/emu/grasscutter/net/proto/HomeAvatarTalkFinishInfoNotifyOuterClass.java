@@ -403,7 +403,7 @@ public final class HomeAvatarTalkFinishInfoNotifyOuterClass extends com.google.p
           avatarTalkInfoList_.makeImmutable();
           result.avatarTalkInfoList_ = avatarTalkInfoList_;
         } else {
-          result.avatarTalkInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(avatarTalkInfoListBuilder_.buildProtobufList());
+          result.avatarTalkInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(avatarTalkInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

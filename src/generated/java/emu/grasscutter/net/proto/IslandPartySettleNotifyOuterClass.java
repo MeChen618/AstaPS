@@ -594,7 +594,7 @@ public final class IslandPartySettleNotifyOuterClass extends com.google.protobuf
           scoreList_.makeImmutable();
           result.scoreList_ = scoreList_;
         } else {
-          result.scoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(scoreListBuilder_.buildProtobufList());
+          result.scoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(scoreListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -602,7 +602,7 @@ public final class IslandPartySettleNotifyOuterClass extends com.google.protobuf
           settleInfoList_.makeImmutable();
           result.settleInfoList_ = settleInfoList_;
         } else {
-          result.settleInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(settleInfoListBuilder_.buildProtobufList());
+          result.settleInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(settleInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

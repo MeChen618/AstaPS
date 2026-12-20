@@ -395,7 +395,7 @@ public final class BeyondLocalArchiveCustomMapCollectionOuterClass extends com.g
           customMapList_.makeImmutable();
           result.customMapList_ = customMapList_;
         } else {
-          result.customMapList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(customMapListBuilder_.buildProtobufList());
+          result.customMapList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(customMapListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -500,7 +500,7 @@ public final class ReliquaryFilterSettingsOuterClass extends com.google.protobuf
           equipFilterList_.makeImmutable();
           result.equipFilterList_ = equipFilterList_;
         } else {
-          result.equipFilterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(equipFilterListBuilder_.buildProtobufList());
+          result.equipFilterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(equipFilterListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

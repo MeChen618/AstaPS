@@ -403,7 +403,7 @@ public final class TakeBattlePassRewardReqOuterClass extends com.google.protobuf
           takeOptionList_.makeImmutable();
           result.takeOptionList_ = takeOptionList_;
         } else {
-          result.takeOptionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(takeOptionListBuilder_.buildProtobufList());
+          result.takeOptionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(takeOptionListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

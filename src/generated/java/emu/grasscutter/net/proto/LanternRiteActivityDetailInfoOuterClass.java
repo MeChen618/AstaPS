@@ -645,7 +645,7 @@ public final class LanternRiteActivityDetailInfoOuterClass extends com.google.pr
           stageInfoList_.makeImmutable();
           result.stageInfoList_ = stageInfoList_;
         } else {
-          result.stageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(stageInfoListBuilder_.buildProtobufList());
+          result.stageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(stageInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

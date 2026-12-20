@@ -625,7 +625,7 @@ public final class ActivitySocialRecordPayloadOuterClass extends com.google.prot
           mIHHIMGICMG_.makeImmutable();
           result.mIHHIMGICMG_ = mIHHIMGICMG_;
         } else {
-          result.mIHHIMGICMG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mIHHIMGICMGBuilder_.buildProtobufList());
+          result.mIHHIMGICMG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(mIHHIMGICMGBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

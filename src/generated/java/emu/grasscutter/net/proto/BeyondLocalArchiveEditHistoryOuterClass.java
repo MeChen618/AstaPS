@@ -395,7 +395,7 @@ public final class BeyondLocalArchiveEditHistoryOuterClass extends com.google.pr
           lKBBFMIALCB_.makeImmutable();
           result.lKBBFMIALCB_ = lKBBFMIALCB_;
         } else {
-          result.lKBBFMIALCB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(lKBBFMIALCBBuilder_.buildProtobufList());
+          result.lKBBFMIALCB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(lKBBFMIALCBBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

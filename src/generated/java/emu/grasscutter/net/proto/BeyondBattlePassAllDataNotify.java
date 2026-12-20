@@ -622,7 +622,7 @@ public final class BeyondBattlePassAllDataNotify extends com.google.protobuf.Gen
           missionList_.makeImmutable();
           result.missionList_ = missionList_;
         } else {
-          result.missionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(missionListBuilder_.buildProtobufList());
+          result.missionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(missionListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

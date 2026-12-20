@@ -1026,7 +1026,7 @@ public final class HCMPIIFLMPOOuterClass extends com.google.protobuf.GeneratedFi
           eJFHHEGIHLF_.makeImmutable();
           result.eJFHHEGIHLF_ = eJFHHEGIHLF_;
         } else {
-          result.eJFHHEGIHLF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eJFHHEGIHLFBuilder_.buildProtobufList());
+          result.eJFHHEGIHLF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(eJFHHEGIHLFBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00001000) != 0)) {

@@ -958,7 +958,7 @@ public final class TemplatePotionInfo extends com.google.protobuf.GeneratedFile 
           iJAAMOFEHBI_.makeImmutable();
           result.iJAAMOFEHBI_ = iJAAMOFEHBI_;
         } else {
-          result.iJAAMOFEHBI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(iJAAMOFEHBIBuilder_.buildProtobufList());
+          result.iJAAMOFEHBI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(iJAAMOFEHBIBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00001000) != 0)) {

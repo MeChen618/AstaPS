@@ -395,7 +395,7 @@ public final class _UGCV2RuntimePackOuterClass extends com.google.protobuf.Gener
           ItemCountList_.makeImmutable();
           result.ItemCountList_ = ItemCountList_;
         } else {
-          result.ItemCountList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(ItemCountListBuilder_.buildProtobufList());
+          result.ItemCountList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(ItemCountListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

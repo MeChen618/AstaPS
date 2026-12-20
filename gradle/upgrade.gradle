@@ -31,7 +31,12 @@ import org.gradle.api.tasks.wrapper.Wrapper
  * version is not a published release: repair to the stable release is mandatory.
  */
 
+def offline = gradle.startParameter.offline
+
 def httpGetBytes = { String url ->
+    if (offline) {
+        return null
+    }
     try {
         def connection = new URL(url).openConnection()
         connection.connectTimeout = 15000
@@ -116,12 +121,28 @@ tasks.named('wrapper') {
     gradleVersion = 'latest'
     distributionType = Wrapper.DistributionType.BIN
 
-    // The wrapper task does not fetch checksums itself. Take it from the same
-    // feed used to resolve 'latest', so neither version nor checksum is hardcoded.
-    def release = new URL('https://services.gradle.org/versions/current').openStream().withCloseable { stream ->
-        new groovy.json.JsonSlurper().parseText(stream.getText('UTF-8'))
+    doFirst {
+        // The wrapper task does not fetch checksums itself. Defer the same feed
+        // lookup that resolves 'latest' until wrapper execution, never task discovery.
+        if (offline) {
+            throw new GradleException('Cannot query the latest Gradle release while --offline is enabled.')
+        }
+        def releaseBytes = httpGetBytes('https://services.gradle.org/versions/current')
+        if (releaseBytes == null) {
+            throw new GradleException('Cannot query the latest Gradle release from services.gradle.org.')
+        }
+        try {
+            def release = new JsonSlurper().parseText(new String(releaseBytes, 'UTF-8'))
+            if (release?.checksum == null) {
+                throw new GradleException('The latest Gradle release response did not contain a checksum.')
+            }
+            distributionSha256Sum = release.checksum
+        } catch (GradleException ignored) {
+            throw ignored
+        } catch (Exception exception) {
+            throw new GradleException('Cannot parse the latest Gradle release response.', exception)
+        }
     }
-    distributionSha256Sum = release.checksum
 }
 
 tasks.register('upgrade') {

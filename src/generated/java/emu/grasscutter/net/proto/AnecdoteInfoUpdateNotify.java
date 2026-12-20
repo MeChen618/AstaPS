@@ -403,7 +403,7 @@ public final class AnecdoteInfoUpdateNotify extends com.google.protobuf.Generate
           AnecdoteInfoList_.makeImmutable();
           result.AnecdoteInfoList_ = AnecdoteInfoList_;
         } else {
-          result.AnecdoteInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(AnecdoteInfoListBuilder_.buildProtobufList());
+          result.AnecdoteInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(AnecdoteInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

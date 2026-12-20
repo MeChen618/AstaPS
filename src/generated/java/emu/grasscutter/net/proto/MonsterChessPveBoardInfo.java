@@ -692,7 +692,7 @@ public final class MonsterChessPveBoardInfo extends com.google.protobuf.Generate
           enemyUnitList_.makeImmutable();
           result.enemyUnitList_ = enemyUnitList_;
         } else {
-          result.enemyUnitList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(enemyUnitListBuilder_.buildProtobufList());
+          result.enemyUnitList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(enemyUnitListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -700,7 +700,7 @@ public final class MonsterChessPveBoardInfo extends com.google.protobuf.Generate
           enemySpecialUnitList_.makeImmutable();
           result.enemySpecialUnitList_ = enemySpecialUnitList_;
         } else {
-          result.enemySpecialUnitList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(enemySpecialUnitListBuilder_.buildProtobufList());
+          result.enemySpecialUnitList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(enemySpecialUnitListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -708,7 +708,7 @@ public final class MonsterChessPveBoardInfo extends com.google.protobuf.Generate
           playerSpecialUnitList_.makeImmutable();
           result.playerSpecialUnitList_ = playerSpecialUnitList_;
         } else {
-          result.playerSpecialUnitList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(playerSpecialUnitListBuilder_.buildProtobufList());
+          result.playerSpecialUnitList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(playerSpecialUnitListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -716,7 +716,7 @@ public final class MonsterChessPveBoardInfo extends com.google.protobuf.Generate
           playerUnitList_.makeImmutable();
           result.playerUnitList_ = playerUnitList_;
         } else {
-          result.playerUnitList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(playerUnitListBuilder_.buildProtobufList());
+          result.playerUnitList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(playerUnitListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

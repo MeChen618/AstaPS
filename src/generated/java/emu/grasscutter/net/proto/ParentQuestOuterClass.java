@@ -1287,7 +1287,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
           childQuestList_.makeImmutable();
           result.childQuestList_ = childQuestList_;
         } else {
-          result.childQuestList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(childQuestListBuilder_.buildProtobufList());
+          result.childQuestList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(childQuestListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -1307,7 +1307,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
           inferencePageList_.makeImmutable();
           result.inferencePageList_ = inferencePageList_;
         } else {
-          result.inferencePageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(inferencePageListBuilder_.buildProtobufList());
+          result.inferencePageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(inferencePageListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
@@ -1323,7 +1323,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
           eNNDOGFHAEF_.makeImmutable();
           result.eNNDOGFHAEF_ = eNNDOGFHAEF_;
         } else {
-          result.eNNDOGFHAEF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eNNDOGFHAEFBuilder_.buildProtobufList());
+          result.eNNDOGFHAEF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(eNNDOGFHAEFBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {

@@ -524,7 +524,7 @@ public final class HomeExplosionRecord extends com.google.protobuf.GeneratedFile
             oNEMJDEGEMM_.makeImmutable();
             result.oNEMJDEGEMM_ = oNEMJDEGEMM_;
           } else {
-            result.oNEMJDEGEMM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(oNEMJDEGEMMBuilder_.buildProtobufList());
+            result.oNEMJDEGEMM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(oNEMJDEGEMMBuilder_.buildProtobufList());
           }
           }
           if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -1291,7 +1291,7 @@ public final class HomeExplosionRecord extends com.google.protobuf.GeneratedFile
           recordList_.makeImmutable();
           result.recordList_ = recordList_;
         } else {
-          result.recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(recordListBuilder_.buildProtobufList());
+          result.recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(recordListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

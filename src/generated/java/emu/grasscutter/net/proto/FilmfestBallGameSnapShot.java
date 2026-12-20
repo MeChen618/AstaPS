@@ -1157,7 +1157,7 @@ public final class FilmfestBallGameSnapShot extends com.google.protobuf.Generate
             pHNIPOOLLKH_.makeImmutable();
             result.pHNIPOOLLKH_ = pHNIPOOLLKH_;
           } else {
-            result.pHNIPOOLLKH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(pHNIPOOLLKHBuilder_.buildProtobufList());
+            result.pHNIPOOLLKH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(pHNIPOOLLKHBuilder_.buildProtobufList());
           }
           }
           if (((from_bitField0_ & 0x00000080) != 0)) {
@@ -3216,7 +3216,7 @@ public final class FilmfestBallGameSnapShot extends com.google.protobuf.Generate
           entityList_.makeImmutable();
           result.entityList_ = entityList_;
         } else {
-          result.entityList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(entityListBuilder_.buildProtobufList());
+          result.entityList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(entityListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -3224,7 +3224,7 @@ public final class FilmfestBallGameSnapShot extends com.google.protobuf.Generate
           actionList_.makeImmutable();
           result.actionList_ = actionList_;
         } else {
-          result.actionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(actionListBuilder_.buildProtobufList());
+          result.actionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(actionListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
@@ -3244,7 +3244,7 @@ public final class FilmfestBallGameSnapShot extends com.google.protobuf.Generate
           playerInfoList_.makeImmutable();
           result.playerInfoList_ = playerInfoList_;
         } else {
-          result.playerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(playerInfoListBuilder_.buildProtobufList());
+          result.playerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(playerInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {

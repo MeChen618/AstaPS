@@ -665,7 +665,7 @@ public final class ActivityClientPlayGetFriendRecordListV2RspOuterClass extends 
           extraBriefList_.makeImmutable();
           result.extraBriefList_ = extraBriefList_;
         } else {
-          result.extraBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(extraBriefListBuilder_.buildProtobufList());
+          result.extraBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(extraBriefListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -673,7 +673,7 @@ public final class ActivityClientPlayGetFriendRecordListV2RspOuterClass extends 
           friendRecordList_.makeImmutable();
           result.friendRecordList_ = friendRecordList_;
         } else {
-          result.friendRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(friendRecordListBuilder_.buildProtobufList());
+          result.friendRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(friendRecordListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

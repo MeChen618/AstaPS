@@ -403,7 +403,7 @@ public final class IceCreatureGadgetInfoUpdateNotify extends com.google.protobuf
           IceCreatureInfoList_.makeImmutable();
           result.IceCreatureInfoList_ = IceCreatureInfoList_;
         } else {
-          result.IceCreatureInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(IceCreatureInfoListBuilder_.buildProtobufList());
+          result.IceCreatureInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(IceCreatureInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

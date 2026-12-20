@@ -612,7 +612,7 @@ public final class BeyondComEditCombatInfoFilterTemplateConfigOuterClass extends
           filters_.makeImmutable();
           result.filters_ = filters_;
         } else {
-          result.filters_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(filtersBuilder_.buildProtobufList());
+          result.filters_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(filtersBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

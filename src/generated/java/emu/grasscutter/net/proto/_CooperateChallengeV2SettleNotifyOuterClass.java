@@ -557,7 +557,7 @@ public final class _CooperateChallengeV2SettleNotifyOuterClass extends com.googl
           SettleAffixList_.makeImmutable();
           result.SettleAffixList_ = SettleAffixList_;
         } else {
-          result.SettleAffixList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(SettleAffixListBuilder_.buildProtobufList());
+          result.SettleAffixList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(SettleAffixListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

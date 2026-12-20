@@ -509,7 +509,7 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
           WeaponSkinInfoList_.makeImmutable();
           result.WeaponSkinInfoList_ = WeaponSkinInfoList_;
         } else {
-          result.WeaponSkinInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(WeaponSkinInfoListBuilder_.buildProtobufList());
+          result.WeaponSkinInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(WeaponSkinInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

@@ -428,7 +428,7 @@ public final class BeyondRoleStatusCellConfigOuterClass extends com.google.proto
           mDEHCHMGFMB_.makeImmutable();
           result.mDEHCHMGFMB_ = mDEHCHMGFMB_;
         } else {
-          result.mDEHCHMGFMB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mDEHCHMGFMBBuilder_.buildProtobufList());
+          result.mDEHCHMGFMB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(mDEHCHMGFMBBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

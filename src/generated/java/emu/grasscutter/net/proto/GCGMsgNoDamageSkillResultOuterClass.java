@@ -577,7 +577,7 @@ public final class GCGMsgNoDamageSkillResultOuterClass extends com.google.protob
           detailList_.makeImmutable();
           result.detailList_ = detailList_;
         } else {
-          result.detailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(detailListBuilder_.buildProtobufList());
+          result.detailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(detailListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

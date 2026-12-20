@@ -732,7 +732,7 @@ public final class PersonalLineAllDataRspOuterClass extends com.google.protobuf.
           lockedPersonalLineList_.makeImmutable();
           result.lockedPersonalLineList_ = lockedPersonalLineList_;
         } else {
-          result.lockedPersonalLineList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(lockedPersonalLineListBuilder_.buildProtobufList());
+          result.lockedPersonalLineList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(lockedPersonalLineListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {

@@ -2355,7 +2355,7 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
           reliquaryList_.makeImmutable();
           result.reliquaryList_ = reliquaryList_;
         } else {
-          result.reliquaryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(reliquaryListBuilder_.buildProtobufList());
+          result.reliquaryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(reliquaryListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00001000) != 0)) {
@@ -2379,7 +2379,7 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
           serverBuffList_.makeImmutable();
           result.serverBuffList_ = serverBuffList_;
         } else {
-          result.serverBuffList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(serverBuffListBuilder_.buildProtobufList());
+          result.serverBuffList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(serverBuffListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00020000) != 0)) {
@@ -2419,7 +2419,7 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
           CostumeSetList_.makeImmutable();
           result.CostumeSetList_ = CostumeSetList_;
         } else {
-          result.CostumeSetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(CostumeSetListBuilder_.buildProtobufList());
+          result.CostumeSetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(CostumeSetListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x04000000) != 0)) {
@@ -2427,7 +2427,7 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
           ExpressionList_.makeImmutable();
           result.ExpressionList_ = ExpressionList_;
         } else {
-          result.ExpressionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(ExpressionListBuilder_.buildProtobufList());
+          result.ExpressionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(ExpressionListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x08000000) != 0)) {
@@ -2443,7 +2443,7 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
           weaponList_.makeImmutable();
           result.weaponList_ = weaponList_;
         } else {
-          result.weaponList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(weaponListBuilder_.buildProtobufList());
+          result.weaponList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(weaponListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x40000000) != 0)) {

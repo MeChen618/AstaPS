@@ -518,7 +518,7 @@ public final class QueryRegionListHttpRspOuterClass extends com.google.protobuf.
           regionList_.makeImmutable();
           result.regionList_ = regionList_;
         } else {
-          result.regionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(regionListBuilder_.buildProtobufList());
+          result.regionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(regionListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

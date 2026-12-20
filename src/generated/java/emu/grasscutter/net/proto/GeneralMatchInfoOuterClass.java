@@ -453,7 +453,7 @@ public final class GeneralMatchInfoOuterClass extends com.google.protobuf.Genera
           playerList_.makeImmutable();
           result.playerList_ = playerList_;
         } else {
-          result.playerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(playerListBuilder_.buildProtobufList());
+          result.playerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(playerListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

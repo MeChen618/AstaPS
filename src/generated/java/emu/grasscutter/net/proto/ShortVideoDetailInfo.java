@@ -494,7 +494,7 @@ public final class ShortVideoDetailInfo extends com.google.protobuf.GeneratedFil
           levelDataList_.makeImmutable();
           result.levelDataList_ = levelDataList_;
         } else {
-          result.levelDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(levelDataListBuilder_.buildProtobufList());
+          result.levelDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(levelDataListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -502,7 +502,7 @@ public final class ShortVideoDetailInfo extends com.google.protobuf.GeneratedFil
           VoteRecordList_.makeImmutable();
           result.VoteRecordList_ = VoteRecordList_;
         } else {
-          result.VoteRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(VoteRecordListBuilder_.buildProtobufList());
+          result.VoteRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(VoteRecordListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

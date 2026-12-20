@@ -570,7 +570,7 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
           dALCHAEGJOD_.makeImmutable();
           result.dALCHAEGJOD_ = dALCHAEGJOD_;
         } else {
-          result.dALCHAEGJOD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dALCHAEGJODBuilder_.buildProtobufList());
+          result.dALCHAEGJOD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(dALCHAEGJODBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -578,7 +578,7 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
           iNBLPMLCLLN_.makeImmutable();
           result.iNBLPMLCLLN_ = iNBLPMLCLLN_;
         } else {
-          result.iNBLPMLCLLN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(iNBLPMLCLLNBuilder_.buildProtobufList());
+          result.iNBLPMLCLLN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(iNBLPMLCLLNBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

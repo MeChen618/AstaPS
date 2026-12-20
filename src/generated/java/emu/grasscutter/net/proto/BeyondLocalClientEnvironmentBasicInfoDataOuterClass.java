@@ -4036,7 +4036,7 @@ public final class BeyondLocalClientEnvironmentBasicInfoDataOuterClass extends c
           nFEFBIFFCKL_.makeImmutable();
           result.nFEFBIFFCKL_ = nFEFBIFFCKL_;
         } else {
-          result.nFEFBIFFCKL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(nFEFBIFFCKLBuilder_.buildProtobufList());
+          result.nFEFBIFFCKL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(nFEFBIFFCKLBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField1_ & 0x00000010) != 0)) {
@@ -4140,7 +4140,7 @@ public final class BeyondLocalClientEnvironmentBasicInfoDataOuterClass extends c
           kDCMFPEDGKP_.makeImmutable();
           result.kDCMFPEDGKP_ = kDCMFPEDGKP_;
         } else {
-          result.kDCMFPEDGKP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(kDCMFPEDGKPBuilder_.buildProtobufList());
+          result.kDCMFPEDGKP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(kDCMFPEDGKPBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField1_ & 0x20000000) != 0)) {

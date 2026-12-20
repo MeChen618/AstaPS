@@ -940,7 +940,7 @@ public final class EntityAuthorityInfoOuterClass extends com.google.protobuf.Gen
           poseParaList_.makeImmutable();
           result.poseParaList_ = poseParaList_;
         } else {
-          result.poseParaList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(poseParaListBuilder_.buildProtobufList());
+          result.poseParaList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(poseParaListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

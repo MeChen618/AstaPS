@@ -403,7 +403,7 @@ public final class QuestEventsUpdateNotify extends com.google.protobuf.Generated
           QuestEventsList_.makeImmutable();
           result.QuestEventsList_ = QuestEventsList_;
         } else {
-          result.QuestEventsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(QuestEventsListBuilder_.buildProtobufList());
+          result.QuestEventsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(QuestEventsListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

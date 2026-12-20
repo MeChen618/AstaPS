@@ -1730,7 +1730,7 @@ public final class _LanternRiteV5DetailInfoOuterClass extends com.google.protobu
             levelInfoList_.makeImmutable();
             result.levelInfoList_ = levelInfoList_;
           } else {
-            result.levelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(levelInfoListBuilder_.buildProtobufList());
+            result.levelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(levelInfoListBuilder_.buildProtobufList());
           }
           }
           if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -1750,7 +1750,7 @@ public final class _LanternRiteV5DetailInfoOuterClass extends com.google.protobu
             pIFBJDBMCFE_.makeImmutable();
             result.pIFBJDBMCFE_ = pIFBJDBMCFE_;
           } else {
-            result.pIFBJDBMCFE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(pIFBJDBMCFEBuilder_.buildProtobufList());
+            result.pIFBJDBMCFE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(pIFBJDBMCFEBuilder_.buildProtobufList());
           }
           }
           if (((from_bitField0_ & 0x00000040) != 0)) {

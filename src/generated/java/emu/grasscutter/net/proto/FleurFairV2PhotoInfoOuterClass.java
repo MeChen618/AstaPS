@@ -1273,7 +1273,7 @@ public final class FleurFairV2PhotoInfoOuterClass extends com.google.protobuf.Ge
           photoPosDataList_.makeImmutable();
           result.photoPosDataList_ = photoPosDataList_;
         } else {
-          result.photoPosDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(photoPosDataListBuilder_.buildProtobufList());
+          result.photoPosDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(photoPosDataListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

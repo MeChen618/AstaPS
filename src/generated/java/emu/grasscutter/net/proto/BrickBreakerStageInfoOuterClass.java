@@ -473,7 +473,7 @@ public final class BrickBreakerStageInfoOuterClass extends com.google.protobuf.G
           battleInfoList_.makeImmutable();
           result.battleInfoList_ = battleInfoList_;
         } else {
-          result.battleInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(battleInfoListBuilder_.buildProtobufList());
+          result.battleInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(battleInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

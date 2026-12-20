@@ -432,7 +432,7 @@ public final class GetPlayerBlacklistRspOuterClass extends com.google.protobuf.G
           friendBriefList_.makeImmutable();
           result.friendBriefList_ = friendBriefList_;
         } else {
-          result.friendBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(friendBriefListBuilder_.buildProtobufList());
+          result.friendBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(friendBriefListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

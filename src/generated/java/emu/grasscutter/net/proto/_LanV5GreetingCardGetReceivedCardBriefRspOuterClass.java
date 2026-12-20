@@ -516,7 +516,7 @@ public final class _LanV5GreetingCardGetReceivedCardBriefRspOuterClass extends c
           LanV5ReceivedGreetingCardList_.makeImmutable();
           result.LanV5ReceivedGreetingCardList_ = LanV5ReceivedGreetingCardList_;
         } else {
-          result.LanV5ReceivedGreetingCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(LanV5ReceivedGreetingCardListBuilder_.buildProtobufList());
+          result.LanV5ReceivedGreetingCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(LanV5ReceivedGreetingCardListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

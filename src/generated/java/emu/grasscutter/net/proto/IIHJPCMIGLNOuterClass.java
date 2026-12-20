@@ -428,7 +428,7 @@ public final class IIHJPCMIGLNOuterClass extends com.google.protobuf.GeneratedFi
           kGFDLBFHBII_.makeImmutable();
           result.kGFDLBFHBII_ = kGFDLBFHBII_;
         } else {
-          result.kGFDLBFHBII_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(kGFDLBFHBIIBuilder_.buildProtobufList());
+          result.kGFDLBFHBII_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(kGFDLBFHBIIBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

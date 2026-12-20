@@ -432,7 +432,7 @@ public final class GetReliquarySetSchemeRspOuterClass extends com.google.protobu
           setSchemeList_.makeImmutable();
           result.setSchemeList_ = setSchemeList_;
         } else {
-          result.setSchemeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(setSchemeListBuilder_.buildProtobufList());
+          result.setSchemeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(setSchemeListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

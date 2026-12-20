@@ -403,7 +403,7 @@ public final class BeyondAvatarCostumeDataNotifyOuterClass extends com.google.pr
           avatarDataList_.makeImmutable();
           result.avatarDataList_ = avatarDataList_;
         } else {
-          result.avatarDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(avatarDataListBuilder_.buildProtobufList());
+          result.avatarDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(avatarDataListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -461,7 +461,7 @@ public final class BatchBuyGoodsReqOuterClass extends com.google.protobuf.Genera
           buyGoodsList_.makeImmutable();
           result.buyGoodsList_ = buyGoodsList_;
         } else {
-          result.buyGoodsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(buyGoodsListBuilder_.buildProtobufList());
+          result.buyGoodsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(buyGoodsListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

@@ -1272,7 +1272,7 @@ public final class PlayerBase extends com.google.protobuf.GeneratedFile {
           iKBJFCNPFNG_.makeImmutable();
           result.iKBJFCNPFNG_ = iKBJFCNPFNG_;
         } else {
-          result.iKBJFCNPFNG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(iKBJFCNPFNGBuilder_.buildProtobufList());
+          result.iKBJFCNPFNG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(iKBJFCNPFNGBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00002000) != 0)) {

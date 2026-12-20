@@ -686,7 +686,7 @@ public final class BeyondLocalPCGLayerConfigDataOuterClass extends com.google.pr
           kINHJHCBMNO_.makeImmutable();
           result.kINHJHCBMNO_ = kINHJHCBMNO_;
         } else {
-          result.kINHJHCBMNO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(kINHJHCBMNOBuilder_.buildProtobufList());
+          result.kINHJHCBMNO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(kINHJHCBMNOBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -694,7 +694,7 @@ public final class BeyondLocalPCGLayerConfigDataOuterClass extends com.google.pr
           customValueList_.makeImmutable();
           result.customValueList_ = customValueList_;
         } else {
-          result.customValueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(customValueListBuilder_.buildProtobufList());
+          result.customValueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(customValueListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {

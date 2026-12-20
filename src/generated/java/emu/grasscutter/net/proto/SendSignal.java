@@ -458,7 +458,7 @@ public final class SendSignal extends com.google.protobuf.GeneratedFile {
           nAEBCNEPHPM_.makeImmutable();
           result.nAEBCNEPHPM_ = nAEBCNEPHPM_;
         } else {
-          result.nAEBCNEPHPM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(nAEBCNEPHPMBuilder_.buildProtobufList());
+          result.nAEBCNEPHPM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(nAEBCNEPHPMBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

@@ -502,7 +502,7 @@ public final class GadgetAutoPickDropInfoNotifyOuterClass extends com.google.pro
           itemList_.makeImmutable();
           result.itemList_ = itemList_;
         } else {
-          result.itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(itemListBuilder_.buildProtobufList());
+          result.itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(itemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -510,7 +510,7 @@ public final class GadgetAutoPickDropInfoNotifyOuterClass extends com.google.pro
           ChestExtraItemList_.makeImmutable();
           result.ChestExtraItemList_ = ChestExtraItemList_;
         } else {
-          result.ChestExtraItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(ChestExtraItemListBuilder_.buildProtobufList());
+          result.ChestExtraItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(ChestExtraItemListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

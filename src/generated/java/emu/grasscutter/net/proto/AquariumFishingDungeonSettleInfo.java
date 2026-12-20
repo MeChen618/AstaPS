@@ -428,7 +428,7 @@ public final class AquariumFishingDungeonSettleInfo extends com.google.protobuf.
           FishingItemInfoList_.makeImmutable();
           result.FishingItemInfoList_ = FishingItemInfoList_;
         } else {
-          result.FishingItemInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(FishingItemInfoListBuilder_.buildProtobufList());
+          result.FishingItemInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(FishingItemInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -473,7 +473,7 @@ public final class BeyondStructConfigOuterClass extends com.google.protobuf.Gene
           aCKDBOMCOMP_.makeImmutable();
           result.aCKDBOMCOMP_ = aCKDBOMCOMP_;
         } else {
-          result.aCKDBOMCOMP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(aCKDBOMCOMPBuilder_.buildProtobufList());
+          result.aCKDBOMCOMP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(aCKDBOMCOMPBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

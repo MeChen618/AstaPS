@@ -1792,7 +1792,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
           BeyondProfileTagList_.makeImmutable();
           result.BeyondProfileTagList_ = BeyondProfileTagList_;
         } else {
-          result.BeyondProfileTagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(BeyondProfileTagListBuilder_.buildProtobufList());
+          result.BeyondProfileTagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(BeyondProfileTagListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00040000) != 0)) {

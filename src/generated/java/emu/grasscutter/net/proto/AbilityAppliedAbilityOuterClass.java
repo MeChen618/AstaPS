@@ -584,7 +584,7 @@ public final class AbilityAppliedAbilityOuterClass extends com.google.protobuf.G
           overrideMap_.makeImmutable();
           result.overrideMap_ = overrideMap_;
         } else {
-          result.overrideMap_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(overrideMapBuilder_.buildProtobufList());
+          result.overrideMap_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(overrideMapBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

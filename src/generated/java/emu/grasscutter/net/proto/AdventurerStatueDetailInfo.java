@@ -760,7 +760,7 @@ public final class AdventurerStatueDetailInfo extends com.google.protobuf.Genera
           pBDJNGIFBKI_.makeImmutable();
           result.pBDJNGIFBKI_ = pBDJNGIFBKI_;
         } else {
-          result.pBDJNGIFBKI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(pBDJNGIFBKIBuilder_.buildProtobufList());
+          result.pBDJNGIFBKI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(pBDJNGIFBKIBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -768,7 +768,7 @@ public final class AdventurerStatueDetailInfo extends com.google.protobuf.Genera
           oGGHPEEKIJJ_.makeImmutable();
           result.oGGHPEEKIJJ_ = oGGHPEEKIJJ_;
         } else {
-          result.oGGHPEEKIJJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(oGGHPEEKIJJBuilder_.buildProtobufList());
+          result.oGGHPEEKIJJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(oGGHPEEKIJJBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -776,7 +776,7 @@ public final class AdventurerStatueDetailInfo extends com.google.protobuf.Genera
           PhotoGoalInfoList_.makeImmutable();
           result.PhotoGoalInfoList_ = PhotoGoalInfoList_;
         } else {
-          result.PhotoGoalInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(PhotoGoalInfoListBuilder_.buildProtobufList());
+          result.PhotoGoalInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(PhotoGoalInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {

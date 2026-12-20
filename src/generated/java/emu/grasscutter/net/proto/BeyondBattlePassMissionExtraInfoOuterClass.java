@@ -424,7 +424,7 @@ public final class BeyondBattlePassMissionExtraInfoOuterClass extends com.google
           varList_.makeImmutable();
           result.varList_ = varList_;
         } else {
-          result.varList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(varListBuilder_.buildProtobufList());
+          result.varList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(varListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

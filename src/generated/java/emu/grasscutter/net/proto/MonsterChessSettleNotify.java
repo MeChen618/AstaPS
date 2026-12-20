@@ -600,7 +600,7 @@ public final class MonsterChessSettleNotify extends com.google.protobuf.Generate
           scoreList_.makeImmutable();
           result.scoreList_ = scoreList_;
         } else {
-          result.scoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(scoreListBuilder_.buildProtobufList());
+          result.scoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(scoreListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

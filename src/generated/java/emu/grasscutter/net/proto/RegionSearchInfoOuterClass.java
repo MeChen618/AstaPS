@@ -454,7 +454,7 @@ public final class RegionSearchInfoOuterClass extends com.google.protobuf.Genera
           regionSearchList_.makeImmutable();
           result.regionSearchList_ = regionSearchList_;
         } else {
-          result.regionSearchList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(regionSearchListBuilder_.buildProtobufList());
+          result.regionSearchList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(regionSearchListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

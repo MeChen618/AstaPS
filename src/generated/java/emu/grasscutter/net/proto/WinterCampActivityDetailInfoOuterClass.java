@@ -915,7 +915,7 @@ public final class WinterCampActivityDetailInfoOuterClass extends com.google.pro
           raceInfoList_.makeImmutable();
           result.raceInfoList_ = raceInfoList_;
         } else {
-          result.raceInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(raceInfoListBuilder_.buildProtobufList());
+          result.raceInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(raceInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -935,7 +935,7 @@ public final class WinterCampActivityDetailInfoOuterClass extends com.google.pro
           usedItemList_.makeImmutable();
           result.usedItemList_ = usedItemList_;
         } else {
-          result.usedItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(usedItemListBuilder_.buildProtobufList());
+          result.usedItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(usedItemListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

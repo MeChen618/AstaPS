@@ -31,6 +31,7 @@
   <logger name="org.quartz" level="OFF"/>
   <logger name="org.reflections" level="OFF"/>
   <logger name="org.eclipse.jetty" level="OFF"/>
+  <logger name="io.netty.util.internal.MacAddressUtil" level="OFF"/>
 
   <logger name="emu.grasscutter" level="${LOG_LEVEL}"/>
 

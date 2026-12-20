@@ -432,7 +432,7 @@ public final class RoleCombatStartReqOuterClass extends com.google.protobuf.Gene
           selectAvatarList_.makeImmutable();
           result.selectAvatarList_ = selectAvatarList_;
         } else {
-          result.selectAvatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(selectAvatarListBuilder_.buildProtobufList());
+          result.selectAvatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(selectAvatarListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

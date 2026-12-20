@@ -436,7 +436,7 @@ public final class GetBeyondActivityInfoRsp extends com.google.protobuf.Generate
           activityInfoList_.makeImmutable();
           result.activityInfoList_ = activityInfoList_;
         } else {
-          result.activityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(activityInfoListBuilder_.buildProtobufList());
+          result.activityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(activityInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

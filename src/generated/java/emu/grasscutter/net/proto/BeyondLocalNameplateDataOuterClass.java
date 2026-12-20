@@ -1448,7 +1448,7 @@ public final class BeyondLocalNameplateDataOuterClass extends com.google.protobu
           indicatorList_.makeImmutable();
           result.indicatorList_ = indicatorList_;
         } else {
-          result.indicatorList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(indicatorListBuilder_.buildProtobufList());
+          result.indicatorList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(indicatorListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00004000) != 0)) {
@@ -1456,7 +1456,7 @@ public final class BeyondLocalNameplateDataOuterClass extends com.google.protobu
           dGDJBEAAILL_.makeImmutable();
           result.dGDJBEAAILL_ = dGDJBEAAILL_;
         } else {
-          result.dGDJBEAAILL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dGDJBEAAILLBuilder_.buildProtobufList());
+          result.dGDJBEAAILL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(dGDJBEAAILLBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00008000) != 0)) {

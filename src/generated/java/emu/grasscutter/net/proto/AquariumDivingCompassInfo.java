@@ -395,7 +395,7 @@ public final class AquariumDivingCompassInfo extends com.google.protobuf.Generat
           AquariumDivingCompassDataList_.makeImmutable();
           result.AquariumDivingCompassDataList_ = AquariumDivingCompassDataList_;
         } else {
-          result.AquariumDivingCompassDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(AquariumDivingCompassDataListBuilder_.buildProtobufList());
+          result.AquariumDivingCompassDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(AquariumDivingCompassDataListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

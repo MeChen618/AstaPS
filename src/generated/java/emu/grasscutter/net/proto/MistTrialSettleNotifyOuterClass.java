@@ -862,7 +862,7 @@ public final class MistTrialSettleNotifyOuterClass extends com.google.protobuf.G
           bestAvatarList_.makeImmutable();
           result.bestAvatarList_ = bestAvatarList_;
         } else {
-          result.bestAvatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(bestAvatarListBuilder_.buildProtobufList());
+          result.bestAvatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(bestAvatarListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

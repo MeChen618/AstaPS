@@ -395,7 +395,7 @@ public final class MiscRenameData extends com.google.protobuf.GeneratedFile {
           MiscRenameInfoList_.makeImmutable();
           result.MiscRenameInfoList_ = MiscRenameInfoList_;
         } else {
-          result.MiscRenameInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(MiscRenameInfoListBuilder_.buildProtobufList());
+          result.MiscRenameInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(MiscRenameInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

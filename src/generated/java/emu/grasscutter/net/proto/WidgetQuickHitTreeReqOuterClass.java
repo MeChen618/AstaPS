@@ -403,7 +403,7 @@ public final class WidgetQuickHitTreeReqOuterClass extends com.google.protobuf.G
           hitTreeInfoList_.makeImmutable();
           result.hitTreeInfoList_ = hitTreeInfoList_;
         } else {
-          result.hitTreeInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(hitTreeInfoListBuilder_.buildProtobufList());
+          result.hitTreeInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(hitTreeInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

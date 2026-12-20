@@ -967,7 +967,7 @@ public final class SceneGalleryAquariumInfo extends com.google.protobuf.Generate
           dKGHNAABODM_.makeImmutable();
           result.dKGHNAABODM_ = dKGHNAABODM_;
         } else {
-          result.dKGHNAABODM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dKGHNAABODMBuilder_.buildProtobufList());
+          result.dKGHNAABODM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(dKGHNAABODMBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -975,7 +975,7 @@ public final class SceneGalleryAquariumInfo extends com.google.protobuf.Generate
           EscapePointPosList_.makeImmutable();
           result.EscapePointPosList_ = EscapePointPosList_;
         } else {
-          result.EscapePointPosList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(EscapePointPosListBuilder_.buildProtobufList());
+          result.EscapePointPosList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(EscapePointPosListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
@@ -983,7 +983,7 @@ public final class SceneGalleryAquariumInfo extends com.google.protobuf.Generate
           TaskProgressList_.makeImmutable();
           result.TaskProgressList_ = TaskProgressList_;
         } else {
-          result.TaskProgressList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(TaskProgressListBuilder_.buildProtobufList());
+          result.TaskProgressList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(TaskProgressListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {

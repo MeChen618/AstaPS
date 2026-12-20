@@ -739,7 +739,7 @@ public final class LGIGENBEAGGOuterClass extends com.google.protobuf.GeneratedFi
           mJBCKKDMAPG_.makeImmutable();
           result.mJBCKKDMAPG_ = mJBCKKDMAPG_;
         } else {
-          result.mJBCKKDMAPG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mJBCKKDMAPGBuilder_.buildProtobufList());
+          result.mJBCKKDMAPG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(mJBCKKDMAPGBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
@@ -747,7 +747,7 @@ public final class LGIGENBEAGGOuterClass extends com.google.protobuf.GeneratedFi
           oGPPOCAFCJN_.makeImmutable();
           result.oGPPOCAFCJN_ = oGPPOCAFCJN_;
         } else {
-          result.oGPPOCAFCJN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(oGPPOCAFCJNBuilder_.buildProtobufList());
+          result.oGPPOCAFCJN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(oGPPOCAFCJNBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {

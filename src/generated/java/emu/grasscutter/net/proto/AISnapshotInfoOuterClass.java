@@ -395,7 +395,7 @@ public final class AISnapshotInfoOuterClass extends com.google.protobuf.Generate
           aiSnapshots_.makeImmutable();
           result.aiSnapshots_ = aiSnapshots_;
         } else {
-          result.aiSnapshots_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(aiSnapshotsBuilder_.buildProtobufList());
+          result.aiSnapshots_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(aiSnapshotsBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -403,7 +403,7 @@ public final class RecentStrangerChatNotify extends com.google.protobuf.Generate
           StrangerChatList_.makeImmutable();
           result.StrangerChatList_ = StrangerChatList_;
         } else {
-          result.StrangerChatList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(StrangerChatListBuilder_.buildProtobufList());
+          result.StrangerChatList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(StrangerChatListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -574,7 +574,7 @@ public final class CustomShopInfo extends com.google.protobuf.GeneratedFile {
           fHMNDPPAEHL_.makeImmutable();
           result.fHMNDPPAEHL_ = fHMNDPPAEHL_;
         } else {
-          result.fHMNDPPAEHL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(fHMNDPPAEHLBuilder_.buildProtobufList());
+          result.fHMNDPPAEHL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(fHMNDPPAEHLBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -582,7 +582,7 @@ public final class CustomShopInfo extends com.google.protobuf.GeneratedFile {
           iKLNEJOGAGA_.makeImmutable();
           result.iKLNEJOGAGA_ = iKLNEJOGAGA_;
         } else {
-          result.iKLNEJOGAGA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(iKLNEJOGAGABuilder_.buildProtobufList());
+          result.iKLNEJOGAGA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(iKLNEJOGAGABuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

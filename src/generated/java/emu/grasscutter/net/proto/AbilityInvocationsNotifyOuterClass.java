@@ -403,7 +403,7 @@ public final class AbilityInvocationsNotifyOuterClass extends com.google.protobu
           invokes_.makeImmutable();
           result.invokes_ = invokes_;
         } else {
-          result.invokes_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(invokesBuilder_.buildProtobufList());
+          result.invokes_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(invokesBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

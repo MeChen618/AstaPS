@@ -768,7 +768,7 @@ public final class AutoChessInLevelFightSettleNotify extends com.google.protobuf
           AutoChessSettlePieceList_.makeImmutable();
           result.AutoChessSettlePieceList_ = AutoChessSettlePieceList_;
         } else {
-          result.AutoChessSettlePieceList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(AutoChessSettlePieceListBuilder_.buildProtobufList());
+          result.AutoChessSettlePieceList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(AutoChessSettlePieceListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

@@ -605,7 +605,7 @@ public final class BeyondLocalMirrorChipTrialDataOuterClass extends com.google.p
           iJEAFKGNJII_.makeImmutable();
           result.iJEAFKGNJII_ = iJEAFKGNJII_;
         } else {
-          result.iJEAFKGNJII_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(iJEAFKGNJIIBuilder_.buildProtobufList());
+          result.iJEAFKGNJII_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(iJEAFKGNJIIBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

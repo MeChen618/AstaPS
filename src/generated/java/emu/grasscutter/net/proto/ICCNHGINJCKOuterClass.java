@@ -508,7 +508,7 @@ public final class ICCNHGINJCKOuterClass extends com.google.protobuf.GeneratedFi
           dPBLMFOFGDD_.makeImmutable();
           result.dPBLMFOFGDD_ = dPBLMFOFGDD_;
         } else {
-          result.dPBLMFOFGDD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dPBLMFOFGDDBuilder_.buildProtobufList());
+          result.dPBLMFOFGDD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(dPBLMFOFGDDBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -2301,7 +2301,7 @@ public final class RoleCombatBriefDataOuterClass extends com.google.protobuf.Gen
           playerAvatarInfoList_.makeImmutable();
           result.playerAvatarInfoList_ = playerAvatarInfoList_;
         } else {
-          result.playerAvatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(playerAvatarInfoListBuilder_.buildProtobufList());
+          result.playerAvatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(playerAvatarInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00040000) != 0)) {
@@ -2329,7 +2329,7 @@ public final class RoleCombatBriefDataOuterClass extends com.google.protobuf.Gen
           tarotCardCountList_.makeImmutable();
           result.tarotCardCountList_ = tarotCardCountList_;
         } else {
-          result.tarotCardCountList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(tarotCardCountListBuilder_.buildProtobufList());
+          result.tarotCardCountList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(tarotCardCountListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x01000000) != 0)) {
@@ -2357,7 +2357,7 @@ public final class RoleCombatBriefDataOuterClass extends com.google.protobuf.Gen
           eLKLBOFLIAH_.makeImmutable();
           result.eLKLBOFLIAH_ = eLKLBOFLIAH_;
         } else {
-          result.eLKLBOFLIAH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eLKLBOFLIAHBuilder_.buildProtobufList());
+          result.eLKLBOFLIAH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(eLKLBOFLIAHBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x40000000) != 0)) {
@@ -2379,7 +2379,7 @@ public final class RoleCombatBriefDataOuterClass extends com.google.protobuf.Gen
           oNEGMKCLEHB_.makeImmutable();
           result.oNEGMKCLEHB_ = oNEGMKCLEHB_;
         } else {
-          result.oNEGMKCLEHB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(oNEGMKCLEHBBuilder_.buildProtobufList());
+          result.oNEGMKCLEHB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(oNEGMKCLEHBBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField1_ & 0x00000002) != 0)) {

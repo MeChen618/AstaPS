@@ -569,7 +569,7 @@ public final class AbilityMetaUpdateTpsWeaponAmmunitionOuterClass extends com.go
           ammunitionList_.makeImmutable();
           result.ammunitionList_ = ammunitionList_;
         } else {
-          result.ammunitionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(ammunitionListBuilder_.buildProtobufList());
+          result.ammunitionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(ammunitionListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -581,7 +581,7 @@ public final class AbilityMetaUpdateTpsWeaponAmmunitionOuterClass extends com.go
           accessoryList_.makeImmutable();
           result.accessoryList_ = accessoryList_;
         } else {
-          result.accessoryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(accessoryListBuilder_.buildProtobufList());
+          result.accessoryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(accessoryListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

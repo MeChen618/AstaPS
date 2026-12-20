@@ -559,7 +559,7 @@ public final class RoleCombatGetInviteFriendListRspOuterClass extends com.google
             eLKLBOFLIAH_.makeImmutable();
             result.eLKLBOFLIAH_ = eLKLBOFLIAH_;
           } else {
-            result.eLKLBOFLIAH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eLKLBOFLIAHBuilder_.buildProtobufList());
+            result.eLKLBOFLIAH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(eLKLBOFLIAHBuilder_.buildProtobufList());
           }
           }
           result.bitField0_ |= to_bitField0_;
@@ -1404,7 +1404,7 @@ public final class RoleCombatGetInviteFriendListRspOuterClass extends com.google
           friendList_.makeImmutable();
           result.friendList_ = friendList_;
         } else {
-          result.friendList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(friendListBuilder_.buildProtobufList());
+          result.friendList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(friendListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

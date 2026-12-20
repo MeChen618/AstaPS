@@ -478,7 +478,7 @@ public final class BeyondLocalScriptRefDetailDataOuterClass extends com.google.p
           nDFMJBBAGOG_.makeImmutable();
           result.nDFMJBBAGOG_ = nDFMJBBAGOG_;
         } else {
-          result.nDFMJBBAGOG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(nDFMJBBAGOGBuilder_.buildProtobufList());
+          result.nDFMJBBAGOG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(nDFMJBBAGOGBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

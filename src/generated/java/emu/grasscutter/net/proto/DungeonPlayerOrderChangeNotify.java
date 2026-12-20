@@ -436,7 +436,7 @@ public final class DungeonPlayerOrderChangeNotify extends com.google.protobuf.Ge
           DungeonPlayerOrderList_.makeImmutable();
           result.DungeonPlayerOrderList_ = DungeonPlayerOrderList_;
         } else {
-          result.DungeonPlayerOrderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(DungeonPlayerOrderListBuilder_.buildProtobufList());
+          result.DungeonPlayerOrderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(DungeonPlayerOrderListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

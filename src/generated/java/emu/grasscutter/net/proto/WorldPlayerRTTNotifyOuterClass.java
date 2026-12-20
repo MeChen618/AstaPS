@@ -403,7 +403,7 @@ public final class WorldPlayerRTTNotifyOuterClass extends com.google.protobuf.Ge
           playerRttList_.makeImmutable();
           result.playerRttList_ = playerRttList_;
         } else {
-          result.playerRttList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(playerRttListBuilder_.buildProtobufList());
+          result.playerRttList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(playerRttListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

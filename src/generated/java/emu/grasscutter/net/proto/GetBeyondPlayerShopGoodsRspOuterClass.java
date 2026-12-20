@@ -560,7 +560,7 @@ public final class GetBeyondPlayerShopGoodsRspOuterClass extends com.google.prot
           mFNDFKCNNBH_.makeImmutable();
           result.mFNDFKCNNBH_ = mFNDFKCNNBH_;
         } else {
-          result.mFNDFKCNNBH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mFNDFKCNNBHBuilder_.buildProtobufList());
+          result.mFNDFKCNNBH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(mFNDFKCNNBHBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -572,7 +572,7 @@ public final class GetBeyondPlayerShopGoodsRspOuterClass extends com.google.prot
           kFEMCIPLEBL_.makeImmutable();
           result.kFEMCIPLEBL_ = kFEMCIPLEBL_;
         } else {
-          result.kFEMCIPLEBL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(kFEMCIPLEBLBuilder_.buildProtobufList());
+          result.kFEMCIPLEBL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(kFEMCIPLEBLBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

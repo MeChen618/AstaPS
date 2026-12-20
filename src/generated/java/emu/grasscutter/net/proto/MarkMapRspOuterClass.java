@@ -436,7 +436,7 @@ public final class MarkMapRspOuterClass extends com.google.protobuf.GeneratedFil
           markList_.makeImmutable();
           result.markList_ = markList_;
         } else {
-          result.markList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(markListBuilder_.buildProtobufList());
+          result.markList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(markListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

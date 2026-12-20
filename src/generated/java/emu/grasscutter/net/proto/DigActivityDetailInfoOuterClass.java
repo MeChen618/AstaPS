@@ -504,7 +504,7 @@ public final class DigActivityDetailInfoOuterClass extends com.google.protobuf.G
           digMarkPointList_.makeImmutable();
           result.digMarkPointList_ = digMarkPointList_;
         } else {
-          result.digMarkPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(digMarkPointListBuilder_.buildProtobufList());
+          result.digMarkPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(digMarkPointListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

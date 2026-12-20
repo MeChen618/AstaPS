@@ -699,7 +699,7 @@ public final class AvatarFetterInfoOuterClass extends com.google.protobuf.Genera
           fetterList_.makeImmutable();
           result.fetterList_ = fetterList_;
         } else {
-          result.fetterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(fetterListBuilder_.buildProtobufList());
+          result.fetterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(fetterListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

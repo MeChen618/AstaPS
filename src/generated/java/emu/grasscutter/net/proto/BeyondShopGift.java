@@ -617,7 +617,7 @@ public final class BeyondShopGift extends com.google.protobuf.GeneratedFile {
           aNBCPHFMAJI_.makeImmutable();
           result.aNBCPHFMAJI_ = aNBCPHFMAJI_;
         } else {
-          result.aNBCPHFMAJI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(aNBCPHFMAJIBuilder_.buildProtobufList());
+          result.aNBCPHFMAJI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(aNBCPHFMAJIBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

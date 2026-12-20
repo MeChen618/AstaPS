@@ -395,7 +395,7 @@ public final class Storage extends com.google.protobuf.GeneratedFile {
           eLCPCJMAKHA_.makeImmutable();
           result.eLCPCJMAKHA_ = eLCPCJMAKHA_;
         } else {
-          result.eLCPCJMAKHA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eLCPCJMAKHABuilder_.buildProtobufList());
+          result.eLCPCJMAKHA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(eLCPCJMAKHABuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

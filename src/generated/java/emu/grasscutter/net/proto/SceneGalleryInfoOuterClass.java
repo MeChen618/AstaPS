@@ -5384,7 +5384,7 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
           progressInfoList_.makeImmutable();
           result.progressInfoList_ = progressInfoList_;
         } else {
-          result.progressInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(progressInfoListBuilder_.buildProtobufList());
+          result.progressInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(progressInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

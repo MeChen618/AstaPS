@@ -403,7 +403,7 @@ public final class DungeonEnterTeamInfoNotify extends com.google.protobuf.Genera
           DungeonTeamMemberList_.makeImmutable();
           result.DungeonTeamMemberList_ = DungeonTeamMemberList_;
         } else {
-          result.DungeonTeamMemberList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(DungeonTeamMemberListBuilder_.buildProtobufList());
+          result.DungeonTeamMemberList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(DungeonTeamMemberListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

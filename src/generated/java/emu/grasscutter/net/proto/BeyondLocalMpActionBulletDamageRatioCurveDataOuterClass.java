@@ -395,7 +395,7 @@ public final class BeyondLocalMpActionBulletDamageRatioCurveDataOuterClass exten
           lODOIBJKJCH_.makeImmutable();
           result.lODOIBJKJCH_ = lODOIBJKJCH_;
         } else {
-          result.lODOIBJKJCH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(lODOIBJKJCHBuilder_.buildProtobufList());
+          result.lODOIBJKJCH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(lODOIBJKJCHBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -425,7 +425,7 @@ public final class DebugInfo extends com.google.protobuf.GeneratedFile {
           bAIBLKOPAIL_.makeImmutable();
           result.bAIBLKOPAIL_ = bAIBLKOPAIL_;
         } else {
-          result.bAIBLKOPAIL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(bAIBLKOPAILBuilder_.buildProtobufList());
+          result.bAIBLKOPAIL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(bAIBLKOPAILBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

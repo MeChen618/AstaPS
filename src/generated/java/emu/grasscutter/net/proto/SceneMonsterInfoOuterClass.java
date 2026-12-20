@@ -1390,7 +1390,7 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
           weaponList_.makeImmutable();
           result.weaponList_ = weaponList_;
         } else {
-          result.weaponList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(weaponListBuilder_.buildProtobufList());
+          result.weaponList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(weaponListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {

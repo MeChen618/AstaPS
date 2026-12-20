@@ -461,7 +461,7 @@ public final class GetBeyondPlayerInfoRsp extends com.google.protobuf.GeneratedF
           BeyondPlayerInfo_.makeImmutable();
           result.BeyondPlayerInfo_ = BeyondPlayerInfo_;
         } else {
-          result.BeyondPlayerInfo_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(BeyondPlayerInfoBuilder_.buildProtobufList());
+          result.BeyondPlayerInfo_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(BeyondPlayerInfoBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

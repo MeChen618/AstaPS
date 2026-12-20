@@ -495,7 +495,7 @@ public final class TriggerAbility extends com.google.protobuf.GeneratedFile {
           dynamicValueMap_.makeImmutable();
           result.dynamicValueMap_ = dynamicValueMap_;
         } else {
-          result.dynamicValueMap_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dynamicValueMapBuilder_.buildProtobufList());
+          result.dynamicValueMap_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(dynamicValueMapBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

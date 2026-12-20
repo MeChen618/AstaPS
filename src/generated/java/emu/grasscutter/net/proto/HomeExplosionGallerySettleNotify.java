@@ -495,7 +495,7 @@ public final class HomeExplosionGallerySettleNotify extends com.google.protobuf.
           SettleList_.makeImmutable();
           result.SettleList_ = SettleList_;
         } else {
-          result.SettleList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(SettleListBuilder_.buildProtobufList());
+          result.SettleList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(SettleListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

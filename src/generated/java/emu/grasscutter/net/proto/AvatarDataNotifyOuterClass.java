@@ -1116,7 +1116,7 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
           avatarList_.makeImmutable();
           result.avatarList_ = avatarList_;
         } else {
-          result.avatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(avatarListBuilder_.buildProtobufList());
+          result.avatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(avatarListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -1139,7 +1139,7 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
           avatarRenameList_.makeImmutable();
           result.avatarRenameList_ = avatarRenameList_;
         } else {
-          result.avatarRenameList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(avatarRenameListBuilder_.buildProtobufList());
+          result.avatarRenameList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(avatarRenameListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {

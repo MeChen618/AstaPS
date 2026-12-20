@@ -403,7 +403,7 @@ public final class SnezhnayaBookDataUpdateNotify extends com.google.protobuf.Gen
           SnezhnayaBookUpdateList_.makeImmutable();
           result.SnezhnayaBookUpdateList_ = SnezhnayaBookUpdateList_;
         } else {
-          result.SnezhnayaBookUpdateList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(SnezhnayaBookUpdateListBuilder_.buildProtobufList());
+          result.SnezhnayaBookUpdateList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(SnezhnayaBookUpdateListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

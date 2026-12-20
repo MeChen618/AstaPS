@@ -461,7 +461,7 @@ public final class GetActivityShopSheetInfoRspOuterClass extends com.google.prot
           sheetInfoList_.makeImmutable();
           result.sheetInfoList_ = sheetInfoList_;
         } else {
-          result.sheetInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(sheetInfoListBuilder_.buildProtobufList());
+          result.sheetInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(sheetInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

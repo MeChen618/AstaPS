@@ -485,7 +485,7 @@ public final class GCGMsgTransferCardToOpponent extends com.google.protobuf.Gene
           pDHCDKNCPME_.makeImmutable();
           result.pDHCDKNCPME_ = pDHCDKNCPME_;
         } else {
-          result.pDHCDKNCPME_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(pDHCDKNCPMEBuilder_.buildProtobufList());
+          result.pDHCDKNCPME_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(pDHCDKNCPMEBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

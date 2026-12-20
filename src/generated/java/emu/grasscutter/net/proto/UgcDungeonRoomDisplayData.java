@@ -668,7 +668,7 @@ public final class UgcDungeonRoomDisplayData extends com.google.protobuf.Generat
           EntryInfoList_.makeImmutable();
           result.EntryInfoList_ = EntryInfoList_;
         } else {
-          result.EntryInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(EntryInfoListBuilder_.buildProtobufList());
+          result.EntryInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(EntryInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -680,7 +680,7 @@ public final class UgcDungeonRoomDisplayData extends com.google.protobuf.Generat
           EndPosList_.makeImmutable();
           result.EndPosList_ = EndPosList_;
         } else {
-          result.EndPosList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(EndPosListBuilder_.buildProtobufList());
+          result.EndPosList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(EndPosListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {

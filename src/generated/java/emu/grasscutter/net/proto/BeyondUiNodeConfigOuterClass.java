@@ -429,7 +429,7 @@ public final class BeyondUiNodeConfigOuterClass extends com.google.protobuf.Gene
           lONHPGJLKFJ_.makeImmutable();
           result.lONHPGJLKFJ_ = lONHPGJLKFJ_;
         } else {
-          result.lONHPGJLKFJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(lONHPGJLKFJBuilder_.buildProtobufList());
+          result.lONHPGJLKFJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(lONHPGJLKFJBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

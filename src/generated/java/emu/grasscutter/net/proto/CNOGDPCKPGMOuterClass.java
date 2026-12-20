@@ -607,7 +607,7 @@ public final class CNOGDPCKPGMOuterClass extends com.google.protobuf.GeneratedFi
           bCLOGLMGIGD_.makeImmutable();
           result.bCLOGLMGIGD_ = bCLOGLMGIGD_;
         } else {
-          result.bCLOGLMGIGD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(bCLOGLMGIGDBuilder_.buildProtobufList());
+          result.bCLOGLMGIGD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(bCLOGLMGIGDBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -1114,7 +1114,7 @@ public final class InstructionNodeBindingConfigOuterClass extends com.google.pro
           dBFKKIOIGJL_.makeImmutable();
           result.dBFKKIOIGJL_ = dBFKKIOIGJL_;
         } else {
-          result.dBFKKIOIGJL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dBFKKIOIGJLBuilder_.buildProtobufList());
+          result.dBFKKIOIGJL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(dBFKKIOIGJLBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

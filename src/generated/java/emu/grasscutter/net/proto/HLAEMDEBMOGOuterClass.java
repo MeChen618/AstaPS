@@ -538,7 +538,7 @@ public final class HLAEMDEBMOGOuterClass extends com.google.protobuf.GeneratedFi
           lFOAPMKEGCD_.makeImmutable();
           result.lFOAPMKEGCD_ = lFOAPMKEGCD_;
         } else {
-          result.lFOAPMKEGCD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(lFOAPMKEGCDBuilder_.buildProtobufList());
+          result.lFOAPMKEGCD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(lFOAPMKEGCDBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

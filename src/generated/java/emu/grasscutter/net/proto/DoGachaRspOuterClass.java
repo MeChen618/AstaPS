@@ -1005,7 +1005,7 @@ public final class DoGachaRspOuterClass extends com.google.protobuf.GeneratedFil
           gachaItemList_.makeImmutable();
           result.gachaItemList_ = gachaItemList_;
         } else {
-          result.gachaItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(gachaItemListBuilder_.buildProtobufList());
+          result.gachaItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(gachaItemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00002000) != 0)) {

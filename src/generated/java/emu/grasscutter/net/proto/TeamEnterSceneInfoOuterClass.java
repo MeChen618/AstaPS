@@ -696,7 +696,7 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
           bGPEDDILJHG_.makeImmutable();
           result.bGPEDDILJHG_ = bGPEDDILJHG_;
         } else {
-          result.bGPEDDILJHG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(bGPEDDILJHGBuilder_.buildProtobufList());
+          result.bGPEDDILJHG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(bGPEDDILJHGBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {

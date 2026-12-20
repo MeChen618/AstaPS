@@ -428,7 +428,7 @@ public final class LBFAOGPIDFDOuterClass extends com.google.protobuf.GeneratedFi
           pMJJAIFFKKH_.makeImmutable();
           result.pMJJAIFFKKH_ = pMJJAIFFKKH_;
         } else {
-          result.pMJJAIFFKKH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(pMJJAIFFKKHBuilder_.buildProtobufList());
+          result.pMJJAIFFKKH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(pMJJAIFFKKHBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

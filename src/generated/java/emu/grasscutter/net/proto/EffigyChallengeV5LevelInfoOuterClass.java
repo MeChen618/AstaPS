@@ -892,7 +892,7 @@ public final class EffigyChallengeV5LevelInfoOuterClass extends com.google.proto
           showAvatarInfoList_.makeImmutable();
           result.showAvatarInfoList_ = showAvatarInfoList_;
         } else {
-          result.showAvatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(showAvatarInfoListBuilder_.buildProtobufList());
+          result.showAvatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(showAvatarInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -920,7 +920,7 @@ public final class EffigyChallengeV5LevelInfoOuterClass extends com.google.proto
           ePJPNPAEBDH_.makeImmutable();
           result.ePJPNPAEBDH_ = ePJPNPAEBDH_;
         } else {
-          result.ePJPNPAEBDH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(ePJPNPAEBDHBuilder_.buildProtobufList());
+          result.ePJPNPAEBDH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(ePJPNPAEBDHBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000400) != 0)) {

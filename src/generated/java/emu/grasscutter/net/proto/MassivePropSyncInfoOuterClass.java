@@ -429,7 +429,7 @@ public final class MassivePropSyncInfoOuterClass extends com.google.protobuf.Gen
           propList_.makeImmutable();
           result.propList_ = propList_;
         } else {
-          result.propList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(propListBuilder_.buildProtobufList());
+          result.propList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(propListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

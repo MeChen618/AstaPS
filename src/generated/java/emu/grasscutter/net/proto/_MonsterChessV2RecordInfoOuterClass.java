@@ -638,7 +638,7 @@ public final class _MonsterChessV2RecordInfoOuterClass extends com.google.protob
           teamInfoList_.makeImmutable();
           result.teamInfoList_ = teamInfoList_;
         } else {
-          result.teamInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(teamInfoListBuilder_.buildProtobufList());
+          result.teamInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(teamInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

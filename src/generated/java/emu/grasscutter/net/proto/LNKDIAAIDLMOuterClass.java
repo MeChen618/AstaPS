@@ -428,7 +428,7 @@ public final class LNKDIAAIDLMOuterClass extends com.google.protobuf.GeneratedFi
           cEDJOFGBFID_.makeImmutable();
           result.cEDJOFGBFID_ = cEDJOFGBFID_;
         } else {
-          result.cEDJOFGBFID_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cEDJOFGBFIDBuilder_.buildProtobufList());
+          result.cEDJOFGBFID_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(cEDJOFGBFIDBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

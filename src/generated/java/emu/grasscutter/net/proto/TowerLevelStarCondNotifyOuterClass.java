@@ -461,7 +461,7 @@ public final class TowerLevelStarCondNotifyOuterClass extends com.google.protobu
           condDataList_.makeImmutable();
           result.condDataList_ = condDataList_;
         } else {
-          result.condDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(condDataListBuilder_.buildProtobufList());
+          result.condDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(condDataListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

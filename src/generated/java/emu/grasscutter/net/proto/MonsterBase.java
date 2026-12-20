@@ -579,7 +579,7 @@ public final class MonsterBase extends com.google.protobuf.GeneratedFile {
           oHEIMGBCHHL_.makeImmutable();
           result.oHEIMGBCHHL_ = oHEIMGBCHHL_;
         } else {
-          result.oHEIMGBCHHL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(oHEIMGBCHHLBuilder_.buildProtobufList());
+          result.oHEIMGBCHHL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(oHEIMGBCHHLBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

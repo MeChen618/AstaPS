@@ -440,7 +440,7 @@ public final class AbilityMixinLunarisLinkManagerOuterClass extends com.google.p
           gHHIEEAHNBA_.makeImmutable();
           result.gHHIEEAHNBA_ = gHHIEEAHNBA_;
         } else {
-          result.gHHIEEAHNBA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(gHHIEEAHNBABuilder_.buildProtobufList());
+          result.gHHIEEAHNBA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(gHHIEEAHNBABuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

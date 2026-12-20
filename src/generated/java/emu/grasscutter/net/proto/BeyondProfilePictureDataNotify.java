@@ -549,7 +549,7 @@ public final class BeyondProfilePictureDataNotify extends com.google.protobuf.Ge
           slotInfoList_.makeImmutable();
           result.slotInfoList_ = slotInfoList_;
         } else {
-          result.slotInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(slotInfoListBuilder_.buildProtobufList());
+          result.slotInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(slotInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

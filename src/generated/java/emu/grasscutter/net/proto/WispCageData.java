@@ -683,7 +683,7 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
           LastUsedMaterialList_.makeImmutable();
           result.LastUsedMaterialList_ = LastUsedMaterialList_;
         } else {
-          result.LastUsedMaterialList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(LastUsedMaterialListBuilder_.buildProtobufList());
+          result.LastUsedMaterialList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(LastUsedMaterialListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

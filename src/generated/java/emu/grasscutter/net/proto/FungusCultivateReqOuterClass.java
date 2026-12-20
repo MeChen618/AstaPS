@@ -1044,7 +1044,7 @@ public final class FungusCultivateReqOuterClass extends com.google.protobuf.Gene
           fFMJGKJFGHN_.makeImmutable();
           result.fFMJGKJFGHN_ = fFMJGKJFGHN_;
         } else {
-          result.fFMJGKJFGHN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(fFMJGKJFGHNBuilder_.buildProtobufList());
+          result.fFMJGKJFGHN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(fFMJGKJFGHNBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {

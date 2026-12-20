@@ -937,7 +937,7 @@ public final class GCGPlayCardCostInfoOuterClass extends com.google.protobuf.Gen
           tokenList_.makeImmutable();
           result.tokenList_ = tokenList_;
         } else {
-          result.tokenList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(tokenListBuilder_.buildProtobufList());
+          result.tokenList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(tokenListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

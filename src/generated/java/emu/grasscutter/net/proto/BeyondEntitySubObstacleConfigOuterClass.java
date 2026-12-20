@@ -462,7 +462,7 @@ public final class BeyondEntitySubObstacleConfigOuterClass extends com.google.pr
           kBAODPEOMFP_.makeImmutable();
           result.kBAODPEOMFP_ = kBAODPEOMFP_;
         } else {
-          result.kBAODPEOMFP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(kBAODPEOMFPBuilder_.buildProtobufList());
+          result.kBAODPEOMFP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(kBAODPEOMFPBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

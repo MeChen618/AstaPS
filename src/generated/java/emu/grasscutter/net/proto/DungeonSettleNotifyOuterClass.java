@@ -7883,7 +7883,7 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
           exhibitionInfoList_.makeImmutable();
           result.exhibitionInfoList_ = exhibitionInfoList_;
         } else {
-          result.exhibitionInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(exhibitionInfoListBuilder_.buildProtobufList());
+          result.exhibitionInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(exhibitionInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {

@@ -428,7 +428,7 @@ public final class SceneGalleryInstaleSprayInfoOuterClass extends com.google.pro
           buffInfoList_.makeImmutable();
           result.buffInfoList_ = buffInfoList_;
         } else {
-          result.buffInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(buffInfoListBuilder_.buildProtobufList());
+          result.buffInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(buffInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

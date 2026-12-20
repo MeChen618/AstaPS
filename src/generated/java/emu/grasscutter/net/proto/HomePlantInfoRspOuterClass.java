@@ -432,7 +432,7 @@ public final class HomePlantInfoRspOuterClass extends com.google.protobuf.Genera
           fieldList_.makeImmutable();
           result.fieldList_ = fieldList_;
         } else {
-          result.fieldList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(fieldListBuilder_.buildProtobufList());
+          result.fieldList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(fieldListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

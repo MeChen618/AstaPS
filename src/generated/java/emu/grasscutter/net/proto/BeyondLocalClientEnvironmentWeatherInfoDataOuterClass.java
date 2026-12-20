@@ -458,7 +458,7 @@ public final class BeyondLocalClientEnvironmentWeatherInfoDataOuterClass extends
           weatherList_.makeImmutable();
           result.weatherList_ = weatherList_;
         } else {
-          result.weatherList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(weatherListBuilder_.buildProtobufList());
+          result.weatherList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(weatherListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

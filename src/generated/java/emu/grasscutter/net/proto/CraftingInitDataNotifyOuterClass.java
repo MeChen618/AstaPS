@@ -403,7 +403,7 @@ public final class CraftingInitDataNotifyOuterClass extends com.google.protobuf.
           mPLHBCPLPHJ_.makeImmutable();
           result.mPLHBCPLPHJ_ = mPLHBCPLPHJ_;
         } else {
-          result.mPLHBCPLPHJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mPLHBCPLPHJBuilder_.buildProtobufList());
+          result.mPLHBCPLPHJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(mPLHBCPLPHJBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

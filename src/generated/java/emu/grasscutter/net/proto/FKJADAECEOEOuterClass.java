@@ -1489,7 +1489,7 @@ public final class FKJADAECEOEOuterClass extends com.google.protobuf.GeneratedFi
           lKBBFMIALCB_.makeImmutable();
           result.lKBBFMIALCB_ = lKBBFMIALCB_;
         } else {
-          result.lKBBFMIALCB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(lKBBFMIALCBBuilder_.buildProtobufList());
+          result.lKBBFMIALCB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(lKBBFMIALCBBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000400) != 0)) {

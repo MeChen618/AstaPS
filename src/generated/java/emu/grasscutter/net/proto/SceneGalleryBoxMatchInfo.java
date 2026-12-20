@@ -494,7 +494,7 @@ public final class SceneGalleryBoxMatchInfo extends com.google.protobuf.Generate
           pHFDLPDEOIA_.makeImmutable();
           result.pHFDLPDEOIA_ = pHFDLPDEOIA_;
         } else {
-          result.pHFDLPDEOIA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(pHFDLPDEOIABuilder_.buildProtobufList());
+          result.pHFDLPDEOIA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(pHFDLPDEOIABuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -502,7 +502,7 @@ public final class SceneGalleryBoxMatchInfo extends com.google.protobuf.Generate
           nNLKNJIPLPE_.makeImmutable();
           result.nNLKNJIPLPE_ = nNLKNJIPLPE_;
         } else {
-          result.nNLKNJIPLPE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(nNLKNJIPLPEBuilder_.buildProtobufList());
+          result.nNLKNJIPLPE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(nNLKNJIPLPEBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

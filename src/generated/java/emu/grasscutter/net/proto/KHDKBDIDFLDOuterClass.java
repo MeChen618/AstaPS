@@ -424,7 +424,7 @@ public final class KHDKBDIDFLDOuterClass extends com.google.protobuf.GeneratedFi
           stageDataList_.makeImmutable();
           result.stageDataList_ = stageDataList_;
         } else {
-          result.stageDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(stageDataListBuilder_.buildProtobufList());
+          result.stageDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(stageDataListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

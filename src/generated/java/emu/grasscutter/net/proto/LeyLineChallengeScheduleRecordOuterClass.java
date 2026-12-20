@@ -612,7 +612,7 @@ public final class LeyLineChallengeScheduleRecordOuterClass extends com.google.p
           playerInfoList_.makeImmutable();
           result.playerInfoList_ = playerInfoList_;
         } else {
-          result.playerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(playerInfoListBuilder_.buildProtobufList());
+          result.playerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(playerInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -628,7 +628,7 @@ public final class LeyLineChallengeScheduleRecordOuterClass extends com.google.p
           recordList_.makeImmutable();
           result.recordList_ = recordList_;
         } else {
-          result.recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(recordListBuilder_.buildProtobufList());
+          result.recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(recordListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {

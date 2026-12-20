@@ -490,7 +490,7 @@ public final class _LanternRiteV6DanmakuRecordOuterClass extends com.google.prot
           LevelRecordTimeList_.makeImmutable();
           result.LevelRecordTimeList_ = LevelRecordTimeList_;
         } else {
-          result.LevelRecordTimeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(LevelRecordTimeListBuilder_.buildProtobufList());
+          result.LevelRecordTimeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(LevelRecordTimeListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

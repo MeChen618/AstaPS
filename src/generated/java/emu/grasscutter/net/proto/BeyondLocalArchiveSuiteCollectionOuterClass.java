@@ -395,7 +395,7 @@ public final class BeyondLocalArchiveSuiteCollectionOuterClass extends com.googl
           suiteList_.makeImmutable();
           result.suiteList_ = suiteList_;
         } else {
-          result.suiteList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(suiteListBuilder_.buildProtobufList());
+          result.suiteList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(suiteListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

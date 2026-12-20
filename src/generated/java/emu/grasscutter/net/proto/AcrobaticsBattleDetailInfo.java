@@ -599,7 +599,7 @@ public final class AcrobaticsBattleDetailInfo extends com.google.protobuf.Genera
             avatarInfoList_.makeImmutable();
             result.avatarInfoList_ = avatarInfoList_;
           } else {
-            result.avatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(avatarInfoListBuilder_.buildProtobufList());
+            result.avatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(avatarInfoListBuilder_.buildProtobufList());
           }
           }
           result.bitField0_ |= to_bitField0_;
@@ -1438,7 +1438,7 @@ public final class AcrobaticsBattleDetailInfo extends com.google.protobuf.Genera
           stageInfoList_.makeImmutable();
           result.stageInfoList_ = stageInfoList_;
         } else {
-          result.stageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(stageInfoListBuilder_.buildProtobufList());
+          result.stageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(stageInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

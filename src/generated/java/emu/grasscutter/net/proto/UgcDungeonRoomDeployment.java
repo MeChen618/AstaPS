@@ -890,7 +890,7 @@ public final class UgcDungeonRoomDeployment extends com.google.protobuf.Generate
           MonsterWaveList_.makeImmutable();
           result.MonsterWaveList_ = MonsterWaveList_;
         } else {
-          result.MonsterWaveList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(MonsterWaveListBuilder_.buildProtobufList());
+          result.MonsterWaveList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(MonsterWaveListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -898,7 +898,7 @@ public final class UgcDungeonRoomDeployment extends com.google.protobuf.Generate
           MonsterGroupList_.makeImmutable();
           result.MonsterGroupList_ = MonsterGroupList_;
         } else {
-          result.MonsterGroupList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(MonsterGroupListBuilder_.buildProtobufList());
+          result.MonsterGroupList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(MonsterGroupListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -906,7 +906,7 @@ public final class UgcDungeonRoomDeployment extends com.google.protobuf.Generate
           monsterList_.makeImmutable();
           result.monsterList_ = monsterList_;
         } else {
-          result.monsterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(monsterListBuilder_.buildProtobufList());
+          result.monsterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(monsterListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -914,7 +914,7 @@ public final class UgcDungeonRoomDeployment extends com.google.protobuf.Generate
           GadgetList_.makeImmutable();
           result.GadgetList_ = GadgetList_;
         } else {
-          result.GadgetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(GadgetListBuilder_.buildProtobufList());
+          result.GadgetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(GadgetListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -922,7 +922,7 @@ public final class UgcDungeonRoomDeployment extends com.google.protobuf.Generate
           SuiteList_.makeImmutable();
           result.SuiteList_ = SuiteList_;
         } else {
-          result.SuiteList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(SuiteListBuilder_.buildProtobufList());
+          result.SuiteList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(SuiteListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
@@ -930,7 +930,7 @@ public final class UgcDungeonRoomDeployment extends com.google.protobuf.Generate
           TriggerList_.makeImmutable();
           result.TriggerList_ = TriggerList_;
         } else {
-          result.TriggerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(TriggerListBuilder_.buildProtobufList());
+          result.TriggerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(TriggerListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

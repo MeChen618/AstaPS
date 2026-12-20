@@ -432,7 +432,7 @@ public final class ChallengeRecordNotifyOuterClass extends com.google.protobuf.G
           challengeRecordList_.makeImmutable();
           result.challengeRecordList_ = challengeRecordList_;
         } else {
-          result.challengeRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(challengeRecordListBuilder_.buildProtobufList());
+          result.challengeRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(challengeRecordListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

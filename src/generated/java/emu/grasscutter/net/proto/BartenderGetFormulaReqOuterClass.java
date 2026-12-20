@@ -424,7 +424,7 @@ public final class BartenderGetFormulaReqOuterClass extends com.google.protobuf.
           itemList_.makeImmutable();
           result.itemList_ = itemList_;
         } else {
-          result.itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(itemListBuilder_.buildProtobufList());
+          result.itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(itemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

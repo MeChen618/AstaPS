@@ -494,7 +494,7 @@ public final class CrystalLinkTeamInfoOuterClass extends com.google.protobuf.Gen
           avatarInfoList_.makeImmutable();
           result.avatarInfoList_ = avatarInfoList_;
         } else {
-          result.avatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(avatarInfoListBuilder_.buildProtobufList());
+          result.avatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(avatarInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -502,7 +502,7 @@ public final class CrystalLinkTeamInfoOuterClass extends com.google.protobuf.Gen
           buffInfoList_.makeImmutable();
           result.buffInfoList_ = buffInfoList_;
         } else {
-          result.buffInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(buffInfoListBuilder_.buildProtobufList());
+          result.buffInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(buffInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

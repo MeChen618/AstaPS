@@ -424,7 +424,7 @@ public final class IrodoriChessEntranceInfoOuterClass extends com.google.protobu
           monsterInfoList_.makeImmutable();
           result.monsterInfoList_ = monsterInfoList_;
         } else {
-          result.monsterInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(monsterInfoListBuilder_.buildProtobufList());
+          result.monsterInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(monsterInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

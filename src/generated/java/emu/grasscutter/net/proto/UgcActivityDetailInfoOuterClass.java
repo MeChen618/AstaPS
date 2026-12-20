@@ -488,7 +488,7 @@ public final class UgcActivityDetailInfoOuterClass extends com.google.protobuf.G
           officialCustomDungeonList_.makeImmutable();
           result.officialCustomDungeonList_ = officialCustomDungeonList_;
         } else {
-          result.officialCustomDungeonList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(officialCustomDungeonListBuilder_.buildProtobufList());
+          result.officialCustomDungeonList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(officialCustomDungeonListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

@@ -403,7 +403,7 @@ public final class AranaraCollectionDataNotifyOuterClass extends com.google.prot
           collectionSuiteList_.makeImmutable();
           result.collectionSuiteList_ = collectionSuiteList_;
         } else {
-          result.collectionSuiteList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(collectionSuiteListBuilder_.buildProtobufList());
+          result.collectionSuiteList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(collectionSuiteListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

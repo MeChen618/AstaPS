@@ -428,7 +428,7 @@ public final class GCGCardSkillLimitsInfoOuterClass extends com.google.protobuf.
           skillLimitsList_.makeImmutable();
           result.skillLimitsList_ = skillLimitsList_;
         } else {
-          result.skillLimitsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(skillLimitsListBuilder_.buildProtobufList());
+          result.skillLimitsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(skillLimitsListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

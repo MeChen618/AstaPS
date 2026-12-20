@@ -1015,7 +1015,7 @@ public final class StrangerChatDataNotify extends com.google.protobuf.GeneratedF
           iHJLEHBCEGB_.makeImmutable();
           result.iHJLEHBCEGB_ = iHJLEHBCEGB_;
         } else {
-          result.iHJLEHBCEGB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(iHJLEHBCEGBBuilder_.buildProtobufList());
+          result.iHJLEHBCEGB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(iHJLEHBCEGBBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -1035,7 +1035,7 @@ public final class StrangerChatDataNotify extends com.google.protobuf.GeneratedF
           gNCBIAHENHH_.makeImmutable();
           result.gNCBIAHENHH_ = gNCBIAHENHH_;
         } else {
-          result.gNCBIAHENHH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(gNCBIAHENHHBuilder_.buildProtobufList());
+          result.gNCBIAHENHH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(gNCBIAHENHHBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
@@ -1047,7 +1047,7 @@ public final class StrangerChatDataNotify extends com.google.protobuf.GeneratedF
           dBKLEBCPHML_.makeImmutable();
           result.dBKLEBCPHML_ = dBKLEBCPHML_;
         } else {
-          result.dBKLEBCPHML_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dBKLEBCPHMLBuilder_.buildProtobufList());
+          result.dBKLEBCPHML_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(dBKLEBCPHMLBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

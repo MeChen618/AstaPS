@@ -478,7 +478,7 @@ public final class KFLHNCAAFEHOuterClass extends com.google.protobuf.GeneratedFi
           aBAJOLKHECJ_.makeImmutable();
           result.aBAJOLKHECJ_ = aBAJOLKHECJ_;
         } else {
-          result.aBAJOLKHECJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(aBAJOLKHECJBuilder_.buildProtobufList());
+          result.aBAJOLKHECJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(aBAJOLKHECJBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

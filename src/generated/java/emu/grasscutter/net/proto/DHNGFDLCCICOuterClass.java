@@ -665,7 +665,7 @@ public final class DHNGFDLCCICOuterClass extends com.google.protobuf.GeneratedFi
           iODOIPNLNKM_.makeImmutable();
           result.iODOIPNLNKM_ = iODOIPNLNKM_;
         } else {
-          result.iODOIPNLNKM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(iODOIPNLNKMBuilder_.buildProtobufList());
+          result.iODOIPNLNKM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(iODOIPNLNKMBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {

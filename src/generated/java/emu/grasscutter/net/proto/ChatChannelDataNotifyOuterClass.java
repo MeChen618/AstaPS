@@ -502,7 +502,7 @@ public final class ChatChannelDataNotifyOuterClass extends com.google.protobuf.G
           channelInfoList_.makeImmutable();
           result.channelInfoList_ = channelInfoList_;
         } else {
-          result.channelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(channelInfoListBuilder_.buildProtobufList());
+          result.channelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(channelInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -510,7 +510,7 @@ public final class ChatChannelDataNotifyOuterClass extends com.google.protobuf.G
           ChannelPlayerInfoList_.makeImmutable();
           result.ChannelPlayerInfoList_ = ChannelPlayerInfoList_;
         } else {
-          result.ChannelPlayerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(ChannelPlayerInfoListBuilder_.buildProtobufList());
+          result.ChannelPlayerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(ChannelPlayerInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

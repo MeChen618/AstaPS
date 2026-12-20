@@ -764,7 +764,7 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
           itemList_.makeImmutable();
           result.itemList_ = itemList_;
         } else {
-          result.itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(itemListBuilder_.buildProtobufList());
+          result.itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(itemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -788,7 +788,7 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
           overflowTransformedItemList_.makeImmutable();
           result.overflowTransformedItemList_ = overflowTransformedItemList_;
         } else {
-          result.overflowTransformedItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(overflowTransformedItemListBuilder_.buildProtobufList());
+          result.overflowTransformedItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(overflowTransformedItemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {

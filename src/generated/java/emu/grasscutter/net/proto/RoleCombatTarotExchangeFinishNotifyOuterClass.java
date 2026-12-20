@@ -470,7 +470,7 @@ public final class RoleCombatTarotExchangeFinishNotifyOuterClass extends com.goo
           effectResultList_.makeImmutable();
           result.effectResultList_ = effectResultList_;
         } else {
-          result.effectResultList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(effectResultListBuilder_.buildProtobufList());
+          result.effectResultList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(effectResultListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -462,7 +462,7 @@ public final class SalvageStageInfoOuterClass extends com.google.protobuf.Genera
           challengeInfoList_.makeImmutable();
           result.challengeInfoList_ = challengeInfoList_;
         } else {
-          result.challengeInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(challengeInfoListBuilder_.buildProtobufList());
+          result.challengeInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(challengeInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

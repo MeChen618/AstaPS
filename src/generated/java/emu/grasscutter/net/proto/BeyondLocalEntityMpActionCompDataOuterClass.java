@@ -395,7 +395,7 @@ public final class BeyondLocalEntityMpActionCompDataOuterClass extends com.googl
           bECAGGHPKHK_.makeImmutable();
           result.bECAGGHPKHK_ = bECAGGHPKHK_;
         } else {
-          result.bECAGGHPKHK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(bECAGGHPKHKBuilder_.buildProtobufList());
+          result.bECAGGHPKHK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(bECAGGHPKHKBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

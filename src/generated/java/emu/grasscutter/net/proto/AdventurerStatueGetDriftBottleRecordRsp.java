@@ -568,7 +568,7 @@ public final class AdventurerStatueGetDriftBottleRecordRsp extends com.google.pr
           eJFOEKJCCLP_.makeImmutable();
           result.eJFOEKJCCLP_ = eJFOEKJCCLP_;
         } else {
-          result.eJFOEKJCCLP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eJFOEKJCCLPBuilder_.buildProtobufList());
+          result.eJFOEKJCCLP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(eJFOEKJCCLPBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -576,7 +576,7 @@ public final class AdventurerStatueGetDriftBottleRecordRsp extends com.google.pr
           dAOEOIKPPAJ_.makeImmutable();
           result.dAOEOIKPPAJ_ = dAOEOIKPPAJ_;
         } else {
-          result.dAOEOIKPPAJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dAOEOIKPPAJBuilder_.buildProtobufList());
+          result.dAOEOIKPPAJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(dAOEOIKPPAJBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

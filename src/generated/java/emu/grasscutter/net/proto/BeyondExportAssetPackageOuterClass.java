@@ -649,7 +649,7 @@ public final class BeyondExportAssetPackageOuterClass extends com.google.protobu
           mainAssetList_.makeImmutable();
           result.mainAssetList_ = mainAssetList_;
         } else {
-          result.mainAssetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mainAssetListBuilder_.buildProtobufList());
+          result.mainAssetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(mainAssetListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -657,7 +657,7 @@ public final class BeyondExportAssetPackageOuterClass extends com.google.protobu
           dependencyAssetList_.makeImmutable();
           result.dependencyAssetList_ = dependencyAssetList_;
         } else {
-          result.dependencyAssetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dependencyAssetListBuilder_.buildProtobufList());
+          result.dependencyAssetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(dependencyAssetListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

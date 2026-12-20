@@ -602,7 +602,7 @@ public final class ActivityClientPlayGetFriendRecordListRsp extends com.google.p
           friendRecordList_.makeImmutable();
           result.friendRecordList_ = friendRecordList_;
         } else {
-          result.friendRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(friendRecordListBuilder_.buildProtobufList());
+          result.friendRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(friendRecordListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

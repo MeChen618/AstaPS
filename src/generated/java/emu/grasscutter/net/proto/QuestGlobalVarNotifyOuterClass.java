@@ -403,7 +403,7 @@ public final class QuestGlobalVarNotifyOuterClass extends com.google.protobuf.Ge
           varList_.makeImmutable();
           result.varList_ = varList_;
         } else {
-          result.varList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(varListBuilder_.buildProtobufList());
+          result.varList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(varListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

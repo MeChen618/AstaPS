@@ -403,7 +403,7 @@ public final class TowerChallengeFriendBuffToggleNotifyOuterClass extends com.go
           levelList_.makeImmutable();
           result.levelList_ = levelList_;
         } else {
-          result.levelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(levelListBuilder_.buildProtobufList());
+          result.levelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(levelListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

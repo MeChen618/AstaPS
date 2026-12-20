@@ -403,7 +403,7 @@ public final class GivingRecordNotifyOuterClass extends com.google.protobuf.Gene
           givingRecordList_.makeImmutable();
           result.givingRecordList_ = givingRecordList_;
         } else {
-          result.givingRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(givingRecordListBuilder_.buildProtobufList());
+          result.givingRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(givingRecordListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -502,7 +502,7 @@ public final class WidgetCoolDownNotifyOuterClass extends com.google.protobuf.Ge
           groupCoolDownDataList_.makeImmutable();
           result.groupCoolDownDataList_ = groupCoolDownDataList_;
         } else {
-          result.groupCoolDownDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(groupCoolDownDataListBuilder_.buildProtobufList());
+          result.groupCoolDownDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(groupCoolDownDataListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -510,7 +510,7 @@ public final class WidgetCoolDownNotifyOuterClass extends com.google.protobuf.Ge
           normalCoolDownDataList_.makeImmutable();
           result.normalCoolDownDataList_ = normalCoolDownDataList_;
         } else {
-          result.normalCoolDownDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(normalCoolDownDataListBuilder_.buildProtobufList());
+          result.normalCoolDownDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(normalCoolDownDataListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

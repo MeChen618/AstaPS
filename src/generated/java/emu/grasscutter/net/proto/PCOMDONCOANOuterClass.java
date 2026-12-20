@@ -395,7 +395,7 @@ public final class PCOMDONCOANOuterClass extends com.google.protobuf.GeneratedFi
           mLGMLJKDNIC_.makeImmutable();
           result.mLGMLJKDNIC_ = mLGMLJKDNIC_;
         } else {
-          result.mLGMLJKDNIC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mLGMLJKDNICBuilder_.buildProtobufList());
+          result.mLGMLJKDNIC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(mLGMLJKDNICBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

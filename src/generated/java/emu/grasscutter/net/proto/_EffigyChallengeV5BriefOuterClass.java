@@ -490,7 +490,7 @@ public final class _EffigyChallengeV5BriefOuterClass extends com.google.protobuf
           lMGJBBCBDMM_.makeImmutable();
           result.lMGJBBCBDMM_ = lMGJBBCBDMM_;
         } else {
-          result.lMGJBBCBDMM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(lMGJBBCBDMMBuilder_.buildProtobufList());
+          result.lMGJBBCBDMM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(lMGJBBCBDMMBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

@@ -403,7 +403,7 @@ public final class DungeonBatchPreloadMonsterNotify extends com.google.protobuf.
           PreloadDataList_.makeImmutable();
           result.PreloadDataList_ = PreloadDataList_;
         } else {
-          result.PreloadDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(PreloadDataListBuilder_.buildProtobufList());
+          result.PreloadDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(PreloadDataListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

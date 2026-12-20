@@ -403,7 +403,7 @@ public final class HomePlantInfoNotifyOuterClass extends com.google.protobuf.Gen
           fieldList_.makeImmutable();
           result.fieldList_ = fieldList_;
         } else {
-          result.fieldList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(fieldListBuilder_.buildProtobufList());
+          result.fieldList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(fieldListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -639,7 +639,7 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
           cardResultList_.makeImmutable();
           result.cardResultList_ = cardResultList_;
         } else {
-          result.cardResultList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cardResultListBuilder_.buildProtobufList());
+          result.cardResultList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(cardResultListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

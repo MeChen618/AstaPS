@@ -634,7 +634,7 @@ public final class TakeBeyondBattlePassRewardRspOuterClass extends com.google.pr
           BeyondItemHintList_.makeImmutable();
           result.BeyondItemHintList_ = BeyondItemHintList_;
         } else {
-          result.BeyondItemHintList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(BeyondItemHintListBuilder_.buildProtobufList());
+          result.BeyondItemHintList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(BeyondItemHintListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -642,7 +642,7 @@ public final class TakeBeyondBattlePassRewardRspOuterClass extends com.google.pr
           itemList_.makeImmutable();
           result.itemList_ = itemList_;
         } else {
-          result.itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(itemListBuilder_.buildProtobufList());
+          result.itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(itemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -650,7 +650,7 @@ public final class TakeBeyondBattlePassRewardRspOuterClass extends com.google.pr
           takeOptionList_.makeImmutable();
           result.takeOptionList_ = takeOptionList_;
         } else {
-          result.takeOptionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(takeOptionListBuilder_.buildProtobufList());
+          result.takeOptionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(takeOptionListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

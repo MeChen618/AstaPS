@@ -436,7 +436,7 @@ public final class DungeonTeamBuilderOperationRspOuterClass extends com.google.p
           operationResult_.makeImmutable();
           result.operationResult_ = operationResult_;
         } else {
-          result.operationResult_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(operationResultBuilder_.buildProtobufList());
+          result.operationResult_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(operationResultBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

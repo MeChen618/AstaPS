@@ -395,7 +395,7 @@ public final class BeyondLocalArchiveTagCollectionOuterClass extends com.google.
           eDOCPIGLDJJ_.makeImmutable();
           result.eDOCPIGLDJJ_ = eDOCPIGLDJJ_;
         } else {
-          result.eDOCPIGLDJJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eDOCPIGLDJJBuilder_.buildProtobufList());
+          result.eDOCPIGLDJJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(eDOCPIGLDJJBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

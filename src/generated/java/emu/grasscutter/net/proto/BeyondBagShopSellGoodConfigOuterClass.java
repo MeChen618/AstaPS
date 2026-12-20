@@ -574,7 +574,7 @@ public final class BeyondBagShopSellGoodConfigOuterClass extends com.google.prot
           sellPriceList_.makeImmutable();
           result.sellPriceList_ = sellPriceList_;
         } else {
-          result.sellPriceList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(sellPriceListBuilder_.buildProtobufList());
+          result.sellPriceList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(sellPriceListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {

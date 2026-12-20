@@ -856,7 +856,7 @@ public final class MKOJCOCABIEOuterClass extends com.google.protobuf.GeneratedFi
           oMDPKLGLNHM_.makeImmutable();
           result.oMDPKLGLNHM_ = oMDPKLGLNHM_;
         } else {
-          result.oMDPKLGLNHM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(oMDPKLGLNHMBuilder_.buildProtobufList());
+          result.oMDPKLGLNHM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(oMDPKLGLNHMBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {

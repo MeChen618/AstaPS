@@ -527,7 +527,7 @@ public final class SpiceActivityProcessFoodRspOuterClass extends com.google.prot
           oGILKGACHKJ_.makeImmutable();
           result.oGILKGACHKJ_ = oGILKGACHKJ_;
         } else {
-          result.oGILKGACHKJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(oGILKGACHKJBuilder_.buildProtobufList());
+          result.oGILKGACHKJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(oGILKGACHKJBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -535,7 +535,7 @@ public final class SpiceActivityProcessFoodRspOuterClass extends com.google.prot
           iGACLCPJHOA_.makeImmutable();
           result.iGACLCPJHOA_ = iGACLCPJHOA_;
         } else {
-          result.iGACLCPJHOA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(iGACLCPJHOABuilder_.buildProtobufList());
+          result.iGACLCPJHOA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(iGACLCPJHOABuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -462,7 +462,7 @@ public final class HOIDBIHGPKMOuterClass extends com.google.protobuf.GeneratedFi
           gDAHNEDFMPK_.makeImmutable();
           result.gDAHNEDFMPK_ = gDAHNEDFMPK_;
         } else {
-          result.gDAHNEDFMPK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(gDAHNEDFMPKBuilder_.buildProtobufList());
+          result.gDAHNEDFMPK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(gDAHNEDFMPKBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

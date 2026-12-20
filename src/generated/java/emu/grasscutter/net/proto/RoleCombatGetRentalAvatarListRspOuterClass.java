@@ -600,7 +600,7 @@ public final class RoleCombatGetRentalAvatarListRspOuterClass extends com.google
             showAvatarInfoList_.makeImmutable();
             result.showAvatarInfoList_ = showAvatarInfoList_;
           } else {
-            result.showAvatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(showAvatarInfoListBuilder_.buildProtobufList());
+            result.showAvatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(showAvatarInfoListBuilder_.buildProtobufList());
           }
           }
           if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -1509,7 +1509,7 @@ public final class RoleCombatGetRentalAvatarListRspOuterClass extends com.google
           peerList_.makeImmutable();
           result.peerList_ = peerList_;
         } else {
-          result.peerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(peerListBuilder_.buildProtobufList());
+          result.peerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(peerListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

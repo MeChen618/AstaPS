@@ -403,7 +403,7 @@ public final class DeathZoneInfoNotifyOuterClass extends com.google.protobuf.Gen
           deathZoneInfoList_.makeImmutable();
           result.deathZoneInfoList_ = deathZoneInfoList_;
         } else {
-          result.deathZoneInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(deathZoneInfoListBuilder_.buildProtobufList());
+          result.deathZoneInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(deathZoneInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

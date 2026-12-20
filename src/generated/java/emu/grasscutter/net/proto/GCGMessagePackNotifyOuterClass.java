@@ -436,7 +436,7 @@ public final class GCGMessagePackNotifyOuterClass extends com.google.protobuf.Ge
           msgPackList_.makeImmutable();
           result.msgPackList_ = msgPackList_;
         } else {
-          result.msgPackList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(msgPackListBuilder_.buildProtobufList());
+          result.msgPackList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(msgPackListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

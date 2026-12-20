@@ -512,7 +512,7 @@ public final class BeyondGachaItem extends com.google.protobuf.GeneratedFile {
           transferItemList_.makeImmutable();
           result.transferItemList_ = transferItemList_;
         } else {
-          result.transferItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(transferItemListBuilder_.buildProtobufList());
+          result.transferItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(transferItemListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

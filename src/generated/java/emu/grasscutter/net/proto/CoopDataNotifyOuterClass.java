@@ -542,7 +542,7 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
           chapterList_.makeImmutable();
           result.chapterList_ = chapterList_;
         } else {
-          result.chapterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(chapterListBuilder_.buildProtobufList());
+          result.chapterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(chapterListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

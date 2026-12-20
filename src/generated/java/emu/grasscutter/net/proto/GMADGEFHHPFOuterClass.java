@@ -501,7 +501,7 @@ public final class GMADGEFHHPFOuterClass extends com.google.protobuf.GeneratedFi
           lPCHGEAGKCL_.makeImmutable();
           result.lPCHGEAGKCL_ = lPCHGEAGKCL_;
         } else {
-          result.lPCHGEAGKCL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(lPCHGEAGKCLBuilder_.buildProtobufList());
+          result.lPCHGEAGKCL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(lPCHGEAGKCLBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

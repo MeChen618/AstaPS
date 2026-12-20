@@ -465,7 +465,7 @@ public final class GCGMsgSkillLimitsChangeOuterClass extends com.google.protobuf
           CardLimitsChangeList_.makeImmutable();
           result.CardLimitsChangeList_ = CardLimitsChangeList_;
         } else {
-          result.CardLimitsChangeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(CardLimitsChangeListBuilder_.buildProtobufList());
+          result.CardLimitsChangeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(CardLimitsChangeListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

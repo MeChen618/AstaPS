@@ -599,7 +599,7 @@ public final class BeyondClientFrogprintConfigTemplate extends com.google.protob
           nodeList_.makeImmutable();
           result.nodeList_ = nodeList_;
         } else {
-          result.nodeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(nodeListBuilder_.buildProtobufList());
+          result.nodeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(nodeListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -607,7 +607,7 @@ public final class BeyondClientFrogprintConfigTemplate extends com.google.protob
           lJJABDPBFKM_.makeImmutable();
           result.lJJABDPBFKM_ = lJJABDPBFKM_;
         } else {
-          result.lJJABDPBFKM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(lJJABDPBFKMBuilder_.buildProtobufList());
+          result.lJJABDPBFKM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(lJJABDPBFKMBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

@@ -395,7 +395,7 @@ public final class BeyondLocalComEditCombatInfoFilterConditionDataOuterClass ext
           conditions_.makeImmutable();
           result.conditions_ = conditions_;
         } else {
-          result.conditions_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(conditionsBuilder_.buildProtobufList());
+          result.conditions_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(conditionsBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

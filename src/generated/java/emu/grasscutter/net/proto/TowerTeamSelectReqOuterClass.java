@@ -436,7 +436,7 @@ public final class TowerTeamSelectReqOuterClass extends com.google.protobuf.Gene
           towerTeamList_.makeImmutable();
           result.towerTeamList_ = towerTeamList_;
         } else {
-          result.towerTeamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(towerTeamListBuilder_.buildProtobufList());
+          result.towerTeamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(towerTeamListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

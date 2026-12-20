@@ -428,7 +428,7 @@ public final class GamblingChessStageInfoOuterClass extends com.google.protobuf.
           gameInfoList_.makeImmutable();
           result.gameInfoList_ = gameInfoList_;
         } else {
-          result.gameInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(gameInfoListBuilder_.buildProtobufList());
+          result.gameInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(gameInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

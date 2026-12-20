@@ -531,7 +531,7 @@ public final class RoleCombatGetTarotExchangeRecordRspOuterClass extends com.goo
           exchangeRecordList_.makeImmutable();
           result.exchangeRecordList_ = exchangeRecordList_;
         } else {
-          result.exchangeRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(exchangeRecordListBuilder_.buildProtobufList());
+          result.exchangeRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(exchangeRecordListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -543,7 +543,7 @@ public final class RoleCombatGetTarotExchangeRecordRspOuterClass extends com.goo
           friendBriefList_.makeImmutable();
           result.friendBriefList_ = friendBriefList_;
         } else {
-          result.friendBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(friendBriefListBuilder_.buildProtobufList());
+          result.friendBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(friendBriefListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

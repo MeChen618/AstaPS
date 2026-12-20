@@ -594,7 +594,7 @@ public final class MiracleRingDeliverItemReqOuterClass extends com.google.protob
           itemParamList_.makeImmutable();
           result.itemParamList_ = itemParamList_;
         } else {
-          result.itemParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(itemParamListBuilder_.buildProtobufList());
+          result.itemParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(itemParamListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

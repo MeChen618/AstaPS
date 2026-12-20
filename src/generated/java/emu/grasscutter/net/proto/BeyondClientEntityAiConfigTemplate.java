@@ -555,7 +555,7 @@ public final class BeyondClientEntityAiConfigTemplate extends com.google.protobu
           aHAMDIDGKCK_.makeImmutable();
           result.aHAMDIDGKCK_ = aHAMDIDGKCK_;
         } else {
-          result.aHAMDIDGKCK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(aHAMDIDGKCKBuilder_.buildProtobufList());
+          result.aHAMDIDGKCK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(aHAMDIDGKCKBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -564,7 +564,7 @@ public final class IceCreatureBeLikedNotifyOuterClass extends com.google.protobu
           jLMCEJHGBKF_.makeImmutable();
           result.jLMCEJHGBKF_ = jLMCEJHGBKF_;
         } else {
-          result.jLMCEJHGBKF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(jLMCEJHGBKFBuilder_.buildProtobufList());
+          result.jLMCEJHGBKF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(jLMCEJHGBKFBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -576,7 +576,7 @@ public final class IceCreatureBeLikedNotifyOuterClass extends com.google.protobu
           iDDJGKEJLHJ_.makeImmutable();
           result.iDDJGKEJLHJ_ = iDDJGKEJLHJ_;
         } else {
-          result.iDDJGKEJLHJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(iDDJGKEJLHJBuilder_.buildProtobufList());
+          result.iDDJGKEJLHJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(iDDJGKEJLHJBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -627,7 +627,7 @@ public final class ScenePlayBattleResultNotifyOuterClass extends com.google.prot
           settlePlayerInfoList_.makeImmutable();
           result.settlePlayerInfoList_ = settlePlayerInfoList_;
         } else {
-          result.settlePlayerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(settlePlayerInfoListBuilder_.buildProtobufList());
+          result.settlePlayerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(settlePlayerInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -635,7 +635,7 @@ public final class ScenePlayBattleResultNotifyOuterClass extends com.google.prot
           settleRewardInfoList_.makeImmutable();
           result.settleRewardInfoList_ = settleRewardInfoList_;
         } else {
-          result.settleRewardInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(settleRewardInfoListBuilder_.buildProtobufList());
+          result.settleRewardInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(settleRewardInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {

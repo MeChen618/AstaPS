@@ -465,7 +465,7 @@ public final class ActivityAcceptAllGiveGiftRspOuterClass extends com.google.pro
           acceptGiftResultInfoList_.makeImmutable();
           result.acceptGiftResultInfoList_ = acceptGiftResultInfoList_;
         } else {
-          result.acceptGiftResultInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(acceptGiftResultInfoListBuilder_.buildProtobufList());
+          result.acceptGiftResultInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(acceptGiftResultInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

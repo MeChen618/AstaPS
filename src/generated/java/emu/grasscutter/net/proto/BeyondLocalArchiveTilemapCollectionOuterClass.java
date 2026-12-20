@@ -395,7 +395,7 @@ public final class BeyondLocalArchiveTilemapCollectionOuterClass extends com.goo
           tilemapList_.makeImmutable();
           result.tilemapList_ = tilemapList_;
         } else {
-          result.tilemapList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(tilemapListBuilder_.buildProtobufList());
+          result.tilemapList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(tilemapListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

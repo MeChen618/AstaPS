@@ -436,7 +436,7 @@ public final class SyncScenePlayTeamEntityNotifyOuterClass extends com.google.pr
           entityInfoList_.makeImmutable();
           result.entityInfoList_ = entityInfoList_;
         } else {
-          result.entityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(entityInfoListBuilder_.buildProtobufList());
+          result.entityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(entityInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -502,7 +502,7 @@ public final class ThemeParkSimEmployeeUpgradeCostRsp extends com.google.protobu
           ThemeParkSimCostInfoList_.makeImmutable();
           result.ThemeParkSimCostInfoList_ = ThemeParkSimCostInfoList_;
         } else {
-          result.ThemeParkSimCostInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(ThemeParkSimCostInfoListBuilder_.buildProtobufList());
+          result.ThemeParkSimCostInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(ThemeParkSimCostInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

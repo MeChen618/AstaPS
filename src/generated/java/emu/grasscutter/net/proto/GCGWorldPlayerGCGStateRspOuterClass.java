@@ -436,7 +436,7 @@ public final class GCGWorldPlayerGCGStateRspOuterClass extends com.google.protob
           playerState_.makeImmutable();
           result.playerState_ = playerState_;
         } else {
-          result.playerState_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(playerStateBuilder_.buildProtobufList());
+          result.playerState_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(playerStateBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

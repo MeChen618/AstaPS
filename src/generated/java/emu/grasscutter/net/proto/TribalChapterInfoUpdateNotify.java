@@ -403,7 +403,7 @@ public final class TribalChapterInfoUpdateNotify extends com.google.protobuf.Gen
           TribalChapterInfoList_.makeImmutable();
           result.TribalChapterInfoList_ = TribalChapterInfoList_;
         } else {
-          result.TribalChapterInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(TribalChapterInfoListBuilder_.buildProtobufList());
+          result.TribalChapterInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(TribalChapterInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

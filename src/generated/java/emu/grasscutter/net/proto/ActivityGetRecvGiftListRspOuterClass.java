@@ -564,7 +564,7 @@ public final class ActivityGetRecvGiftListRspOuterClass extends com.google.proto
           hOGNHHNFOFH_.makeImmutable();
           result.hOGNHHNFOFH_ = hOGNHHNFOFH_;
         } else {
-          result.hOGNHHNFOFH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(hOGNHHNFOFHBuilder_.buildProtobufList());
+          result.hOGNHHNFOFH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(hOGNHHNFOFHBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -572,7 +572,7 @@ public final class ActivityGetRecvGiftListRspOuterClass extends com.google.proto
           recvGiftList_.makeImmutable();
           result.recvGiftList_ = recvGiftList_;
         } else {
-          result.recvGiftList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(recvGiftListBuilder_.buildProtobufList());
+          result.recvGiftList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(recvGiftListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

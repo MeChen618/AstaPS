@@ -403,7 +403,7 @@ public final class MonsterChessCardLevelChangeNotify extends com.google.protobuf
           nOMDNBGLIOL_.makeImmutable();
           result.nOMDNBGLIOL_ = nOMDNBGLIOL_;
         } else {
-          result.nOMDNBGLIOL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(nOMDNBGLIOLBuilder_.buildProtobufList());
+          result.nOMDNBGLIOL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(nOMDNBGLIOLBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

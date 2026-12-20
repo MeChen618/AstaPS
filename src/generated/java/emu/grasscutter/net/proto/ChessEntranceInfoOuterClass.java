@@ -457,7 +457,7 @@ public final class ChessEntranceInfoOuterClass extends com.google.protobuf.Gener
           monsterInfoList_.makeImmutable();
           result.monsterInfoList_ = monsterInfoList_;
         } else {
-          result.monsterInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(monsterInfoListBuilder_.buildProtobufList());
+          result.monsterInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(monsterInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

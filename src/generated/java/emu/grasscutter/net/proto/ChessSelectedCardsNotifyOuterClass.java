@@ -395,7 +395,7 @@ public final class ChessSelectedCardsNotifyOuterClass extends com.google.protobu
           selectedCardInfoList_.makeImmutable();
           result.selectedCardInfoList_ = selectedCardInfoList_;
         } else {
-          result.selectedCardInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(selectedCardInfoListBuilder_.buildProtobufList());
+          result.selectedCardInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(selectedCardInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -585,7 +585,7 @@ public final class ChessPlayerInfoOuterClass extends com.google.protobuf.Generat
           candidateCardInfoList_.makeImmutable();
           result.candidateCardInfoList_ = candidateCardInfoList_;
         } else {
-          result.candidateCardInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(candidateCardInfoListBuilder_.buildProtobufList());
+          result.candidateCardInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(candidateCardInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {

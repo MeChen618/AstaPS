@@ -559,7 +559,7 @@ public final class SnowRaceHideStageInfo extends com.google.protobuf.GeneratedFi
           iEKPMGMMBNB_.makeImmutable();
           result.iEKPMGMMBNB_ = iEKPMGMMBNB_;
         } else {
-          result.iEKPMGMMBNB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(iEKPMGMMBNBBuilder_.buildProtobufList());
+          result.iEKPMGMMBNB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(iEKPMGMMBNBBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

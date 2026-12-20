@@ -821,7 +821,7 @@ public final class LifeStateChangeNotifyOuterClass extends com.google.protobuf.G
           serverBuffList_.makeImmutable();
           result.serverBuffList_ = serverBuffList_;
         } else {
-          result.serverBuffList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(serverBuffListBuilder_.buildProtobufList());
+          result.serverBuffList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(serverBuffListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {

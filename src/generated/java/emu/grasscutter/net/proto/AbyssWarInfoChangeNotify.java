@@ -729,7 +729,7 @@ public final class AbyssWarInfoChangeNotify extends com.google.protobuf.Generate
           AbyssWarAccountStateList_.makeImmutable();
           result.AbyssWarAccountStateList_ = AbyssWarAccountStateList_;
         } else {
-          result.AbyssWarAccountStateList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(AbyssWarAccountStateListBuilder_.buildProtobufList());
+          result.AbyssWarAccountStateList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(AbyssWarAccountStateListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -737,7 +737,7 @@ public final class AbyssWarInfoChangeNotify extends com.google.protobuf.Generate
           levelInfoList_.makeImmutable();
           result.levelInfoList_ = levelInfoList_;
         } else {
-          result.levelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(levelInfoListBuilder_.buildProtobufList());
+          result.levelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(levelInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -749,7 +749,7 @@ public final class AbyssWarInfoChangeNotify extends com.google.protobuf.Generate
           AbyssWarStateList_.makeImmutable();
           result.AbyssWarStateList_ = AbyssWarStateList_;
         } else {
-          result.AbyssWarStateList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(AbyssWarStateListBuilder_.buildProtobufList());
+          result.AbyssWarStateList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(AbyssWarStateListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -757,7 +757,7 @@ public final class AbyssWarInfoChangeNotify extends com.google.protobuf.Generate
           AbyssWarOpenStateList_.makeImmutable();
           result.AbyssWarOpenStateList_ = AbyssWarOpenStateList_;
         } else {
-          result.AbyssWarOpenStateList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(AbyssWarOpenStateListBuilder_.buildProtobufList());
+          result.AbyssWarOpenStateList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(AbyssWarOpenStateListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

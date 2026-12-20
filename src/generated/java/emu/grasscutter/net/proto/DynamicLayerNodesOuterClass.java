@@ -424,7 +424,7 @@ public final class DynamicLayerNodesOuterClass extends com.google.protobuf.Gener
           nodes_.makeImmutable();
           result.nodes_ = nodes_;
         } else {
-          result.nodes_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(nodesBuilder_.buildProtobufList());
+          result.nodes_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(nodesBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

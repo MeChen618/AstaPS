@@ -478,7 +478,7 @@ public final class BeyondLocalMonsterAiSkillRefDataOuterClass extends com.google
           fBKAHCOKOLI_.makeImmutable();
           result.fBKAHCOKOLI_ = fBKAHCOKOLI_;
         } else {
-          result.fBKAHCOKOLI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(fBKAHCOKOLIBuilder_.buildProtobufList());
+          result.fBKAHCOKOLI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(fBKAHCOKOLIBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

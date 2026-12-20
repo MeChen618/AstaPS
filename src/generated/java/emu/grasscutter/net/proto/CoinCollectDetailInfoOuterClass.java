@@ -395,7 +395,7 @@ public final class CoinCollectDetailInfoOuterClass extends com.google.protobuf.G
           levelDataList_.makeImmutable();
           result.levelDataList_ = levelDataList_;
         } else {
-          result.levelDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(levelDataListBuilder_.buildProtobufList());
+          result.levelDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(levelDataListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

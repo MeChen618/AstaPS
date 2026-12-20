@@ -490,7 +490,7 @@ public final class NBBNPNFIFKJOuterClass extends com.google.protobuf.GeneratedFi
           eBEDGJAPJPN_.makeImmutable();
           result.eBEDGJAPJPN_ = eBEDGJAPJPN_;
         } else {
-          result.eBEDGJAPJPN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eBEDGJAPJPNBuilder_.buildProtobufList());
+          result.eBEDGJAPJPN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(eBEDGJAPJPNBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

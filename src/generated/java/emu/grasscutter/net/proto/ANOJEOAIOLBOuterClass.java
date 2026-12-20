@@ -395,7 +395,7 @@ public final class ANOJEOAIOLBOuterClass extends com.google.protobuf.GeneratedFi
           gDGKOKHNPLC_.makeImmutable();
           result.gDGKOKHNPLC_ = gDGKOKHNPLC_;
         } else {
-          result.gDGKOKHNPLC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(gDGKOKHNPLCBuilder_.buildProtobufList());
+          result.gDGKOKHNPLC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(gDGKOKHNPLCBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

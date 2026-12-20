@@ -428,7 +428,7 @@ public final class BeyondLocalMonsterPatrolRoutePointListDataOuterClass extends 
           routePoints_.makeImmutable();
           result.routePoints_ = routePoints_;
         } else {
-          result.routePoints_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(routePointsBuilder_.buildProtobufList());
+          result.routePoints_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(routePointsBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

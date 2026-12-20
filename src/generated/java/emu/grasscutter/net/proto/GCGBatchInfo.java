@@ -875,7 +875,7 @@ public final class GCGBatchInfo extends com.google.protobuf.GeneratedFile {
           GcgCardTokenEntryList_.makeImmutable();
           result.GcgCardTokenEntryList_ = GcgCardTokenEntryList_;
         } else {
-          result.GcgCardTokenEntryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(GcgCardTokenEntryListBuilder_.buildProtobufList());
+          result.GcgCardTokenEntryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(GcgCardTokenEntryListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

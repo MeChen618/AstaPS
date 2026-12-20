@@ -432,7 +432,7 @@ public final class CookDataNotifyOuterClass extends com.google.protobuf.Generate
           recipeDataList_.makeImmutable();
           result.recipeDataList_ = recipeDataList_;
         } else {
-          result.recipeDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(recipeDataListBuilder_.buildProtobufList());
+          result.recipeDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(recipeDataListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

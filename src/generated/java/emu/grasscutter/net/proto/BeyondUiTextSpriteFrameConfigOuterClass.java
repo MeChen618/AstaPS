@@ -426,7 +426,7 @@ public final class BeyondUiTextSpriteFrameConfigOuterClass extends com.google.pr
           spritesInText_.makeImmutable();
           result.spritesInText_ = spritesInText_;
         } else {
-          result.spritesInText_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(spritesInTextBuilder_.buildProtobufList());
+          result.spritesInText_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(spritesInTextBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

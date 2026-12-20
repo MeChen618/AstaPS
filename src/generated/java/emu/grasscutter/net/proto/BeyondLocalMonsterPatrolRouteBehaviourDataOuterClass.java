@@ -428,7 +428,7 @@ public final class BeyondLocalMonsterPatrolRouteBehaviourDataOuterClass extends 
           dDBPHFLEMMB_.makeImmutable();
           result.dDBPHFLEMMB_ = dDBPHFLEMMB_;
         } else {
-          result.dDBPHFLEMMB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dDBPHFLEMMBBuilder_.buildProtobufList());
+          result.dDBPHFLEMMB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(dDBPHFLEMMBBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

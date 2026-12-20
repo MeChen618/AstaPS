@@ -929,7 +929,7 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
           targetList_.makeImmutable();
           result.targetList_ = targetList_;
         } else {
-          result.targetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(targetListBuilder_.buildProtobufList());
+          result.targetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(targetListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {

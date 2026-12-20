@@ -395,7 +395,7 @@ public final class BeyondMpactionProperty extends com.google.protobuf.GeneratedF
           groupList_.makeImmutable();
           result.groupList_ = groupList_;
         } else {
-          result.groupList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(groupListBuilder_.buildProtobufList());
+          result.groupList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(groupListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

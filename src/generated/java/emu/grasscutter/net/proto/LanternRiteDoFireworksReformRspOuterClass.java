@@ -656,7 +656,7 @@ public final class LanternRiteDoFireworksReformRspOuterClass extends com.google.
           factorInfoList_.makeImmutable();
           result.factorInfoList_ = factorInfoList_;
         } else {
-          result.factorInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(factorInfoListBuilder_.buildProtobufList());
+          result.factorInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(factorInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {

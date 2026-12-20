@@ -495,7 +495,7 @@ public final class TrackGatherGroupRefreshNotify extends com.google.protobuf.Gen
           GatherGroupAreaList_.makeImmutable();
           result.GatherGroupAreaList_ = GatherGroupAreaList_;
         } else {
-          result.GatherGroupAreaList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(GatherGroupAreaListBuilder_.buildProtobufList());
+          result.GatherGroupAreaList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(GatherGroupAreaListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

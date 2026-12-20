@@ -403,7 +403,7 @@ public final class _HuntingV2InfoUpdateNotifyOuterClass extends com.google.proto
           HuntingInfoList_.makeImmutable();
           result.HuntingInfoList_ = HuntingInfoList_;
         } else {
-          result.HuntingInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(HuntingInfoListBuilder_.buildProtobufList());
+          result.HuntingInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(HuntingInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

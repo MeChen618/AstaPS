@@ -465,7 +465,7 @@ public final class ActivityPushTipsInfoNotifyOuterClass extends com.google.proto
           activityPushTipsDataList_.makeImmutable();
           result.activityPushTipsDataList_ = activityPushTipsDataList_;
         } else {
-          result.activityPushTipsDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(activityPushTipsDataListBuilder_.buildProtobufList());
+          result.activityPushTipsDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(activityPushTipsDataListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

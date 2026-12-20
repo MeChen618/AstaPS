@@ -395,7 +395,7 @@ public final class BeyondLocalArchiveDummyAvatarCollectionOuterClass extends com
           dCHIFFKLBFL_.makeImmutable();
           result.dCHIFFKLBFL_ = dCHIFFKLBFL_;
         } else {
-          result.dCHIFFKLBFL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dCHIFFKLBFLBuilder_.buildProtobufList());
+          result.dCHIFFKLBFL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(dCHIFFKLBFLBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

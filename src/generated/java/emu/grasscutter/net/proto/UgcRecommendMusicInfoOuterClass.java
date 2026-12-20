@@ -494,7 +494,7 @@ public final class UgcRecommendMusicInfoOuterClass extends com.google.protobuf.G
           kEIFLILGHJC_.makeImmutable();
           result.kEIFLILGHJC_ = kEIFLILGHJC_;
         } else {
-          result.kEIFLILGHJC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(kEIFLILGHJCBuilder_.buildProtobufList());
+          result.kEIFLILGHJC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(kEIFLILGHJCBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -502,7 +502,7 @@ public final class UgcRecommendMusicInfoOuterClass extends com.google.protobuf.G
           mKMFFKGANFK_.makeImmutable();
           result.mKMFFKGANFK_ = mKMFFKGANFK_;
         } else {
-          result.mKMFFKGANFK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mKMFFKGANFKBuilder_.buildProtobufList());
+          result.mKMFFKGANFK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(mKMFFKGANFKBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

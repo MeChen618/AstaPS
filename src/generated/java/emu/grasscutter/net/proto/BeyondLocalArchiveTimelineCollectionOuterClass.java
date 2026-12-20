@@ -395,7 +395,7 @@ public final class BeyondLocalArchiveTimelineCollectionOuterClass extends com.go
           timelineList_.makeImmutable();
           result.timelineList_ = timelineList_;
         } else {
-          result.timelineList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(timelineListBuilder_.buildProtobufList());
+          result.timelineList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(timelineListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

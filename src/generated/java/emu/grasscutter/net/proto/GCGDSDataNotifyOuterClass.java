@@ -773,7 +773,7 @@ public final class GCGDSDataNotifyOuterClass extends com.google.protobuf.Generat
           deckList_.makeImmutable();
           result.deckList_ = deckList_;
         } else {
-          result.deckList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(deckListBuilder_.buildProtobufList());
+          result.deckList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(deckListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
@@ -781,7 +781,7 @@ public final class GCGDSDataNotifyOuterClass extends com.google.protobuf.Generat
           cardList_.makeImmutable();
           result.cardList_ = cardList_;
         } else {
-          result.cardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cardListBuilder_.buildProtobufList());
+          result.cardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(cardListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

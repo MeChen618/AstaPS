@@ -494,7 +494,7 @@ public final class GravenInnocencePhotoInfoOuterClass extends com.google.protobu
           stageInfoList_.makeImmutable();
           result.stageInfoList_ = stageInfoList_;
         } else {
-          result.stageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(stageInfoListBuilder_.buildProtobufList());
+          result.stageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(stageInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -502,7 +502,7 @@ public final class GravenInnocencePhotoInfoOuterClass extends com.google.protobu
           objectInfoList_.makeImmutable();
           result.objectInfoList_ = objectInfoList_;
         } else {
-          result.objectInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(objectInfoListBuilder_.buildProtobufList());
+          result.objectInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(objectInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

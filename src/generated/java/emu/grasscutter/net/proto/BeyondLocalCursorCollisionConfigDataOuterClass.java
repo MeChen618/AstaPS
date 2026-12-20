@@ -525,7 +525,7 @@ public final class BeyondLocalCursorCollisionConfigDataOuterClass extends com.go
           cursorColliderList_.makeImmutable();
           result.cursorColliderList_ = cursorColliderList_;
         } else {
-          result.cursorColliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cursorColliderListBuilder_.buildProtobufList());
+          result.cursorColliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(cursorColliderListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

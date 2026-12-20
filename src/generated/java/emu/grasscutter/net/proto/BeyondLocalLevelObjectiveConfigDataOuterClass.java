@@ -1283,7 +1283,7 @@ public final class BeyondLocalLevelObjectiveConfigDataOuterClass extends com.goo
           rewardDlcMapDataList_.makeImmutable();
           result.rewardDlcMapDataList_ = rewardDlcMapDataList_;
         } else {
-          result.rewardDlcMapDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(rewardDlcMapDataListBuilder_.buildProtobufList());
+          result.rewardDlcMapDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(rewardDlcMapDataListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {

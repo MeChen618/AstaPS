@@ -395,7 +395,7 @@ public final class RogueShowAvatarTeamInfoOuterClass extends com.google.protobuf
           avatarList_.makeImmutable();
           result.avatarList_ = avatarList_;
         } else {
-          result.avatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(avatarListBuilder_.buildProtobufList());
+          result.avatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(avatarListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

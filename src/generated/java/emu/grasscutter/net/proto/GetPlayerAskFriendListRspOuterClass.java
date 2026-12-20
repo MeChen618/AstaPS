@@ -432,7 +432,7 @@ public final class GetPlayerAskFriendListRspOuterClass extends com.google.protob
           askFriendList_.makeImmutable();
           result.askFriendList_ = askFriendList_;
         } else {
-          result.askFriendList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(askFriendListBuilder_.buildProtobufList());
+          result.askFriendList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(askFriendListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

@@ -428,7 +428,7 @@ public final class BlessingGetAllRecvPicRecordListRspOuterClass extends com.goog
           recvPicRecordList_.makeImmutable();
           result.recvPicRecordList_ = recvPicRecordList_;
         } else {
-          result.recvPicRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(recvPicRecordListBuilder_.buildProtobufList());
+          result.recvPicRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(recvPicRecordListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

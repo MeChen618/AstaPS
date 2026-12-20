@@ -928,7 +928,7 @@ public final class GCGCardOuterClass extends com.google.protobuf.GeneratedFile {
           skillLimitsList_.makeImmutable();
           result.skillLimitsList_ = skillLimitsList_;
         } else {
-          result.skillLimitsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(skillLimitsListBuilder_.buildProtobufList());
+          result.skillLimitsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(skillLimitsListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -952,7 +952,7 @@ public final class GCGCardOuterClass extends com.google.protobuf.GeneratedFile {
           tokenList_.makeImmutable();
           result.tokenList_ = tokenList_;
         } else {
-          result.tokenList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(tokenListBuilder_.buildProtobufList());
+          result.tokenList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(tokenListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {

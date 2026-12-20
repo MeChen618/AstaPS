@@ -545,7 +545,7 @@ public final class GetTribalReputationBriefInfoRsp extends com.google.protobuf.G
           TribalReputationBriefInfoList_.makeImmutable();
           result.TribalReputationBriefInfoList_ = TribalReputationBriefInfoList_;
         } else {
-          result.TribalReputationBriefInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(TribalReputationBriefInfoListBuilder_.buildProtobufList());
+          result.TribalReputationBriefInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(TribalReputationBriefInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

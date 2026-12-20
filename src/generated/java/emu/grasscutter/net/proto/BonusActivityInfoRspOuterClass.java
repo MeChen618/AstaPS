@@ -436,7 +436,7 @@ public final class BonusActivityInfoRspOuterClass extends com.google.protobuf.Ge
           bonusActivityInfoList_.makeImmutable();
           result.bonusActivityInfoList_ = bonusActivityInfoList_;
         } else {
-          result.bonusActivityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(bonusActivityInfoListBuilder_.buildProtobufList());
+          result.bonusActivityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(bonusActivityInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

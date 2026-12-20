@@ -739,7 +739,7 @@ public final class BeyondLocalMirrorChipTemplateConfigDataOuterClass extends com
           eILEICLDPJF_.makeImmutable();
           result.eILEICLDPJF_ = eILEICLDPJF_;
         } else {
-          result.eILEICLDPJF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eILEICLDPJFBuilder_.buildProtobufList());
+          result.eILEICLDPJF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(eILEICLDPJFBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {

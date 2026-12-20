@@ -436,7 +436,7 @@ public final class RoleCombatGetRentInfoRspOuterClass extends com.google.protobu
           rentRecordList_.makeImmutable();
           result.rentRecordList_ = rentRecordList_;
         } else {
-          result.rentRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(rentRecordListBuilder_.buildProtobufList());
+          result.rentRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(rentRecordListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

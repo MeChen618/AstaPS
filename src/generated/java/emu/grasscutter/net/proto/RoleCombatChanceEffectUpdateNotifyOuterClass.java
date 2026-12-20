@@ -403,7 +403,7 @@ public final class RoleCombatChanceEffectUpdateNotifyOuterClass extends com.goog
           effectInfoList_.makeImmutable();
           result.effectInfoList_ = effectInfoList_;
         } else {
-          result.effectInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(effectInfoListBuilder_.buildProtobufList());
+          result.effectInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(effectInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -395,7 +395,7 @@ public final class AbilityActionTriggerTargetEventWithParamOuterClass extends co
           dHMPNDBAGAI_.makeImmutable();
           result.dHMPNDBAGAI_ = dHMPNDBAGAI_;
         } else {
-          result.dHMPNDBAGAI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dHMPNDBAGAIBuilder_.buildProtobufList());
+          result.dHMPNDBAGAI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(dHMPNDBAGAIBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

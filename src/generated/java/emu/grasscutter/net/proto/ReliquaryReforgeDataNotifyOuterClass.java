@@ -436,7 +436,7 @@ public final class ReliquaryReforgeDataNotifyOuterClass extends com.google.proto
           reforgeRecordList_.makeImmutable();
           result.reforgeRecordList_ = reforgeRecordList_;
         } else {
-          result.reforgeRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(reforgeRecordListBuilder_.buildProtobufList());
+          result.reforgeRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(reforgeRecordListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

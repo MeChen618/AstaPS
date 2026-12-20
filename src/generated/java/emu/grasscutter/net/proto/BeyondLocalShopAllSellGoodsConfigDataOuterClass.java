@@ -395,7 +395,7 @@ public final class BeyondLocalShopAllSellGoodsConfigDataOuterClass extends com.g
           nOIIJDIEADO_.makeImmutable();
           result.nOIIJDIEADO_ = nOIIJDIEADO_;
         } else {
-          result.nOIIJDIEADO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(nOIIJDIEADOBuilder_.buildProtobufList());
+          result.nOIIJDIEADO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(nOIIJDIEADOBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

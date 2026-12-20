@@ -523,7 +523,7 @@ public final class BirdBallDetailInfo extends com.google.protobuf.GeneratedFile 
           eKNNAHFIPPO_.makeImmutable();
           result.eKNNAHFIPPO_ = eKNNAHFIPPO_;
         } else {
-          result.eKNNAHFIPPO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eKNNAHFIPPOBuilder_.buildProtobufList());
+          result.eKNNAHFIPPO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(eKNNAHFIPPOBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -531,7 +531,7 @@ public final class BirdBallDetailInfo extends com.google.protobuf.GeneratedFile 
           dCMBFKAGCJD_.makeImmutable();
           result.dCMBFKAGCJD_ = dCMBFKAGCJD_;
         } else {
-          result.dCMBFKAGCJD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dCMBFKAGCJDBuilder_.buildProtobufList());
+          result.dCMBFKAGCJD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(dCMBFKAGCJDBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

@@ -560,7 +560,7 @@ public final class CityReputationDonationInfoRspOuterClass extends com.google.pr
           ReputationDonationOfferList_.makeImmutable();
           result.ReputationDonationOfferList_ = ReputationDonationOfferList_;
         } else {
-          result.ReputationDonationOfferList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(ReputationDonationOfferListBuilder_.buildProtobufList());
+          result.ReputationDonationOfferList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(ReputationDonationOfferListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {

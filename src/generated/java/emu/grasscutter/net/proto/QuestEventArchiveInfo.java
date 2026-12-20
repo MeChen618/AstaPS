@@ -395,7 +395,7 @@ public final class QuestEventArchiveInfo extends com.google.protobuf.GeneratedFi
           QuestEventArchive_.makeImmutable();
           result.QuestEventArchive_ = QuestEventArchive_;
         } else {
-          result.QuestEventArchive_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(QuestEventArchiveBuilder_.buildProtobufList());
+          result.QuestEventArchive_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(QuestEventArchiveBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

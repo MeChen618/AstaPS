@@ -486,7 +486,7 @@ public final class ReunionPrivilegeInfoOuterClass extends com.google.protobuf.Ge
           aINKHJMBDDN_.makeImmutable();
           result.aINKHJMBDDN_ = aINKHJMBDDN_;
         } else {
-          result.aINKHJMBDDN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(aINKHJMBDDNBuilder_.buildProtobufList());
+          result.aINKHJMBDDN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(aINKHJMBDDNBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

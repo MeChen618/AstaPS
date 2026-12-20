@@ -432,7 +432,7 @@ public final class GetOpActivityInfoRspOuterClass extends com.google.protobuf.Ge
           opActivityInfoList_.makeImmutable();
           result.opActivityInfoList_ = opActivityInfoList_;
         } else {
-          result.opActivityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(opActivityInfoListBuilder_.buildProtobufList());
+          result.opActivityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(opActivityInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

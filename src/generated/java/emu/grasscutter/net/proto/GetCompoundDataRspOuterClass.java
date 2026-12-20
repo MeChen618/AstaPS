@@ -516,7 +516,7 @@ public final class GetCompoundDataRspOuterClass extends com.google.protobuf.Gene
           compoundQueDataList_.makeImmutable();
           result.compoundQueDataList_ = compoundQueDataList_;
         } else {
-          result.compoundQueDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(compoundQueDataListBuilder_.buildProtobufList());
+          result.compoundQueDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(compoundQueDataListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

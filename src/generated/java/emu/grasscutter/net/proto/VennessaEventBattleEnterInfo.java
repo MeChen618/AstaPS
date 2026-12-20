@@ -455,7 +455,7 @@ public final class VennessaEventBattleEnterInfo extends com.google.protobuf.Gene
           teamList_.makeImmutable();
           result.teamList_ = teamList_;
         } else {
-          result.teamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(teamListBuilder_.buildProtobufList());
+          result.teamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(teamListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

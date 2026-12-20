@@ -395,7 +395,7 @@ public final class ClassicModeTeamInfo extends com.google.protobuf.GeneratedFile
           bJDFGKEBJDB_.makeImmutable();
           result.bJDFGKEBJDB_ = bJDFGKEBJDB_;
         } else {
-          result.bJDFGKEBJDB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(bJDFGKEBJDBBuilder_.buildProtobufList());
+          result.bJDFGKEBJDB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(bJDFGKEBJDBBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

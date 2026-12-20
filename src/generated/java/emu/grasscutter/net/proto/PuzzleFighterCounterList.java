@@ -395,7 +395,7 @@ public final class PuzzleFighterCounterList extends com.google.protobuf.Generate
           PuzzleFighterCounterList_.makeImmutable();
           result.PuzzleFighterCounterList_ = PuzzleFighterCounterList_;
         } else {
-          result.PuzzleFighterCounterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(PuzzleFighterCounterListBuilder_.buildProtobufList());
+          result.PuzzleFighterCounterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(PuzzleFighterCounterListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

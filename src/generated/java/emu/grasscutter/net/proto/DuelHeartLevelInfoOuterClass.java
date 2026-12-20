@@ -488,7 +488,7 @@ public final class DuelHeartLevelInfoOuterClass extends com.google.protobuf.Gene
           difficultyInfoList_.makeImmutable();
           result.difficultyInfoList_ = difficultyInfoList_;
         } else {
-          result.difficultyInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(difficultyInfoListBuilder_.buildProtobufList());
+          result.difficultyInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(difficultyInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

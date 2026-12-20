@@ -504,7 +504,7 @@ public final class DMPAECILEGJOuterClass extends com.google.protobuf.GeneratedFi
           gKKMCLMBGPH_.makeImmutable();
           result.gKKMCLMBGPH_ = gKKMCLMBGPH_;
         } else {
-          result.gKKMCLMBGPH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(gKKMCLMBGPHBuilder_.buildProtobufList());
+          result.gKKMCLMBGPH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(gKKMCLMBGPHBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

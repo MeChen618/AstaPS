@@ -1163,7 +1163,7 @@ public final class CIEHBPNBAJNOuterClass extends com.google.protobuf.GeneratedFi
           cJOMKDJDPAA_.makeImmutable();
           result.cJOMKDJDPAA_ = cJOMKDJDPAA_;
         } else {
-          result.cJOMKDJDPAA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cJOMKDJDPAABuilder_.buildProtobufList());
+          result.cJOMKDJDPAA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(cJOMKDJDPAABuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {

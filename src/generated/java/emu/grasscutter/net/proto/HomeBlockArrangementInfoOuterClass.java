@@ -1374,7 +1374,7 @@ public final class HomeBlockArrangementInfoOuterClass extends com.google.protobu
           furnitureGroupList_.makeImmutable();
           result.furnitureGroupList_ = furnitureGroupList_;
         } else {
-          result.furnitureGroupList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(furnitureGroupListBuilder_.buildProtobufList());
+          result.furnitureGroupList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(furnitureGroupListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -1382,7 +1382,7 @@ public final class HomeBlockArrangementInfoOuterClass extends com.google.protobu
           fieldList_.makeImmutable();
           result.fieldList_ = fieldList_;
         } else {
-          result.fieldList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(fieldListBuilder_.buildProtobufList());
+          result.fieldList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(fieldListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -1394,7 +1394,7 @@ public final class HomeBlockArrangementInfoOuterClass extends com.google.protobu
           furnitureCustomSuiteList_.makeImmutable();
           result.furnitureCustomSuiteList_ = furnitureCustomSuiteList_;
         } else {
-          result.furnitureCustomSuiteList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(furnitureCustomSuiteListBuilder_.buildProtobufList());
+          result.furnitureCustomSuiteList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(furnitureCustomSuiteListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -1402,7 +1402,7 @@ public final class HomeBlockArrangementInfoOuterClass extends com.google.protobu
           deployAnimalList_.makeImmutable();
           result.deployAnimalList_ = deployAnimalList_;
         } else {
-          result.deployAnimalList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(deployAnimalListBuilder_.buildProtobufList());
+          result.deployAnimalList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(deployAnimalListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
@@ -1414,7 +1414,7 @@ public final class HomeBlockArrangementInfoOuterClass extends com.google.protobu
           persistentFurnitureList_.makeImmutable();
           result.persistentFurnitureList_ = persistentFurnitureList_;
         } else {
-          result.persistentFurnitureList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(persistentFurnitureListBuilder_.buildProtobufList());
+          result.persistentFurnitureList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(persistentFurnitureListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
@@ -1426,7 +1426,7 @@ public final class HomeBlockArrangementInfoOuterClass extends com.google.protobu
           furnitureSuiteList_.makeImmutable();
           result.furnitureSuiteList_ = furnitureSuiteList_;
         } else {
-          result.furnitureSuiteList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(furnitureSuiteListBuilder_.buildProtobufList());
+          result.furnitureSuiteList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(furnitureSuiteListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
@@ -1434,7 +1434,7 @@ public final class HomeBlockArrangementInfoOuterClass extends com.google.protobu
           weekendDjinnInfoList_.makeImmutable();
           result.weekendDjinnInfoList_ = weekendDjinnInfoList_;
         } else {
-          result.weekendDjinnInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(weekendDjinnInfoListBuilder_.buildProtobufList());
+          result.weekendDjinnInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(weekendDjinnInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000400) != 0)) {
@@ -1442,7 +1442,7 @@ public final class HomeBlockArrangementInfoOuterClass extends com.google.protobu
           deployNpcList_.makeImmutable();
           result.deployNpcList_ = deployNpcList_;
         } else {
-          result.deployNpcList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(deployNpcListBuilder_.buildProtobufList());
+          result.deployNpcList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(deployNpcListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000800) != 0)) {
@@ -1450,7 +1450,7 @@ public final class HomeBlockArrangementInfoOuterClass extends com.google.protobu
           dotPatternList_.makeImmutable();
           result.dotPatternList_ = dotPatternList_;
         } else {
-          result.dotPatternList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dotPatternListBuilder_.buildProtobufList());
+          result.dotPatternList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(dotPatternListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00001000) != 0)) {
@@ -1458,7 +1458,7 @@ public final class HomeBlockArrangementInfoOuterClass extends com.google.protobu
           deployFurnitureList_.makeImmutable();
           result.deployFurnitureList_ = deployFurnitureList_;
         } else {
-          result.deployFurnitureList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(deployFurnitureListBuilder_.buildProtobufList());
+          result.deployFurnitureList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(deployFurnitureListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

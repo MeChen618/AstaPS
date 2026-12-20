@@ -656,7 +656,7 @@ public final class DungeonEntryInfoRspOuterClass extends com.google.protobuf.Gen
           dungeonEntryList_.makeImmutable();
           result.dungeonEntryList_ = dungeonEntryList_;
         } else {
-          result.dungeonEntryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dungeonEntryListBuilder_.buildProtobufList());
+          result.dungeonEntryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(dungeonEntryListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -664,7 +664,7 @@ public final class DungeonEntryInfoRspOuterClass extends com.google.protobuf.Gen
           dungeonEntryPointList_.makeImmutable();
           result.dungeonEntryPointList_ = dungeonEntryPointList_;
         } else {
-          result.dungeonEntryPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dungeonEntryPointListBuilder_.buildProtobufList());
+          result.dungeonEntryPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(dungeonEntryPointListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {

@@ -545,7 +545,7 @@ public final class CodexDataFullNotifyOuterClass extends com.google.protobuf.Gen
           typeDataList_.makeImmutable();
           result.typeDataList_ = typeDataList_;
         } else {
-          result.typeDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(typeDataListBuilder_.buildProtobufList());
+          result.typeDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(typeDataListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

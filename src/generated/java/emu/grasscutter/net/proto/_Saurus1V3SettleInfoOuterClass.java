@@ -636,7 +636,7 @@ public final class _Saurus1V3SettleInfoOuterClass extends com.google.protobuf.Ge
           settleInfoList_.makeImmutable();
           result.settleInfoList_ = settleInfoList_;
         } else {
-          result.settleInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(settleInfoListBuilder_.buildProtobufList());
+          result.settleInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(settleInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -644,7 +644,7 @@ public final class _Saurus1V3SettleInfoOuterClass extends com.google.protobuf.Ge
           scoreList_.makeImmutable();
           result.scoreList_ = scoreList_;
         } else {
-          result.scoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(scoreListBuilder_.buildProtobufList());
+          result.scoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(scoreListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {

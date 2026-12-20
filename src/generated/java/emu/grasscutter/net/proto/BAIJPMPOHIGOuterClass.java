@@ -603,7 +603,7 @@ public final class BAIJPMPOHIGOuterClass extends com.google.protobuf.GeneratedFi
           dGAJEHGFDMM_.makeImmutable();
           result.dGAJEHGFDMM_ = dGAJEHGFDMM_;
         } else {
-          result.dGAJEHGFDMM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dGAJEHGFDMMBuilder_.buildProtobufList());
+          result.dGAJEHGFDMM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(dGAJEHGFDMMBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {

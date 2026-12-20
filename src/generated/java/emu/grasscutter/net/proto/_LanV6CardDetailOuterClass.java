@@ -574,7 +574,7 @@ public final class _LanV6CardDetailOuterClass extends com.google.protobuf.Genera
           CardSticker_.makeImmutable();
           result.CardSticker_ = CardSticker_;
         } else {
-          result.CardSticker_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(CardStickerBuilder_.buildProtobufList());
+          result.CardSticker_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(CardStickerBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {

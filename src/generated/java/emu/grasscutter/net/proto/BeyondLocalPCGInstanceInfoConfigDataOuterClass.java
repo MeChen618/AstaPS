@@ -555,7 +555,7 @@ public final class BeyondLocalPCGInstanceInfoConfigDataOuterClass extends com.go
           nLDNLHIFAKJ_.makeImmutable();
           result.nLDNLHIFAKJ_ = nLDNLHIFAKJ_;
         } else {
-          result.nLDNLHIFAKJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(nLDNLHIFAKJBuilder_.buildProtobufList());
+          result.nLDNLHIFAKJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(nLDNLHIFAKJBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

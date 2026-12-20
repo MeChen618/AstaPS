@@ -681,7 +681,7 @@ public final class GetRecommendUgcInfoRspOuterClass extends com.google.protobuf.
           recordBriefInfoList_.makeImmutable();
           result.recordBriefInfoList_ = recordBriefInfoList_;
         } else {
-          result.recordBriefInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(recordBriefInfoListBuilder_.buildProtobufList());
+          result.recordBriefInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(recordBriefInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

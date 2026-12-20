@@ -395,7 +395,7 @@ public final class BeyondLocalRoleStatusCounterContainerDataOuterClass extends c
           container_.makeImmutable();
           result.container_ = container_;
         } else {
-          result.container_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(containerBuilder_.buildProtobufList());
+          result.container_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(containerBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

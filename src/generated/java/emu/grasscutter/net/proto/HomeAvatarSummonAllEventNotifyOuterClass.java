@@ -403,7 +403,7 @@ public final class HomeAvatarSummonAllEventNotifyOuterClass extends com.google.p
           summonEventList_.makeImmutable();
           result.summonEventList_ = summonEventList_;
         } else {
-          result.summonEventList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(summonEventListBuilder_.buildProtobufList());
+          result.summonEventList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(summonEventListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

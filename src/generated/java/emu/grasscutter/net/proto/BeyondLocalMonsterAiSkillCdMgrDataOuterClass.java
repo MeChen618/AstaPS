@@ -430,7 +430,7 @@ public final class BeyondLocalMonsterAiSkillCdMgrDataOuterClass extends com.goog
           fAMMODBLBBC_.makeImmutable();
           result.fAMMODBLBBC_ = fAMMODBLBBC_;
         } else {
-          result.fAMMODBLBBC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(fAMMODBLBBCBuilder_.buildProtobufList());
+          result.fAMMODBLBBC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(fAMMODBLBBCBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

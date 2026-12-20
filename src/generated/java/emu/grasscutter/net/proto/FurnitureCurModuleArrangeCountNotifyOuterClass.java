@@ -403,7 +403,7 @@ public final class FurnitureCurModuleArrangeCountNotifyOuterClass extends com.go
           furnitureArrangeCountList_.makeImmutable();
           result.furnitureArrangeCountList_ = furnitureArrangeCountList_;
         } else {
-          result.furnitureArrangeCountList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(furnitureArrangeCountListBuilder_.buildProtobufList());
+          result.furnitureArrangeCountList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(furnitureArrangeCountListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

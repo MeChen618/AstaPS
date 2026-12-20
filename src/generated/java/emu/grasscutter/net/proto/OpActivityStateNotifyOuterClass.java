@@ -483,7 +483,7 @@ public final class OpActivityStateNotifyOuterClass extends com.google.protobuf.G
           openedOpActivityInfoList_.makeImmutable();
           result.openedOpActivityInfoList_ = openedOpActivityInfoList_;
         } else {
-          result.openedOpActivityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(openedOpActivityInfoListBuilder_.buildProtobufList());
+          result.openedOpActivityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(openedOpActivityInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

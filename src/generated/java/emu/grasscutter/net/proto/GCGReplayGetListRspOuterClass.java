@@ -595,7 +595,7 @@ public final class GCGReplayGetListRspOuterClass extends com.google.protobuf.Gen
           replayList_.makeImmutable();
           result.replayList_ = replayList_;
         } else {
-          result.replayList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(replayListBuilder_.buildProtobufList());
+          result.replayList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(replayListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

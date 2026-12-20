@@ -428,7 +428,7 @@ public final class IGAFDFCBADNOuterClass extends com.google.protobuf.GeneratedFi
           jLBHJDIMDEA_.makeImmutable();
           result.jLBHJDIMDEA_ = jLBHJDIMDEA_;
         } else {
-          result.jLBHJDIMDEA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(jLBHJDIMDEABuilder_.buildProtobufList());
+          result.jLBHJDIMDEA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(jLBHJDIMDEABuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

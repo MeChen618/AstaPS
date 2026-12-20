@@ -461,7 +461,7 @@ public final class PlantFlowerGetRecvFlowerListRspOuterClass extends com.google.
           recvFlowerList_.makeImmutable();
           result.recvFlowerList_ = recvFlowerList_;
         } else {
-          result.recvFlowerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(recvFlowerListBuilder_.buildProtobufList());
+          result.recvFlowerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(recvFlowerListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -926,7 +926,7 @@ public final class BeyondTalkConfigOuterClass extends com.google.protobuf.Genera
           eIJPBIFANPB_.makeImmutable();
           result.eIJPBIFANPB_ = eIJPBIFANPB_;
         } else {
-          result.eIJPBIFANPB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eIJPBIFANPBBuilder_.buildProtobufList());
+          result.eIJPBIFANPB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(eIJPBIFANPBBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {

@@ -395,7 +395,7 @@ public final class _BeyondParamValueVector3ListOuterClass extends com.google.pro
           valueList_.makeImmutable();
           result.valueList_ = valueList_;
         } else {
-          result.valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(valueListBuilder_.buildProtobufList());
+          result.valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(valueListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

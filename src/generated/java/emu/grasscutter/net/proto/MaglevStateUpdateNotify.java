@@ -403,7 +403,7 @@ public final class MaglevStateUpdateNotify extends com.google.protobuf.Generated
           cKHPNGHDMPD_.makeImmutable();
           result.cKHPNGHDMPD_ = cKHPNGHDMPD_;
         } else {
-          result.cKHPNGHDMPD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cKHPNGHDMPDBuilder_.buildProtobufList());
+          result.cKHPNGHDMPD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(cKHPNGHDMPDBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

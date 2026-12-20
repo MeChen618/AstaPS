@@ -762,7 +762,7 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
           mainPropTypeMap_.makeImmutable();
           result.mainPropTypeMap_ = mainPropTypeMap_;
         } else {
-          result.mainPropTypeMap_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mainPropTypeMapBuilder_.buildProtobufList());
+          result.mainPropTypeMap_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(mainPropTypeMapBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {

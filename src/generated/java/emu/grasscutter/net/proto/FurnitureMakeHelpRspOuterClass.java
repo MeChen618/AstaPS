@@ -436,7 +436,7 @@ public final class FurnitureMakeHelpRspOuterClass extends com.google.protobuf.Ge
           helpDataList_.makeImmutable();
           result.helpDataList_ = helpDataList_;
         } else {
-          result.helpDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(helpDataListBuilder_.buildProtobufList());
+          result.helpDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(helpDataListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

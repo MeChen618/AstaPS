@@ -611,7 +611,7 @@ public final class TrialAvatarInfoOuterClass extends com.google.protobuf.Generat
           trialEquipList_.makeImmutable();
           result.trialEquipList_ = trialEquipList_;
         } else {
-          result.trialEquipList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(trialEquipListBuilder_.buildProtobufList());
+          result.trialEquipList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(trialEquipListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -619,7 +619,7 @@ public final class TrialAvatarInfoOuterClass extends com.google.protobuf.Generat
           iBOJLFLMNDN_.makeImmutable();
           result.iBOJLFLMNDN_ = iBOJLFLMNDN_;
         } else {
-          result.iBOJLFLMNDN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(iBOJLFLMNDNBuilder_.buildProtobufList());
+          result.iBOJLFLMNDN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(iBOJLFLMNDNBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -683,7 +683,7 @@ public final class CeremonyDetailInfo extends com.google.protobuf.GeneratedFile 
               selectAvatarList_.makeImmutable();
               result.selectAvatarList_ = selectAvatarList_;
             } else {
-              result.selectAvatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(selectAvatarListBuilder_.buildProtobufList());
+              result.selectAvatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(selectAvatarListBuilder_.buildProtobufList());
             }
             }
             if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -1530,7 +1530,7 @@ public final class CeremonyDetailInfo extends com.google.protobuf.GeneratedFile 
             levelInfoList_.makeImmutable();
             result.levelInfoList_ = levelInfoList_;
           } else {
-            result.levelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(levelInfoListBuilder_.buildProtobufList());
+            result.levelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(levelInfoListBuilder_.buildProtobufList());
           }
           }
           result.bitField0_ |= to_bitField0_;

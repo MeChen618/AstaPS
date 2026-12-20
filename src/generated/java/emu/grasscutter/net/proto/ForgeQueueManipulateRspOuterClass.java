@@ -671,7 +671,7 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
           returnItemList_.makeImmutable();
           result.returnItemList_ = returnItemList_;
         } else {
-          result.returnItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(returnItemListBuilder_.buildProtobufList());
+          result.returnItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(returnItemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -679,7 +679,7 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
           extraOutputItemList_.makeImmutable();
           result.extraOutputItemList_ = extraOutputItemList_;
         } else {
-          result.extraOutputItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(extraOutputItemListBuilder_.buildProtobufList());
+          result.extraOutputItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(extraOutputItemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -687,7 +687,7 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
           outputItemList_.makeImmutable();
           result.outputItemList_ = outputItemList_;
         } else {
-          result.outputItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(outputItemListBuilder_.buildProtobufList());
+          result.outputItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(outputItemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

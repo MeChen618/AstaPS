@@ -395,7 +395,7 @@ public final class OPMHAGDIFHGOuterClass extends com.google.protobuf.GeneratedFi
           kFMEPAKKKFD_.makeImmutable();
           result.kFMEPAKKKFD_ = kFMEPAKKKFD_;
         } else {
-          result.kFMEPAKKKFD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(kFMEPAKKKFDBuilder_.buildProtobufList());
+          result.kFMEPAKKKFD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(kFMEPAKKKFDBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

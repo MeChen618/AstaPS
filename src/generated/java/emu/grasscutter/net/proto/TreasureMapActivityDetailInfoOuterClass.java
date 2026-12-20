@@ -698,7 +698,7 @@ public final class TreasureMapActivityDetailInfoOuterClass extends com.google.pr
           regionInfoList_.makeImmutable();
           result.regionInfoList_ = regionInfoList_;
         } else {
-          result.regionInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(regionInfoListBuilder_.buildProtobufList());
+          result.regionInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(regionInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -726,7 +726,7 @@ public final class TreasureMapActivityDetailInfoOuterClass extends com.google.pr
           bonusChallengeList_.makeImmutable();
           result.bonusChallengeList_ = bonusChallengeList_;
         } else {
-          result.bonusChallengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(bonusChallengeListBuilder_.buildProtobufList());
+          result.bonusChallengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(bonusChallengeListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {

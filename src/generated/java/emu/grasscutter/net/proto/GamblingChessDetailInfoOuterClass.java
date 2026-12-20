@@ -628,7 +628,7 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
           stageVoteInfoList_.makeImmutable();
           result.stageVoteInfoList_ = stageVoteInfoList_;
         } else {
-          result.stageVoteInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(stageVoteInfoListBuilder_.buildProtobufList());
+          result.stageVoteInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(stageVoteInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -640,7 +640,7 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
           stageInfoList_.makeImmutable();
           result.stageInfoList_ = stageInfoList_;
         } else {
-          result.stageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(stageInfoListBuilder_.buildProtobufList());
+          result.stageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(stageInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

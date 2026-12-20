@@ -523,7 +523,7 @@ public final class _GetHuntingV2OfferRspOuterClass extends com.google.protobuf.G
           huntingOfferList_.makeImmutable();
           result.huntingOfferList_ = huntingOfferList_;
         } else {
-          result.huntingOfferList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(huntingOfferListBuilder_.buildProtobufList());
+          result.huntingOfferList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(huntingOfferListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

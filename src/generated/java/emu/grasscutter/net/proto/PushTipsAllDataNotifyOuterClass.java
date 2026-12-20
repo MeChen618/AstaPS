@@ -403,7 +403,7 @@ public final class PushTipsAllDataNotifyOuterClass extends com.google.protobuf.G
           pushTipsList_.makeImmutable();
           result.pushTipsList_ = pushTipsList_;
         } else {
-          result.pushTipsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(pushTipsListBuilder_.buildProtobufList());
+          result.pushTipsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(pushTipsListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

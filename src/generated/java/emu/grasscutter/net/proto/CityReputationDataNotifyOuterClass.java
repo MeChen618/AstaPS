@@ -403,7 +403,7 @@ public final class CityReputationDataNotifyOuterClass extends com.google.protobu
           simpleInfoList_.makeImmutable();
           result.simpleInfoList_ = simpleInfoList_;
         } else {
-          result.simpleInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(simpleInfoListBuilder_.buildProtobufList());
+          result.simpleInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(simpleInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

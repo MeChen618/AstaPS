@@ -794,7 +794,7 @@ public final class InstructionGraphNodePinValueOuterClass extends com.google.pro
           lKELJIDEEDB_.makeImmutable();
           result.lKELJIDEEDB_ = lKELJIDEEDB_;
         } else {
-          result.lKELJIDEEDB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(lKELJIDEEDBBuilder_.buildProtobufList());
+          result.lKELJIDEEDB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(lKELJIDEEDBBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
@@ -802,7 +802,7 @@ public final class InstructionGraphNodePinValueOuterClass extends com.google.pro
           tagList_.makeImmutable();
           result.tagList_ = tagList_;
         } else {
-          result.tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(tagListBuilder_.buildProtobufList());
+          result.tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(tagListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {

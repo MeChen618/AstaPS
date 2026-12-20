@@ -491,7 +491,7 @@ public final class APEFGENELLNOuterClass extends com.google.protobuf.GeneratedFi
           cEKAONMDEDO_.makeImmutable();
           result.cEKAONMDEDO_ = cEKAONMDEDO_;
         } else {
-          result.cEKAONMDEDO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cEKAONMDEDOBuilder_.buildProtobufList());
+          result.cEKAONMDEDO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(cEKAONMDEDOBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

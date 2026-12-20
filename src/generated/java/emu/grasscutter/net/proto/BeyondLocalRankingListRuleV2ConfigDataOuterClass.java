@@ -463,7 +463,7 @@ public final class BeyondLocalRankingListRuleV2ConfigDataOuterClass extends com.
           eIMMIHMLEOJ_.makeImmutable();
           result.eIMMIHMLEOJ_ = eIMMIHMLEOJ_;
         } else {
-          result.eIMMIHMLEOJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eIMMIHMLEOJBuilder_.buildProtobufList());
+          result.eIMMIHMLEOJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(eIMMIHMLEOJBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

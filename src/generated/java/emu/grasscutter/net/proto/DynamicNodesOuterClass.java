@@ -395,7 +395,7 @@ public final class DynamicNodesOuterClass extends com.google.protobuf.GeneratedF
           nodes_.makeImmutable();
           result.nodes_ = nodes_;
         } else {
-          result.nodes_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(nodesBuilder_.buildProtobufList());
+          result.nodes_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(nodesBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

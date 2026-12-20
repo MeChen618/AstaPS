@@ -432,7 +432,7 @@ public final class LeyLineChallengeGetFriendRecordListRspOuterClass extends com.
           friendRecordList_.makeImmutable();
           result.friendRecordList_ = friendRecordList_;
         } else {
-          result.friendRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(friendRecordListBuilder_.buildProtobufList());
+          result.friendRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(friendRecordListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

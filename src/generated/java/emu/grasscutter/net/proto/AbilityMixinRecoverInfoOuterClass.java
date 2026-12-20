@@ -1138,7 +1138,7 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
           massivePropList_.makeImmutable();
           result.massivePropList_ = massivePropList_;
         } else {
-          result.massivePropList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(massivePropListBuilder_.buildProtobufList());
+          result.massivePropList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(massivePropListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {

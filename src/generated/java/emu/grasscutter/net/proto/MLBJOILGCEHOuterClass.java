@@ -395,7 +395,7 @@ public final class MLBJOILGCEHOuterClass extends com.google.protobuf.GeneratedFi
           hHNFGDNLPBP_.makeImmutable();
           result.hHNFGDNLPBP_ = hHNFGDNLPBP_;
         } else {
-          result.hHNFGDNLPBP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(hHNFGDNLPBPBuilder_.buildProtobufList());
+          result.hHNFGDNLPBP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(hHNFGDNLPBPBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

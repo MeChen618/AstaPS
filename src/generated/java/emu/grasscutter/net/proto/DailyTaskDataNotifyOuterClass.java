@@ -503,7 +503,7 @@ public final class DailyTaskDataNotifyOuterClass extends com.google.protobuf.Gen
           FinishedUidDailyTaskList_.makeImmutable();
           result.FinishedUidDailyTaskList_ = FinishedUidDailyTaskList_;
         } else {
-          result.FinishedUidDailyTaskList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(FinishedUidDailyTaskListBuilder_.buildProtobufList());
+          result.FinishedUidDailyTaskList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(FinishedUidDailyTaskListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

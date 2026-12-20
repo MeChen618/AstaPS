@@ -525,7 +525,7 @@ public final class BeyondLocalSubHitboxDataOuterClass extends com.google.protobu
           hitboxsList_.makeImmutable();
           result.hitboxsList_ = hitboxsList_;
         } else {
-          result.hitboxsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(hitboxsListBuilder_.buildProtobufList());
+          result.hitboxsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(hitboxsListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

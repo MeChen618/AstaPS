@@ -488,7 +488,7 @@ public final class ClientBeyondAbsoluteRouteEditData__LocalOuterClass extends co
           absolutePointList_.makeImmutable();
           result.absolutePointList_ = absolutePointList_;
         } else {
-          result.absolutePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(absolutePointListBuilder_.buildProtobufList());
+          result.absolutePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(absolutePointListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

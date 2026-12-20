@@ -649,7 +649,7 @@ public final class DFDGFNJBKOPOuterClass extends com.google.protobuf.GeneratedFi
           oHOOKDHEJKL_.makeImmutable();
           result.oHOOKDHEJKL_ = oHOOKDHEJKL_;
         } else {
-          result.oHOOKDHEJKL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(oHOOKDHEJKLBuilder_.buildProtobufList());
+          result.oHOOKDHEJKL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(oHOOKDHEJKLBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

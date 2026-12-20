@@ -504,7 +504,7 @@ public final class QuestEvents extends com.google.protobuf.GeneratedFile {
           QuestEventsGivingList_.makeImmutable();
           result.QuestEventsGivingList_ = QuestEventsGivingList_;
         } else {
-          result.QuestEventsGivingList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(QuestEventsGivingListBuilder_.buildProtobufList());
+          result.QuestEventsGivingList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(QuestEventsGivingListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

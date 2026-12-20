@@ -502,7 +502,7 @@ public final class BeyondPrivateHallBriefUpdateNotifyOuterClass extends com.goog
           cAOLGOCFLPE_.makeImmutable();
           result.cAOLGOCFLPE_ = cAOLGOCFLPE_;
         } else {
-          result.cAOLGOCFLPE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cAOLGOCFLPEBuilder_.buildProtobufList());
+          result.cAOLGOCFLPE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(cAOLGOCFLPEBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -510,7 +510,7 @@ public final class BeyondPrivateHallBriefUpdateNotifyOuterClass extends com.goog
           slotList_.makeImmutable();
           result.slotList_ = slotList_;
         } else {
-          result.slotList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(slotListBuilder_.buildProtobufList());
+          result.slotList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(slotListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

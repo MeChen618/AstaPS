@@ -551,7 +551,7 @@ public final class BeyondAchievementRuleConfigOuterClass extends com.google.prot
           achievementList_.makeImmutable();
           result.achievementList_ = achievementList_;
         } else {
-          result.achievementList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(achievementListBuilder_.buildProtobufList());
+          result.achievementList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(achievementListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

@@ -425,7 +425,7 @@ public final class PhotoActivityDetailInfoOuterClass extends com.google.protobuf
           photoPosDataList_.makeImmutable();
           result.photoPosDataList_ = photoPosDataList_;
         } else {
-          result.photoPosDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(photoPosDataListBuilder_.buildProtobufList());
+          result.photoPosDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(photoPosDataListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

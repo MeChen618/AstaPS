@@ -516,7 +516,7 @@ public final class GetRecentMpPlayerListRspOuterClass extends com.google.protobu
           recentMpPlayerBriefList_.makeImmutable();
           result.recentMpPlayerBriefList_ = recentMpPlayerBriefList_;
         } else {
-          result.recentMpPlayerBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(recentMpPlayerBriefListBuilder_.buildProtobufList());
+          result.recentMpPlayerBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(recentMpPlayerBriefListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

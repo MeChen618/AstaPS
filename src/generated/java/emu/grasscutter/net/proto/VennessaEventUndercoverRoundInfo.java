@@ -768,7 +768,7 @@ public final class VennessaEventUndercoverRoundInfo extends com.google.protobuf.
           playerRoundInfoList_.makeImmutable();
           result.playerRoundInfoList_ = playerRoundInfoList_;
         } else {
-          result.playerRoundInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(playerRoundInfoListBuilder_.buildProtobufList());
+          result.playerRoundInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(playerRoundInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
@@ -780,7 +780,7 @@ public final class VennessaEventUndercoverRoundInfo extends com.google.protobuf.
           voteList_.makeImmutable();
           result.voteList_ = voteList_;
         } else {
-          result.voteList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(voteListBuilder_.buildProtobufList());
+          result.voteList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(voteListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

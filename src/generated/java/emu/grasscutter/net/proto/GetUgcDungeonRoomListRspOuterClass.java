@@ -576,7 +576,7 @@ public final class GetUgcDungeonRoomListRspOuterClass extends com.google.protobu
           oKNGHIHDDFN_.makeImmutable();
           result.oKNGHIHDDFN_ = oKNGHIHDDFN_;
         } else {
-          result.oKNGHIHDDFN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(oKNGHIHDDFNBuilder_.buildProtobufList());
+          result.oKNGHIHDDFN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(oKNGHIHDDFNBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -588,7 +588,7 @@ public final class GetUgcDungeonRoomListRspOuterClass extends com.google.protobu
           dungeonBriefList_.makeImmutable();
           result.dungeonBriefList_ = dungeonBriefList_;
         } else {
-          result.dungeonBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dungeonBriefListBuilder_.buildProtobufList());
+          result.dungeonBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(dungeonBriefListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

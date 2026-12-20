@@ -424,7 +424,7 @@ public final class IrodoriPoetryDataOuterClass extends com.google.protobuf.Gener
           themeDataList_.makeImmutable();
           result.themeDataList_ = themeDataList_;
         } else {
-          result.themeDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(themeDataListBuilder_.buildProtobufList());
+          result.themeDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(themeDataListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

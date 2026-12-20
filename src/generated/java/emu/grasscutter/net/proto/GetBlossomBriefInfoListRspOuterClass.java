@@ -432,7 +432,7 @@ public final class GetBlossomBriefInfoListRspOuterClass extends com.google.proto
           briefInfoList_.makeImmutable();
           result.briefInfoList_ = briefInfoList_;
         } else {
-          result.briefInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(briefInfoListBuilder_.buildProtobufList());
+          result.briefInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(briefInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

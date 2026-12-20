@@ -1076,7 +1076,7 @@ emu.grasscutter.net.proto.COGLJHGDBBKOuterClass.COGLJHGDBBK defaultValue) {
           BeyondGachaItemList_.makeImmutable();
           result.BeyondGachaItemList_ = BeyondGachaItemList_;
         } else {
-          result.BeyondGachaItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(BeyondGachaItemListBuilder_.buildProtobufList());
+          result.BeyondGachaItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(BeyondGachaItemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {

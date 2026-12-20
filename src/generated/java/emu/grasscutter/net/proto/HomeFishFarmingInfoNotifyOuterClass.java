@@ -403,7 +403,7 @@ public final class HomeFishFarmingInfoNotifyOuterClass extends com.google.protob
           fishFarmingInfoList_.makeImmutable();
           result.fishFarmingInfoList_ = fishFarmingInfoList_;
         } else {
-          result.fishFarmingInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(fishFarmingInfoListBuilder_.buildProtobufList());
+          result.fishFarmingInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(fishFarmingInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

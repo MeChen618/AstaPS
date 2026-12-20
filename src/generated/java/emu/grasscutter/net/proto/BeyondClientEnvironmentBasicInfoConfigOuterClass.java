@@ -3876,7 +3876,7 @@ public final class BeyondClientEnvironmentBasicInfoConfigOuterClass extends com.
           nFEFBIFFCKL_.makeImmutable();
           result.nFEFBIFFCKL_ = nFEFBIFFCKL_;
         } else {
-          result.nFEFBIFFCKL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(nFEFBIFFCKLBuilder_.buildProtobufList());
+          result.nFEFBIFFCKL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(nFEFBIFFCKLBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField1_ & 0x00000010) != 0)) {

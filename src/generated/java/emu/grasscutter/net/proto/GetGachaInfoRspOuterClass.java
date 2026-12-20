@@ -562,7 +562,7 @@ public final class GetGachaInfoRspOuterClass extends com.google.protobuf.Generat
           gachaInfoList_.makeImmutable();
           result.gachaInfoList_ = gachaInfoList_;
         } else {
-          result.gachaInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(gachaInfoListBuilder_.buildProtobufList());
+          result.gachaInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(gachaInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {

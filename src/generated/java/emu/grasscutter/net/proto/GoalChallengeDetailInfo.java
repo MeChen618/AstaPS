@@ -606,7 +606,7 @@ public final class GoalChallengeDetailInfo extends com.google.protobuf.Generated
             mBBKDJAENBC_.makeImmutable();
             result.mBBKDJAENBC_ = mBBKDJAENBC_;
           } else {
-            result.mBBKDJAENBC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mBBKDJAENBCBuilder_.buildProtobufList());
+            result.mBBKDJAENBC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(mBBKDJAENBCBuilder_.buildProtobufList());
           }
           }
           result.bitField0_ |= to_bitField0_;
@@ -1468,7 +1468,7 @@ public final class GoalChallengeDetailInfo extends com.google.protobuf.Generated
           stageInfoList_.makeImmutable();
           result.stageInfoList_ = stageInfoList_;
         } else {
-          result.stageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(stageInfoListBuilder_.buildProtobufList());
+          result.stageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(stageInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

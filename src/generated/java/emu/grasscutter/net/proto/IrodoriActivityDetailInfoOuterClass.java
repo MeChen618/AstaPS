@@ -632,7 +632,7 @@ public final class IrodoriActivityDetailInfoOuterClass extends com.google.protob
           masterLevelList_.makeImmutable();
           result.masterLevelList_ = masterLevelList_;
         } else {
-          result.masterLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(masterLevelListBuilder_.buildProtobufList());
+          result.masterLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(masterLevelListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

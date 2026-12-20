@@ -482,7 +482,7 @@ public final class EMOHLEOACDNOuterClass extends com.google.protobuf.GeneratedFi
           mDEAPMNBMCH_.makeImmutable();
           result.mDEAPMNBMCH_ = mDEAPMNBMCH_;
         } else {
-          result.mDEAPMNBMCH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mDEAPMNBMCHBuilder_.buildProtobufList());
+          result.mDEAPMNBMCH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(mDEAPMNBMCHBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

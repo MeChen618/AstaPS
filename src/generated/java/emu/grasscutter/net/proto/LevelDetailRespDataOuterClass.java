@@ -1003,7 +1003,7 @@ public final class LevelDetailRespDataOuterClass extends com.google.protobuf.Gen
           lAADIHMPGKI_.makeImmutable();
           result.lAADIHMPGKI_ = lAADIHMPGKI_;
         } else {
-          result.lAADIHMPGKI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(lAADIHMPGKIBuilder_.buildProtobufList());
+          result.lAADIHMPGKI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(lAADIHMPGKIBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
@@ -1015,7 +1015,7 @@ public final class LevelDetailRespDataOuterClass extends com.google.protobuf.Gen
           iKKIKHGOBLK_.makeImmutable();
           result.iKKIKHGOBLK_ = iKKIKHGOBLK_;
         } else {
-          result.iKKIKHGOBLK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(iKKIKHGOBLKBuilder_.buildProtobufList());
+          result.iKKIKHGOBLK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(iKKIKHGOBLKBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

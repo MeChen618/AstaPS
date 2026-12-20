@@ -395,7 +395,7 @@ public final class _EffigyChallengeV4DetailInfoOuterClass extends com.google.pro
           aCAKNAPJAMO_.makeImmutable();
           result.aCAKNAPJAMO_ = aCAKNAPJAMO_;
         } else {
-          result.aCAKNAPJAMO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(aCAKNAPJAMOBuilder_.buildProtobufList());
+          result.aCAKNAPJAMO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(aCAKNAPJAMOBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

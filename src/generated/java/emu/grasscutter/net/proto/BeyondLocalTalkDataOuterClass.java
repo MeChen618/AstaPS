@@ -1124,7 +1124,7 @@ public final class BeyondLocalTalkDataOuterClass extends com.google.protobuf.Gen
           talkContentList_.makeImmutable();
           result.talkContentList_ = talkContentList_;
         } else {
-          result.talkContentList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(talkContentListBuilder_.buildProtobufList());
+          result.talkContentList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(talkContentListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000400) != 0)) {

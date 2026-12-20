@@ -483,7 +483,7 @@ public final class AchievementAllDataNotifyOuterClass extends com.google.protobu
           achievementList_.makeImmutable();
           result.achievementList_ = achievementList_;
         } else {
-          result.achievementList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(achievementListBuilder_.buildProtobufList());
+          result.achievementList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(achievementListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

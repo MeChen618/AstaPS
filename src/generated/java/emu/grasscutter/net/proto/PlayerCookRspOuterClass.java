@@ -677,7 +677,7 @@ public final class PlayerCookRspOuterClass extends com.google.protobuf.Generated
           extralItemList_.makeImmutable();
           result.extralItemList_ = extralItemList_;
         } else {
-          result.extralItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(extralItemListBuilder_.buildProtobufList());
+          result.extralItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(extralItemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -689,7 +689,7 @@ public final class PlayerCookRspOuterClass extends com.google.protobuf.Generated
           itemList_.makeImmutable();
           result.itemList_ = itemList_;
         } else {
-          result.itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(itemListBuilder_.buildProtobufList());
+          result.itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(itemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {

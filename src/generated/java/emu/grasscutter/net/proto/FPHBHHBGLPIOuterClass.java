@@ -485,7 +485,7 @@ public final class FPHBHHBGLPIOuterClass extends com.google.protobuf.GeneratedFi
           pEEACMJPHDO_.makeImmutable();
           result.pEEACMJPHDO_ = pEEACMJPHDO_;
         } else {
-          result.pEEACMJPHDO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(pEEACMJPHDOBuilder_.buildProtobufList());
+          result.pEEACMJPHDO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(pEEACMJPHDOBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

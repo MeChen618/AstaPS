@@ -552,7 +552,7 @@ public final class RoleCombatCardPoolOuterClass extends com.google.protobuf.Gene
           selectedCardInfoList_.makeImmutable();
           result.selectedCardInfoList_ = selectedCardInfoList_;
         } else {
-          result.selectedCardInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(selectedCardInfoListBuilder_.buildProtobufList());
+          result.selectedCardInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(selectedCardInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -568,7 +568,7 @@ public final class RoleCombatCardPoolOuterClass extends com.google.protobuf.Gene
           eventList_.makeImmutable();
           result.eventList_ = eventList_;
         } else {
-          result.eventList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eventListBuilder_.buildProtobufList());
+          result.eventList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(eventListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

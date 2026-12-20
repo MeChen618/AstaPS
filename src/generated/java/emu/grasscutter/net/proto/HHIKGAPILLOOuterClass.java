@@ -395,7 +395,7 @@ public final class HHIKGAPILLOOuterClass extends com.google.protobuf.GeneratedFi
           mIIPICFLOJA_.makeImmutable();
           result.mIIPICFLOJA_ = mIIPICFLOJA_;
         } else {
-          result.mIIPICFLOJA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mIIPICFLOJABuilder_.buildProtobufList());
+          result.mIIPICFLOJA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(mIIPICFLOJABuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

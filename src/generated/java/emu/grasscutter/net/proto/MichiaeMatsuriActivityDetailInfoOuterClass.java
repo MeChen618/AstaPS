@@ -698,7 +698,7 @@ public final class MichiaeMatsuriActivityDetailInfoOuterClass extends com.google
           stageList_.makeImmutable();
           result.stageList_ = stageList_;
         } else {
-          result.stageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(stageListBuilder_.buildProtobufList());
+          result.stageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(stageListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -714,7 +714,7 @@ public final class MichiaeMatsuriActivityDetailInfoOuterClass extends com.google
           chestPosList_.makeImmutable();
           result.chestPosList_ = chestPosList_;
         } else {
-          result.chestPosList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(chestPosListBuilder_.buildProtobufList());
+          result.chestPosList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(chestPosListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -722,7 +722,7 @@ public final class MichiaeMatsuriActivityDetailInfoOuterClass extends com.google
           challengePosList_.makeImmutable();
           result.challengePosList_ = challengePosList_;
         } else {
-          result.challengePosList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(challengePosListBuilder_.buildProtobufList());
+          result.challengePosList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(challengePosListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

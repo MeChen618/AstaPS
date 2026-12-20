@@ -658,7 +658,7 @@ public final class ViewCodexRspOuterClass extends com.google.protobuf.GeneratedF
           typeDataList_.makeImmutable();
           result.typeDataList_ = typeDataList_;
         } else {
-          result.typeDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(typeDataListBuilder_.buildProtobufList());
+          result.typeDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(typeDataListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

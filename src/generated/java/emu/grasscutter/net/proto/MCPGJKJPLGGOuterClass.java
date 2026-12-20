@@ -478,7 +478,7 @@ public final class MCPGJKJPLGGOuterClass extends com.google.protobuf.GeneratedFi
           actionList_.makeImmutable();
           result.actionList_ = actionList_;
         } else {
-          result.actionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(actionListBuilder_.buildProtobufList());
+          result.actionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(actionListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -440,7 +440,7 @@ public final class GCGMsgPVEIntentionChangeOuterClass extends com.google.protobu
           changeIntentionList_.makeImmutable();
           result.changeIntentionList_ = changeIntentionList_;
         } else {
-          result.changeIntentionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(changeIntentionListBuilder_.buildProtobufList());
+          result.changeIntentionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(changeIntentionListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

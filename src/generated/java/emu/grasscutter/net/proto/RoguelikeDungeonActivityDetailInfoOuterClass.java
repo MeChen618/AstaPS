@@ -708,7 +708,7 @@ public final class RoguelikeDungeonActivityDetailInfoOuterClass extends com.goog
           shikigamiList_.makeImmutable();
           result.shikigamiList_ = shikigamiList_;
         } else {
-          result.shikigamiList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(shikigamiListBuilder_.buildProtobufList());
+          result.shikigamiList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(shikigamiListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -716,7 +716,7 @@ public final class RoguelikeDungeonActivityDetailInfoOuterClass extends com.goog
           stageList_.makeImmutable();
           result.stageList_ = stageList_;
         } else {
-          result.stageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(stageListBuilder_.buildProtobufList());
+          result.stageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(stageListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

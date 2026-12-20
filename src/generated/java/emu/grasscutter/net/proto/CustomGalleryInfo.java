@@ -600,7 +600,7 @@ public final class CustomGalleryInfo extends com.google.protobuf.GeneratedFile {
           ProgressList_.makeImmutable();
           result.ProgressList_ = ProgressList_;
         } else {
-          result.ProgressList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(ProgressListBuilder_.buildProtobufList());
+          result.ProgressList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(ProgressListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -612,7 +612,7 @@ public final class CustomGalleryInfo extends com.google.protobuf.GeneratedFile {
           ScoreBoardList_.makeImmutable();
           result.ScoreBoardList_ = ScoreBoardList_;
         } else {
-          result.ScoreBoardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(ScoreBoardListBuilder_.buildProtobufList());
+          result.ScoreBoardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(ScoreBoardListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

@@ -752,7 +752,7 @@ public final class EFIGJBIKBNCOuterClass extends com.google.protobuf.GeneratedFi
           bEGJEPKMPIK_.makeImmutable();
           result.bEGJEPKMPIK_ = bEGJEPKMPIK_;
         } else {
-          result.bEGJEPKMPIK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(bEGJEPKMPIKBuilder_.buildProtobufList());
+          result.bEGJEPKMPIK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(bEGJEPKMPIKBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {

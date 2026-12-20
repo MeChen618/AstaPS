@@ -515,7 +515,7 @@ public final class MarkTargetInvestigationMonsterNotifyOuterClass extends com.go
           ConfigList_.makeImmutable();
           result.ConfigList_ = ConfigList_;
         } else {
-          result.ConfigList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(ConfigListBuilder_.buildProtobufList());
+          result.ConfigList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(ConfigListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

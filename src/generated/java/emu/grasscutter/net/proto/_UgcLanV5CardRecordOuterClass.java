@@ -395,7 +395,7 @@ public final class _UgcLanV5CardRecordOuterClass extends com.google.protobuf.Gen
           iPPLNFDNGDK_.makeImmutable();
           result.iPPLNFDNGDK_ = iPPLNFDNGDK_;
         } else {
-          result.iPPLNFDNGDK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(iPPLNFDNGDKBuilder_.buildProtobufList());
+          result.iPPLNFDNGDK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(iPPLNFDNGDKBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

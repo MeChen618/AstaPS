@@ -395,7 +395,7 @@ public final class PenumbraAdventureTargetShootingInfo extends com.google.protob
           TargetShootingLevelInfoList_.makeImmutable();
           result.TargetShootingLevelInfoList_ = TargetShootingLevelInfoList_;
         } else {
-          result.TargetShootingLevelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(TargetShootingLevelInfoListBuilder_.buildProtobufList());
+          result.TargetShootingLevelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(TargetShootingLevelInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

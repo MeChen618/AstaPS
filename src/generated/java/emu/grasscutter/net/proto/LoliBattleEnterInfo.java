@@ -557,7 +557,7 @@ public final class LoliBattleEnterInfo extends com.google.protobuf.GeneratedFile
           hAEAEMOPFFP_.makeImmutable();
           result.hAEAEMOPFFP_ = hAEAEMOPFFP_;
         } else {
-          result.hAEAEMOPFFP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(hAEAEMOPFFPBuilder_.buildProtobufList());
+          result.hAEAEMOPFFP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(hAEAEMOPFFPBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -565,7 +565,7 @@ public final class LoliBattleEnterInfo extends com.google.protobuf.GeneratedFile
           gNGEGKEGNDB_.makeImmutable();
           result.gNGEGKEGNDB_ = gNGEGKEGNDB_;
         } else {
-          result.gNGEGKEGNDB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(gNGEGKEGNDBBuilder_.buildProtobufList());
+          result.gNGEGKEGNDB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(gNGEGKEGNDBBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

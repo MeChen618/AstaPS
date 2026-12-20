@@ -575,7 +575,7 @@ public final class Mvm2PvpMatchRecordOuterClass extends com.google.protobuf.Gene
           pDNHBFMCDFE_.makeImmutable();
           result.pDNHBFMCDFE_ = pDNHBFMCDFE_;
         } else {
-          result.pDNHBFMCDFE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(pDNHBFMCDFEBuilder_.buildProtobufList());
+          result.pDNHBFMCDFE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(pDNHBFMCDFEBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

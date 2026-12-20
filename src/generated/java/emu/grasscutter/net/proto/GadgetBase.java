@@ -588,7 +588,7 @@ public final class GadgetBase extends com.google.protobuf.GeneratedFile {
           eOKNGHGBPHK_.makeImmutable();
           result.eOKNGHGBPHK_ = eOKNGHGBPHK_;
         } else {
-          result.eOKNGHGBPHK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eOKNGHGBPHKBuilder_.buildProtobufList());
+          result.eOKNGHGBPHK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(eOKNGHGBPHKBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

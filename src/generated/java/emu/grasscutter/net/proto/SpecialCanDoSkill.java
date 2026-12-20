@@ -429,7 +429,7 @@ public final class SpecialCanDoSkill extends com.google.protobuf.GeneratedFile {
           eBFHBDBNCHH_.makeImmutable();
           result.eBFHBDBNCHH_ = eBFHBDBNCHH_;
         } else {
-          result.eBFHBDBNCHH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eBFHBDBNCHHBuilder_.buildProtobufList());
+          result.eBFHBDBNCHH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(eBFHBDBNCHHBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

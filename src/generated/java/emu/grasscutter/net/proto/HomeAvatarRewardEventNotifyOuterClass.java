@@ -516,7 +516,7 @@ public final class HomeAvatarRewardEventNotifyOuterClass extends com.google.prot
           pendingList_.makeImmutable();
           result.pendingList_ = pendingList_;
         } else {
-          result.pendingList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(pendingListBuilder_.buildProtobufList());
+          result.pendingList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(pendingListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

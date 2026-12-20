@@ -750,7 +750,7 @@ public final class FishBattleEndRspOuterClass extends com.google.protobuf.Genera
           dropItemList_.makeImmutable();
           result.dropItemList_ = dropItemList_;
         } else {
-          result.dropItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dropItemListBuilder_.buildProtobufList());
+          result.dropItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(dropItemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -758,7 +758,7 @@ public final class FishBattleEndRspOuterClass extends com.google.protobuf.Genera
           rewardItemList_.makeImmutable();
           result.rewardItemList_ = rewardItemList_;
         } else {
-          result.rewardItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(rewardItemListBuilder_.buildProtobufList());
+          result.rewardItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(rewardItemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -770,7 +770,7 @@ public final class FishBattleEndRspOuterClass extends com.google.protobuf.Genera
           talentItemList_.makeImmutable();
           result.talentItemList_ = talentItemList_;
         } else {
-          result.talentItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(talentItemListBuilder_.buildProtobufList());
+          result.talentItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(talentItemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {

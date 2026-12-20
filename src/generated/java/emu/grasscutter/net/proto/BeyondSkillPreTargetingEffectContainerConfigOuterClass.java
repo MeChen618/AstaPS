@@ -395,7 +395,7 @@ public final class BeyondSkillPreTargetingEffectContainerConfigOuterClass extend
           effectItems_.makeImmutable();
           result.effectItems_ = effectItems_;
         } else {
-          result.effectItems_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(effectItemsBuilder_.buildProtobufList());
+          result.effectItems_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(effectItemsBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

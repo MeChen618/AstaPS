@@ -428,7 +428,7 @@ public final class PlayerWidgetInfoOuterClass extends com.google.protobuf.Genera
           slotList_.makeImmutable();
           result.slotList_ = slotList_;
         } else {
-          result.slotList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(slotListBuilder_.buildProtobufList());
+          result.slotList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(slotListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -1244,7 +1244,7 @@ public final class TeyvatDispatchLevelInfo extends com.google.protobuf.Generated
             TaskProgressList_.makeImmutable();
             result.TaskProgressList_ = TaskProgressList_;
           } else {
-            result.TaskProgressList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(TaskProgressListBuilder_.buildProtobufList());
+            result.TaskProgressList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(TaskProgressListBuilder_.buildProtobufList());
           }
           }
           if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -2099,7 +2099,7 @@ public final class TeyvatDispatchLevelInfo extends com.google.protobuf.Generated
           avatarList_.makeImmutable();
           result.avatarList_ = avatarList_;
         } else {
-          result.avatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(avatarListBuilder_.buildProtobufList());
+          result.avatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(avatarListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -2107,7 +2107,7 @@ public final class TeyvatDispatchLevelInfo extends com.google.protobuf.Generated
           recordList_.makeImmutable();
           result.recordList_ = recordList_;
         } else {
-          result.recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(recordListBuilder_.buildProtobufList());
+          result.recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(recordListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

@@ -395,7 +395,7 @@ public final class NNDLGKDPNKEOuterClass extends com.google.protobuf.GeneratedFi
           iHMLIOMPFFB_.makeImmutable();
           result.iHMLIOMPFFB_ = iHMLIOMPFFB_;
         } else {
-          result.iHMLIOMPFFB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(iHMLIOMPFFBBuilder_.buildProtobufList());
+          result.iHMLIOMPFFB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(iHMLIOMPFFBBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

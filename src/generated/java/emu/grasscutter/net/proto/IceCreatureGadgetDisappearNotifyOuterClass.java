@@ -570,7 +570,7 @@ public final class IceCreatureGadgetDisappearNotifyOuterClass extends com.google
           iceCreatureGadgetInfoList_.makeImmutable();
           result.iceCreatureGadgetInfoList_ = iceCreatureGadgetInfoList_;
         } else {
-          result.iceCreatureGadgetInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(iceCreatureGadgetInfoListBuilder_.buildProtobufList());
+          result.iceCreatureGadgetInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(iceCreatureGadgetInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

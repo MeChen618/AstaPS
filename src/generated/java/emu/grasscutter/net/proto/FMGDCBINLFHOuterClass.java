@@ -570,7 +570,7 @@ emu.grasscutter.net.proto.IAPLFKMIGAIOuterClass.IAPLFKMIGAI defaultValue) {
           cAOLDGMBJFG_.makeImmutable();
           result.cAOLDGMBJFG_ = cAOLDGMBJFG_;
         } else {
-          result.cAOLDGMBJFG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cAOLDGMBJFGBuilder_.buildProtobufList());
+          result.cAOLDGMBJFG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(cAOLDGMBJFGBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

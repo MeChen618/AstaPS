@@ -395,7 +395,7 @@ public final class BeyondLocalLevelDummyPointListDataOuterClass extends com.goog
           dummyPoints_.makeImmutable();
           result.dummyPoints_ = dummyPoints_;
         } else {
-          result.dummyPoints_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dummyPointsBuilder_.buildProtobufList());
+          result.dummyPoints_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(dummyPointsBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

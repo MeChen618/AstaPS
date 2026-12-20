@@ -515,7 +515,7 @@ public final class InstructionNodeFunctionConfigOuterClass extends com.google.pr
           kNEMIKFNFDC_.makeImmutable();
           result.kNEMIKFNFDC_ = kNEMIKFNFDC_;
         } else {
-          result.kNEMIKFNFDC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(kNEMIKFNFDCBuilder_.buildProtobufList());
+          result.kNEMIKFNFDC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(kNEMIKFNFDCBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -502,7 +502,7 @@ public final class WorldPlayerLocationNotifyOuterClass extends com.google.protob
           playerLocList_.makeImmutable();
           result.playerLocList_ = playerLocList_;
         } else {
-          result.playerLocList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(playerLocListBuilder_.buildProtobufList());
+          result.playerLocList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(playerLocListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -510,7 +510,7 @@ public final class WorldPlayerLocationNotifyOuterClass extends com.google.protob
           playerWorldLocList_.makeImmutable();
           result.playerWorldLocList_ = playerWorldLocList_;
         } else {
-          result.playerWorldLocList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(playerWorldLocListBuilder_.buildProtobufList());
+          result.playerWorldLocList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(playerWorldLocListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

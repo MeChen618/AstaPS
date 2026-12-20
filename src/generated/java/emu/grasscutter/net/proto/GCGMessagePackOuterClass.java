@@ -494,7 +494,7 @@ public final class GCGMessagePackOuterClass extends com.google.protobuf.Generate
           msgList_.makeImmutable();
           result.msgList_ = msgList_;
         } else {
-          result.msgList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(msgListBuilder_.buildProtobufList());
+          result.msgList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(msgListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

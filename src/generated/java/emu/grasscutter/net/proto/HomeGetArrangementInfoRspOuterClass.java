@@ -436,7 +436,7 @@ public final class HomeGetArrangementInfoRspOuterClass extends com.google.protob
           sceneArrangementInfoList_.makeImmutable();
           result.sceneArrangementInfoList_ = sceneArrangementInfoList_;
         } else {
-          result.sceneArrangementInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(sceneArrangementInfoListBuilder_.buildProtobufList());
+          result.sceneArrangementInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(sceneArrangementInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

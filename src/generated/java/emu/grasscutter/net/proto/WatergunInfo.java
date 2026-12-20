@@ -491,7 +491,7 @@ public final class WatergunInfo extends com.google.protobuf.GeneratedFile {
           gECIDOOAMMJ_.makeImmutable();
           result.gECIDOOAMMJ_ = gECIDOOAMMJ_;
         } else {
-          result.gECIDOOAMMJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(gECIDOOAMMJBuilder_.buildProtobufList());
+          result.gECIDOOAMMJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(gECIDOOAMMJBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

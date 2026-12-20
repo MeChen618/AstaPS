@@ -395,7 +395,7 @@ public final class BeyondLocalArchiveEditObjectCollectionOuterClass extends com.
           editObjectList_.makeImmutable();
           result.editObjectList_ = editObjectList_;
         } else {
-          result.editObjectList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(editObjectListBuilder_.buildProtobufList());
+          result.editObjectList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(editObjectListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

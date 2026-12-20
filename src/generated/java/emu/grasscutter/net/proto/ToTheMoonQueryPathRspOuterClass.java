@@ -791,7 +791,7 @@ public final class ToTheMoonQueryPathRspOuterClass extends com.google.protobuf.G
           corners_.makeImmutable();
           result.corners_ = corners_;
         } else {
-          result.corners_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cornersBuilder_.buildProtobufList());
+          result.corners_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(cornersBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {

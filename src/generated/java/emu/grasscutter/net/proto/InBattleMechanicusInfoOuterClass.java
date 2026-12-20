@@ -1201,7 +1201,7 @@ public final class InBattleMechanicusInfoOuterClass extends com.google.protobuf.
           monsterList_.makeImmutable();
           result.monsterList_ = monsterList_;
         } else {
-          result.monsterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(monsterListBuilder_.buildProtobufList());
+          result.monsterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(monsterListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
@@ -1209,7 +1209,7 @@ public final class InBattleMechanicusInfoOuterClass extends com.google.protobuf.
           playerList_.makeImmutable();
           result.playerList_ = playerList_;
         } else {
-          result.playerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(playerListBuilder_.buildProtobufList());
+          result.playerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(playerListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
@@ -1229,7 +1229,7 @@ public final class InBattleMechanicusInfoOuterClass extends com.google.protobuf.
           pickCardList_.makeImmutable();
           result.pickCardList_ = pickCardList_;
         } else {
-          result.pickCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(pickCardListBuilder_.buildProtobufList());
+          result.pickCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(pickCardListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00001000) != 0)) {
@@ -1237,7 +1237,7 @@ public final class InBattleMechanicusInfoOuterClass extends com.google.protobuf.
           historyCardList_.makeImmutable();
           result.historyCardList_ = historyCardList_;
         } else {
-          result.historyCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(historyCardListBuilder_.buildProtobufList());
+          result.historyCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(historyCardListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00002000) != 0)) {

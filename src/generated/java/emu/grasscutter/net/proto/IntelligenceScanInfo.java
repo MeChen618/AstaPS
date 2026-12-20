@@ -566,7 +566,7 @@ public final class IntelligenceScanInfo extends com.google.protobuf.GeneratedFil
           IntelligenceScanDataList_.makeImmutable();
           result.IntelligenceScanDataList_ = IntelligenceScanDataList_;
         } else {
-          result.IntelligenceScanDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(IntelligenceScanDataListBuilder_.buildProtobufList());
+          result.IntelligenceScanDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(IntelligenceScanDataListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

@@ -465,7 +465,7 @@ public final class PullStrangerChatRsp extends com.google.protobuf.GeneratedFile
           ChatInfoList_.makeImmutable();
           result.ChatInfoList_ = ChatInfoList_;
         } else {
-          result.ChatInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(ChatInfoListBuilder_.buildProtobufList());
+          result.ChatInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(ChatInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

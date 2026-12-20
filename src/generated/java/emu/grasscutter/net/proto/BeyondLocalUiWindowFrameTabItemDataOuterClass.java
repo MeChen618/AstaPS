@@ -1425,7 +1425,7 @@ public final class BeyondLocalUiWindowFrameTabItemDataOuterClass extends com.goo
             kAJHGJHFNJN_.makeImmutable();
             result.kAJHGJHFNJN_ = kAJHGJHFNJN_;
           } else {
-            result.kAJHGJHFNJN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(kAJHGJHFNJNBuilder_.buildProtobufList());
+            result.kAJHGJHFNJN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(kAJHGJHFNJNBuilder_.buildProtobufList());
           }
           }
           if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -1437,7 +1437,7 @@ public final class BeyondLocalUiWindowFrameTabItemDataOuterClass extends com.goo
             cNBMNGDIKKK_.makeImmutable();
             result.cNBMNGDIKKK_ = cNBMNGDIKKK_;
           } else {
-            result.cNBMNGDIKKK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cNBMNGDIKKKBuilder_.buildProtobufList());
+            result.cNBMNGDIKKK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(cNBMNGDIKKKBuilder_.buildProtobufList());
           }
           }
           result.bitField0_ |= to_bitField0_;

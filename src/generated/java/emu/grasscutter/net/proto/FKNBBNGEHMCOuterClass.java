@@ -1836,7 +1836,7 @@ public final class FKNBBNGEHMCOuterClass extends com.google.protobuf.GeneratedFi
           iGKFJLPHCNO_.makeImmutable();
           result.iGKFJLPHCNO_ = iGKFJLPHCNO_;
         } else {
-          result.iGKFJLPHCNO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(iGKFJLPHCNOBuilder_.buildProtobufList());
+          result.iGKFJLPHCNO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(iGKFJLPHCNOBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000400) != 0)) {

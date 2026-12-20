@@ -574,7 +574,7 @@ public final class TreasureMapDetectorDataOuterClass extends com.google.protobuf
           spotList_.makeImmutable();
           result.spotList_ = spotList_;
         } else {
-          result.spotList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(spotListBuilder_.buildProtobufList());
+          result.spotList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(spotListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {

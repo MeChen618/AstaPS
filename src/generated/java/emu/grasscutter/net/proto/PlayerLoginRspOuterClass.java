@@ -2760,7 +2760,7 @@ emu.grasscutter.net.proto.BMAAOINLOLEOuterClass.BMAAOINLOLE defaultValue) {
           shortAbilityHashMap_.makeImmutable();
           result.shortAbilityHashMap_ = shortAbilityHashMap_;
         } else {
-          result.shortAbilityHashMap_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(shortAbilityHashMapBuilder_.buildProtobufList());
+          result.shortAbilityHashMap_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(shortAbilityHashMapBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00080000) != 0)) {
@@ -2803,7 +2803,7 @@ emu.grasscutter.net.proto.BMAAOINLOLEOuterClass.BMAAOINLOLE defaultValue) {
           featureBlockInfoList_.makeImmutable();
           result.featureBlockInfoList_ = featureBlockInfoList_;
         } else {
-          result.featureBlockInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(featureBlockInfoListBuilder_.buildProtobufList());
+          result.featureBlockInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(featureBlockInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x20000000) != 0)) {

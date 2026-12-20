@@ -491,7 +491,7 @@ public final class BeyondLocalEquipStuffBagSlotInfoDataOuterClass extends com.go
           suitableEquipTypeReferenceList_.makeImmutable();
           result.suitableEquipTypeReferenceList_ = suitableEquipTypeReferenceList_;
         } else {
-          result.suitableEquipTypeReferenceList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(suitableEquipTypeReferenceListBuilder_.buildProtobufList());
+          result.suitableEquipTypeReferenceList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(suitableEquipTypeReferenceListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

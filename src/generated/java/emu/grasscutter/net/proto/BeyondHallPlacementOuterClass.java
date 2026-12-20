@@ -931,7 +931,7 @@ public final class BeyondHallPlacementOuterClass extends com.google.protobuf.Gen
           oBDKFDIGPME_.makeImmutable();
           result.oBDKFDIGPME_ = oBDKFDIGPME_;
         } else {
-          result.oBDKFDIGPME_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(oBDKFDIGPMEBuilder_.buildProtobufList());
+          result.oBDKFDIGPME_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(oBDKFDIGPMEBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
@@ -939,7 +939,7 @@ public final class BeyondHallPlacementOuterClass extends com.google.protobuf.Gen
           avatarList_.makeImmutable();
           result.avatarList_ = avatarList_;
         } else {
-          result.avatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(avatarListBuilder_.buildProtobufList());
+          result.avatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(avatarListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {

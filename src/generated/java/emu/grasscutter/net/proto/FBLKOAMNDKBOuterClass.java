@@ -994,7 +994,7 @@ public final class FBLKOAMNDKBOuterClass extends com.google.protobuf.GeneratedFi
           nEGKAGHOFDG_.makeImmutable();
           result.nEGKAGHOFDG_ = nEGKAGHOFDG_;
         } else {
-          result.nEGKAGHOFDG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(nEGKAGHOFDGBuilder_.buildProtobufList());
+          result.nEGKAGHOFDG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(nEGKAGHOFDGBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

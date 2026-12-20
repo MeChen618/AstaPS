@@ -740,7 +740,7 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
           monsterDetailList_.makeImmutable();
           result.monsterDetailList_ = monsterDetailList_;
         } else {
-          result.monsterDetailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(monsterDetailListBuilder_.buildProtobufList());
+          result.monsterDetailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(monsterDetailListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -760,7 +760,7 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
           monsterPoolPreviewList_.makeImmutable();
           result.monsterPoolPreviewList_ = monsterPoolPreviewList_;
         } else {
-          result.monsterPoolPreviewList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(monsterPoolPreviewListBuilder_.buildProtobufList());
+          result.monsterPoolPreviewList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(monsterPoolPreviewListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

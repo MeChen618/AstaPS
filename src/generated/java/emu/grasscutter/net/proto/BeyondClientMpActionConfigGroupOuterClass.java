@@ -458,7 +458,7 @@ public final class BeyondClientMpActionConfigGroupOuterClass extends com.google.
           lLDGHKCIMPM_.makeImmutable();
           result.lLDGHKCIMPM_ = lLDGHKCIMPM_;
         } else {
-          result.lLDGHKCIMPM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(lLDGHKCIMPMBuilder_.buildProtobufList());
+          result.lLDGHKCIMPM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(lLDGHKCIMPMBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

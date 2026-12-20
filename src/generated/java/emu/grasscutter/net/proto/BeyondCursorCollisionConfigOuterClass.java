@@ -462,7 +462,7 @@ public final class BeyondCursorCollisionConfigOuterClass extends com.google.prot
           cursorColliderList_.makeImmutable();
           result.cursorColliderList_ = cursorColliderList_;
         } else {
-          result.cursorColliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cursorColliderListBuilder_.buildProtobufList());
+          result.cursorColliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(cursorColliderListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

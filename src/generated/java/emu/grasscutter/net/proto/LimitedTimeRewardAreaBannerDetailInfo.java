@@ -395,7 +395,7 @@ public final class LimitedTimeRewardAreaBannerDetailInfo extends com.google.prot
           hCGILIBDPDJ_.makeImmutable();
           result.hCGILIBDPDJ_ = hCGILIBDPDJ_;
         } else {
-          result.hCGILIBDPDJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(hCGILIBDPDJBuilder_.buildProtobufList());
+          result.hCGILIBDPDJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(hCGILIBDPDJBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

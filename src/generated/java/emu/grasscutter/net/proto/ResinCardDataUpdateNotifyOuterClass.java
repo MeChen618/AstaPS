@@ -436,7 +436,7 @@ public final class ResinCardDataUpdateNotifyOuterClass extends com.google.protob
           cardDataList_.makeImmutable();
           result.cardDataList_ = cardDataList_;
         } else {
-          result.cardDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cardDataListBuilder_.buildProtobufList());
+          result.cardDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(cardDataListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

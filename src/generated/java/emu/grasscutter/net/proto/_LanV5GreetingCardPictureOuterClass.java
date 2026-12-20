@@ -424,7 +424,7 @@ public final class _LanV5GreetingCardPictureOuterClass extends com.google.protob
           cardList_.makeImmutable();
           result.cardList_ = cardList_;
         } else {
-          result.cardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cardListBuilder_.buildProtobufList());
+          result.cardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(cardListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

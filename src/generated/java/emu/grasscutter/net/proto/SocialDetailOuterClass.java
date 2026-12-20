@@ -2431,7 +2431,7 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
           showAvatarInfoList_.makeImmutable();
           result.showAvatarInfoList_ = showAvatarInfoList_;
         } else {
-          result.showAvatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(showAvatarInfoListBuilder_.buildProtobufList());
+          result.showAvatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(showAvatarInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00800000) != 0)) {

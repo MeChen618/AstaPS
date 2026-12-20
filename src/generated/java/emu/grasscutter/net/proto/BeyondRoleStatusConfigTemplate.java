@@ -1349,7 +1349,7 @@ public final class BeyondRoleStatusConfigTemplate extends com.google.protobuf.Ge
           pIKMLCGPPMC_.makeImmutable();
           result.pIKMLCGPPMC_ = pIKMLCGPPMC_;
         } else {
-          result.pIKMLCGPPMC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(pIKMLCGPPMCBuilder_.buildProtobufList());
+          result.pIKMLCGPPMC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(pIKMLCGPPMCBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
@@ -1357,7 +1357,7 @@ public final class BeyondRoleStatusConfigTemplate extends com.google.protobuf.Ge
           dKJNHOIONLK_.makeImmutable();
           result.dKJNHOIONLK_ = dKJNHOIONLK_;
         } else {
-          result.dKJNHOIONLK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dKJNHOIONLKBuilder_.buildProtobufList());
+          result.dKJNHOIONLK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(dKJNHOIONLKBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
@@ -1389,7 +1389,7 @@ public final class BeyondRoleStatusConfigTemplate extends com.google.protobuf.Ge
           cDEABLFCEGI_.makeImmutable();
           result.cDEABLFCEGI_ = cDEABLFCEGI_;
         } else {
-          result.cDEABLFCEGI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cDEABLFCEGIBuilder_.buildProtobufList());
+          result.cDEABLFCEGI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(cDEABLFCEGIBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00008000) != 0)) {

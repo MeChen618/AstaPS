@@ -403,7 +403,7 @@ public final class HomeComfortInfoNotifyOuterClass extends com.google.protobuf.G
           moduleInfoList_.makeImmutable();
           result.moduleInfoList_ = moduleInfoList_;
         } else {
-          result.moduleInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(moduleInfoListBuilder_.buildProtobufList());
+          result.moduleInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(moduleInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

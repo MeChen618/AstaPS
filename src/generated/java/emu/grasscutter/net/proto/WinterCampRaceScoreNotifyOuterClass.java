@@ -570,7 +570,7 @@ public final class WinterCampRaceScoreNotifyOuterClass extends com.google.protob
           mHNDLMICAJH_.makeImmutable();
           result.mHNDLMICAJH_ = mHNDLMICAJH_;
         } else {
-          result.mHNDLMICAJH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mHNDLMICAJHBuilder_.buildProtobufList());
+          result.mHNDLMICAJH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(mHNDLMICAJHBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

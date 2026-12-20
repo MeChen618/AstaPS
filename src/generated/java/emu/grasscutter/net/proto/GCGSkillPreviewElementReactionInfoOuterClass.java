@@ -550,7 +550,7 @@ public final class GCGSkillPreviewElementReactionInfoOuterClass extends com.goog
           reactionList_.makeImmutable();
           result.reactionList_ = reactionList_;
         } else {
-          result.reactionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(reactionListBuilder_.buildProtobufList());
+          result.reactionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(reactionListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

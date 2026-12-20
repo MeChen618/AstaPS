@@ -403,7 +403,7 @@ public final class ClientCollectorDataNotifyOuterClass extends com.google.protob
           clientCollectorDataList_.makeImmutable();
           result.clientCollectorDataList_ = clientCollectorDataList_;
         } else {
-          result.clientCollectorDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(clientCollectorDataListBuilder_.buildProtobufList());
+          result.clientCollectorDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(clientCollectorDataListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

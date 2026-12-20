@@ -541,7 +541,7 @@ public final class BeyondLocalBpRefDetailDataOuterClass extends com.google.proto
           nDFMJBBAGOG_.makeImmutable();
           result.nDFMJBBAGOG_ = nDFMJBBAGOG_;
         } else {
-          result.nDFMJBBAGOG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(nDFMJBBAGOGBuilder_.buildProtobufList());
+          result.nDFMJBBAGOG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(nDFMJBBAGOGBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

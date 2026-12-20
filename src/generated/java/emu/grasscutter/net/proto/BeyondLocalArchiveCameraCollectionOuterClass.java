@@ -395,7 +395,7 @@ public final class BeyondLocalArchiveCameraCollectionOuterClass extends com.goog
           cameraList_.makeImmutable();
           result.cameraList_ = cameraList_;
         } else {
-          result.cameraList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cameraListBuilder_.buildProtobufList());
+          result.cameraList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(cameraListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -395,7 +395,7 @@ public final class BeyondChipCustomTrialConfigOuterClass extends com.google.prot
           gDGDBLJIBCP_.makeImmutable();
           result.gDGDBLJIBCP_ = gDGDBLJIBCP_;
         } else {
-          result.gDGDBLJIBCP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(gDGDBLJIBCPBuilder_.buildProtobufList());
+          result.gDGDBLJIBCP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(gDGDBLJIBCPBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

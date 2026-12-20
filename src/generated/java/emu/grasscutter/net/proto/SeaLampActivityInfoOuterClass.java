@@ -646,7 +646,7 @@ public final class SeaLampActivityInfoOuterClass extends com.google.protobuf.Gen
           sectionInfoList_.makeImmutable();
           result.sectionInfoList_ = sectionInfoList_;
         } else {
-          result.sectionInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(sectionInfoListBuilder_.buildProtobufList());
+          result.sectionInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(sectionInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {

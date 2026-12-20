@@ -395,7 +395,7 @@ public final class MistTrialActivityDetailInfoOuterClass extends com.google.prot
           trialLevelDataList_.makeImmutable();
           result.trialLevelDataList_ = trialLevelDataList_;
         } else {
-          result.trialLevelDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(trialLevelDataListBuilder_.buildProtobufList());
+          result.trialLevelDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(trialLevelDataListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

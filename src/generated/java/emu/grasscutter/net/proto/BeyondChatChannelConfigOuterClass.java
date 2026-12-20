@@ -1147,7 +1147,7 @@ public final class BeyondChatChannelConfigOuterClass extends com.google.protobuf
           fGOENONHCJJ_.makeImmutable();
           result.fGOENONHCJJ_ = fGOENONHCJJ_;
         } else {
-          result.fGOENONHCJJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(fGOENONHCJJBuilder_.buildProtobufList());
+          result.fGOENONHCJJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(fGOENONHCJJBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

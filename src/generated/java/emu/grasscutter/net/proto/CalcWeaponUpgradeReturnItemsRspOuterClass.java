@@ -466,7 +466,7 @@ public final class CalcWeaponUpgradeReturnItemsRspOuterClass extends com.google.
           itemParamList_.makeImmutable();
           result.itemParamList_ = itemParamList_;
         } else {
-          result.itemParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(itemParamListBuilder_.buildProtobufList());
+          result.itemParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(itemParamListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

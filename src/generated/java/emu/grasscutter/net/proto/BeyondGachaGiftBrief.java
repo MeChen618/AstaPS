@@ -475,7 +475,7 @@ public final class BeyondGachaGiftBrief extends com.google.protobuf.GeneratedFil
           jHOEJCJGBHB_.makeImmutable();
           result.jHOEJCJGBHB_ = jHOEJCJGBHB_;
         } else {
-          result.jHOEJCJGBHB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(jHOEJCJGBHBBuilder_.buildProtobufList());
+          result.jHOEJCJGBHB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(jHOEJCJGBHBBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

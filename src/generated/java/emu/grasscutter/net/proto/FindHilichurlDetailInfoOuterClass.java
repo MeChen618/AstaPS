@@ -579,7 +579,7 @@ public final class FindHilichurlDetailInfoOuterClass extends com.google.protobuf
           dayContentInfoList_.makeImmutable();
           result.dayContentInfoList_ = dayContentInfoList_;
         } else {
-          result.dayContentInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dayContentInfoListBuilder_.buildProtobufList());
+          result.dayContentInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(dayContentInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

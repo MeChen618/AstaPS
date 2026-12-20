@@ -1334,7 +1334,7 @@ public final class InstructionNodeConfigFolderDataOuterClass extends com.google.
           eHEDNIIKKNM_.makeImmutable();
           result.eHEDNIIKKNM_ = eHEDNIIKKNM_;
         } else {
-          result.eHEDNIIKKNM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eHEDNIIKKNMBuilder_.buildProtobufList());
+          result.eHEDNIIKKNM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(eHEDNIIKKNMBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -1342,7 +1342,7 @@ public final class InstructionNodeConfigFolderDataOuterClass extends com.google.
           lMCEENHHAPP_.makeImmutable();
           result.lMCEENHHAPP_ = lMCEENHHAPP_;
         } else {
-          result.lMCEENHHAPP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(lMCEENHHAPPBuilder_.buildProtobufList());
+          result.lMCEENHHAPP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(lMCEENHHAPPBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

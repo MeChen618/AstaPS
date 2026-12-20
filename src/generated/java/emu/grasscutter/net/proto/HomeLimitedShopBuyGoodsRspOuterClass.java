@@ -552,7 +552,7 @@ public final class HomeLimitedShopBuyGoodsRspOuterClass extends com.google.proto
           goodsList_.makeImmutable();
           result.goodsList_ = goodsList_;
         } else {
-          result.goodsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(goodsListBuilder_.buildProtobufList());
+          result.goodsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(goodsListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

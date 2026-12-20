@@ -483,7 +483,7 @@ public final class BeyondLocalUiMsgQueueItemDataOuterClass extends com.google.pr
             variableMappingList_.makeImmutable();
             result.variableMappingList_ = variableMappingList_;
           } else {
-            result.variableMappingList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(variableMappingListBuilder_.buildProtobufList());
+            result.variableMappingList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(variableMappingListBuilder_.buildProtobufList());
           }
           }
           result.bitField0_ |= to_bitField0_;

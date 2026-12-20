@@ -654,7 +654,7 @@ public final class HomeCustomFurnitureInfoNotifyOuterClass extends com.google.pr
           customFurnitureInfoList_.makeImmutable();
           result.customFurnitureInfoList_ = customFurnitureInfoList_;
         } else {
-          result.customFurnitureInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(customFurnitureInfoListBuilder_.buildProtobufList());
+          result.customFurnitureInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(customFurnitureInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

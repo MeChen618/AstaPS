@@ -741,7 +741,7 @@ public final class ScenePlayBattleSettlePlayerInfoOuterClass extends com.google.
           cardList_.makeImmutable();
           result.cardList_ = cardList_;
         } else {
-          result.cardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cardListBuilder_.buildProtobufList());
+          result.cardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(cardListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {

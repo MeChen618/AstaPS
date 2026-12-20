@@ -494,7 +494,7 @@ public final class BeyondLocalArchivePcgCollectionOuterClass extends com.google.
           gNPMOMEEKPH_.makeImmutable();
           result.gNPMOMEEKPH_ = gNPMOMEEKPH_;
         } else {
-          result.gNPMOMEEKPH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(gNPMOMEEKPHBuilder_.buildProtobufList());
+          result.gNPMOMEEKPH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(gNPMOMEEKPHBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -502,7 +502,7 @@ public final class BeyondLocalArchivePcgCollectionOuterClass extends com.google.
           jHHFIGJNEDF_.makeImmutable();
           result.jHHFIGJNEDF_ = jHHFIGJNEDF_;
         } else {
-          result.jHHFIGJNEDF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(jHHFIGJNEDFBuilder_.buildProtobufList());
+          result.jHHFIGJNEDF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(jHHFIGJNEDFBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

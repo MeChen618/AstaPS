@@ -559,7 +559,7 @@ public final class ChannellerSlabLoopDungeonStageInfoOuterClass extends com.goog
           dungeonInfoList_.makeImmutable();
           result.dungeonInfoList_ = dungeonInfoList_;
         } else {
-          result.dungeonInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dungeonInfoListBuilder_.buildProtobufList());
+          result.dungeonInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(dungeonInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

@@ -635,7 +635,7 @@ public final class BeyondLocalStuffInterInfoDataOuterClass extends com.google.pr
           lOCFOMEEMLJ_.makeImmutable();
           result.lOCFOMEEMLJ_ = lOCFOMEEMLJ_;
         } else {
-          result.lOCFOMEEMLJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(lOCFOMEEMLJBuilder_.buildProtobufList());
+          result.lOCFOMEEMLJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(lOCFOMEEMLJBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

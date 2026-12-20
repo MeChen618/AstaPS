@@ -594,7 +594,7 @@ public final class BeyondLocalStructConfigDataOuterClass extends com.google.prot
           aCKDBOMCOMP_.makeImmutable();
           result.aCKDBOMCOMP_ = aCKDBOMCOMP_;
         } else {
-          result.aCKDBOMCOMP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(aCKDBOMCOMPBuilder_.buildProtobufList());
+          result.aCKDBOMCOMP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(aCKDBOMCOMPBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

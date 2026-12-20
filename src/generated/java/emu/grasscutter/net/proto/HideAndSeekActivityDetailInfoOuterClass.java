@@ -708,7 +708,7 @@ public final class HideAndSeekActivityDetailInfoOuterClass extends com.google.pr
           openMapInfoList_.makeImmutable();
           result.openMapInfoList_ = openMapInfoList_;
         } else {
-          result.openMapInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(openMapInfoListBuilder_.buildProtobufList());
+          result.openMapInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(openMapInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {

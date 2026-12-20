@@ -403,7 +403,7 @@ public final class PrismaticCrystalCountChangeNotify extends com.google.protobuf
           iGNNFPLPINM_.makeImmutable();
           result.iGNNFPLPINM_ = iGNNFPLPINM_;
         } else {
-          result.iGNNFPLPINM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(iGNNFPLPINMBuilder_.buildProtobufList());
+          result.iGNNFPLPINM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(iGNNFPLPINMBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

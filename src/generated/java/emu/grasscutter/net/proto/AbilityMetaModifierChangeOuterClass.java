@@ -939,7 +939,7 @@ public final class AbilityMetaModifierChangeOuterClass extends com.google.protob
           properties_.makeImmutable();
           result.properties_ = properties_;
         } else {
-          result.properties_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(propertiesBuilder_.buildProtobufList());
+          result.properties_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(propertiesBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000800) != 0)) {

@@ -494,7 +494,7 @@ public final class BeyondRefreshSettleLikeCntNotifyOuterClass extends com.google
           gBABPHOCCAC_.makeImmutable();
           result.gBABPHOCCAC_ = gBABPHOCCAC_;
         } else {
-          result.gBABPHOCCAC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(gBABPHOCCACBuilder_.buildProtobufList());
+          result.gBABPHOCCAC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(gBABPHOCCACBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

@@ -479,7 +479,7 @@ public final class BeyondProfileTagListNotify extends com.google.protobuf.Genera
           ProfileTagList_.makeImmutable();
           result.ProfileTagList_ = ProfileTagList_;
         } else {
-          result.ProfileTagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(ProfileTagListBuilder_.buildProtobufList());
+          result.ProfileTagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(ProfileTagListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

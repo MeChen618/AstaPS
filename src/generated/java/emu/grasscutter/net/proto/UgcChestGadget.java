@@ -395,7 +395,7 @@ public final class UgcChestGadget extends com.google.protobuf.GeneratedFile {
           ChestDropItemInfoList_.makeImmutable();
           result.ChestDropItemInfoList_ = ChestDropItemInfoList_;
         } else {
-          result.ChestDropItemInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(ChestDropItemInfoListBuilder_.buildProtobufList());
+          result.ChestDropItemInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(ChestDropItemInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

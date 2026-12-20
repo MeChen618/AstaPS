@@ -436,7 +436,7 @@ public final class SceneEntitiesMoveCombineNotifyOuterClass extends com.google.p
           entityMoveInfoList_.makeImmutable();
           result.entityMoveInfoList_ = entityMoveInfoList_;
         } else {
-          result.entityMoveInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(entityMoveInfoListBuilder_.buildProtobufList());
+          result.entityMoveInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(entityMoveInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

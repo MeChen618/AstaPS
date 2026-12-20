@@ -498,7 +498,7 @@ public final class GamblingChessStageSettleRsp extends com.google.protobuf.Gener
           SettleList_.makeImmutable();
           result.SettleList_ = SettleList_;
         } else {
-          result.SettleList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(SettleListBuilder_.buildProtobufList());
+          result.SettleList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(SettleListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

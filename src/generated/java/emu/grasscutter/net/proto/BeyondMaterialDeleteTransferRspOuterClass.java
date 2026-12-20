@@ -436,7 +436,7 @@ public final class BeyondMaterialDeleteTransferRspOuterClass extends com.google.
           jJDILCNCONI_.makeImmutable();
           result.jJDILCNCONI_ = jJDILCNCONI_;
         } else {
-          result.jJDILCNCONI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(jJDILCNCONIBuilder_.buildProtobufList());
+          result.jJDILCNCONI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(jJDILCNCONIBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

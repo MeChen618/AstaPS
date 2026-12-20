@@ -623,7 +623,7 @@ public final class InvestigationMonsterOuterClass extends com.google.protobuf.Ge
           InvestigationMonsterDetailList_.makeImmutable();
           result.InvestigationMonsterDetailList_ = InvestigationMonsterDetailList_;
         } else {
-          result.InvestigationMonsterDetailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(InvestigationMonsterDetailListBuilder_.buildProtobufList());
+          result.InvestigationMonsterDetailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(InvestigationMonsterDetailListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

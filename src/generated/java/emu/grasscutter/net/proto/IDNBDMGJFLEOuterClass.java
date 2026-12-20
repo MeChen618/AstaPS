@@ -457,7 +457,7 @@ public final class IDNBDMGJFLEOuterClass extends com.google.protobuf.GeneratedFi
           pOMBKLKJACA_.makeImmutable();
           result.pOMBKLKJACA_ = pOMBKLKJACA_;
         } else {
-          result.pOMBKLKJACA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(pOMBKLKJACABuilder_.buildProtobufList());
+          result.pOMBKLKJACA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(pOMBKLKJACABuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

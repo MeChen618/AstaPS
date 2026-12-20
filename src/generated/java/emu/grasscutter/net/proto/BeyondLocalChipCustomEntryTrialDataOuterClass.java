@@ -457,7 +457,7 @@ public final class BeyondLocalChipCustomEntryTrialDataOuterClass extends com.goo
           structList_.makeImmutable();
           result.structList_ = structList_;
         } else {
-          result.structList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(structListBuilder_.buildProtobufList());
+          result.structList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(structListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

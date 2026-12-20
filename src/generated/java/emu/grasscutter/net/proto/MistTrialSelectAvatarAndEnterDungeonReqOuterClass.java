@@ -541,7 +541,7 @@ public final class MistTrialSelectAvatarAndEnterDungeonReqOuterClass extends com
           selectAvatarIndexList_.makeImmutable();
           result.selectAvatarIndexList_ = selectAvatarIndexList_;
         } else {
-          result.selectAvatarIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(selectAvatarIndexListBuilder_.buildProtobufList());
+          result.selectAvatarIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(selectAvatarIndexListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

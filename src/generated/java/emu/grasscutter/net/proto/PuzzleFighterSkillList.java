@@ -395,7 +395,7 @@ public final class PuzzleFighterSkillList extends com.google.protobuf.GeneratedF
           skillList_.makeImmutable();
           result.skillList_ = skillList_;
         } else {
-          result.skillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(skillListBuilder_.buildProtobufList());
+          result.skillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(skillListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

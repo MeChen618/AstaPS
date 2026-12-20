@@ -478,7 +478,7 @@ public final class DungeonSettleExhibitionInfoOuterClass extends com.google.prot
           cardList_.makeImmutable();
           result.cardList_ = cardList_;
         } else {
-          result.cardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cardListBuilder_.buildProtobufList());
+          result.cardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(cardListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

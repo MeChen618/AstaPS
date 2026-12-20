@@ -436,7 +436,7 @@ public final class GetReliquaryWearCustomDataRspOuterClass extends com.google.pr
           customDataList_.makeImmutable();
           result.customDataList_ = customDataList_;
         } else {
-          result.customDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(customDataListBuilder_.buildProtobufList());
+          result.customDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(customDataListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

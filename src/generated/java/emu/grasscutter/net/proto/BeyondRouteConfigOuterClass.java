@@ -473,7 +473,7 @@ public final class BeyondRouteConfigOuterClass extends com.google.protobuf.Gener
           pointList_.makeImmutable();
           result.pointList_ = pointList_;
         } else {
-          result.pointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(pointListBuilder_.buildProtobufList());
+          result.pointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(pointListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -395,7 +395,7 @@ public final class ChannellerSlabSaveAssistInfoReqOuterClass extends com.google.
           assistInfoList_.makeImmutable();
           result.assistInfoList_ = assistInfoList_;
         } else {
-          result.assistInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(assistInfoListBuilder_.buildProtobufList());
+          result.assistInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(assistInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

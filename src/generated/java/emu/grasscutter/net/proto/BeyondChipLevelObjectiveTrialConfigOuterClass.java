@@ -395,7 +395,7 @@ public final class BeyondChipLevelObjectiveTrialConfigOuterClass extends com.goo
           oLOMMJDKHKP_.makeImmutable();
           result.oLOMMJDKHKP_ = oLOMMJDKHKP_;
         } else {
-          result.oLOMMJDKHKP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(oLOMMJDKHKPBuilder_.buildProtobufList());
+          result.oLOMMJDKHKP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(oLOMMJDKHKPBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

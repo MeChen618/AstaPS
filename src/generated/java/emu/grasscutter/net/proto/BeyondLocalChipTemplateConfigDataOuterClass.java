@@ -677,7 +677,7 @@ public final class BeyondLocalChipTemplateConfigDataOuterClass extends com.googl
           gDGDBLJIBCP_.makeImmutable();
           result.gDGDBLJIBCP_ = gDGDBLJIBCP_;
         } else {
-          result.gDGDBLJIBCP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(gDGDBLJIBCPBuilder_.buildProtobufList());
+          result.gDGDBLJIBCP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(gDGDBLJIBCPBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

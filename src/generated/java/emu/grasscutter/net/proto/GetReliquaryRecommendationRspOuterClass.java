@@ -750,7 +750,7 @@ public final class GetReliquaryRecommendationRspOuterClass extends com.google.pr
           reliquaryList_.makeImmutable();
           result.reliquaryList_ = reliquaryList_;
         } else {
-          result.reliquaryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(reliquaryListBuilder_.buildProtobufList());
+          result.reliquaryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(reliquaryListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -766,7 +766,7 @@ public final class GetReliquaryRecommendationRspOuterClass extends com.google.pr
           elementReliquaryList_.makeImmutable();
           result.elementReliquaryList_ = elementReliquaryList_;
         } else {
-          result.elementReliquaryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(elementReliquaryListBuilder_.buildProtobufList());
+          result.elementReliquaryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(elementReliquaryListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {

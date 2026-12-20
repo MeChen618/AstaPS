@@ -462,7 +462,7 @@ public final class BeyondLocalUiTextContentDataOuterClass extends com.google.pro
           fGDKHGEHOBC_.makeImmutable();
           result.fGDKHGEHOBC_ = fGDKHGEHOBC_;
         } else {
-          result.fGDKHGEHOBC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(fGDKHGEHOBCBuilder_.buildProtobufList());
+          result.fGDKHGEHOBC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(fGDKHGEHOBCBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -725,7 +725,7 @@ public final class LanternRiteStartFireworksReformRspOuterClass extends com.goog
           factorInfoList_.makeImmutable();
           result.factorInfoList_ = factorInfoList_;
         } else {
-          result.factorInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(factorInfoListBuilder_.buildProtobufList());
+          result.factorInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(factorInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
@@ -733,7 +733,7 @@ public final class LanternRiteStartFireworksReformRspOuterClass extends com.goog
           skillInfoList_.makeImmutable();
           result.skillInfoList_ = skillInfoList_;
         } else {
-          result.skillInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(skillInfoListBuilder_.buildProtobufList());
+          result.skillInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(skillInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

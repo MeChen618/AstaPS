@@ -395,7 +395,7 @@ public final class FurnitureMakeSlotOuterClass extends com.google.protobuf.Gener
           furnitureMakeDataList_.makeImmutable();
           result.furnitureMakeDataList_ = furnitureMakeDataList_;
         } else {
-          result.furnitureMakeDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(furnitureMakeDataListBuilder_.buildProtobufList());
+          result.furnitureMakeDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(furnitureMakeDataListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

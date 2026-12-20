@@ -424,7 +424,7 @@ public final class DDPBGKMMNJEOuterClass extends com.google.protobuf.GeneratedFi
           jKAIGJCACDK_.makeImmutable();
           result.jKAIGJCACDK_ = jKAIGJCACDK_;
         } else {
-          result.jKAIGJCACDK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(jKAIGJCACDKBuilder_.buildProtobufList());
+          result.jKAIGJCACDK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(jKAIGJCACDKBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

@@ -635,7 +635,7 @@ public final class TpsMercenariesBattleDataOuterClass extends com.google.protobu
           hBNDJOFGLNO_.makeImmutable();
           result.hBNDJOFGLNO_ = hBNDJOFGLNO_;
         } else {
-          result.hBNDJOFGLNO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(hBNDJOFGLNOBuilder_.buildProtobufList());
+          result.hBNDJOFGLNO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(hBNDJOFGLNOBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

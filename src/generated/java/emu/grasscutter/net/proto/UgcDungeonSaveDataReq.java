@@ -588,7 +588,7 @@ public final class UgcDungeonSaveDataReq extends com.google.protobuf.GeneratedFi
           roomList_.makeImmutable();
           result.roomList_ = roomList_;
         } else {
-          result.roomList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(roomListBuilder_.buildProtobufList());
+          result.roomList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(roomListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

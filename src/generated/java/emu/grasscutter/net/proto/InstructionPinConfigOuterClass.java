@@ -920,7 +920,7 @@ public final class InstructionPinConfigOuterClass extends com.google.protobuf.Ge
           tagList_.makeImmutable();
           result.tagList_ = tagList_;
         } else {
-          result.tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(tagListBuilder_.buildProtobufList());
+          result.tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(tagListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
@@ -928,7 +928,7 @@ public final class InstructionPinConfigOuterClass extends com.google.protobuf.Ge
           dAFKBCJFIFD_.makeImmutable();
           result.dAFKBCJFIFD_ = dAFKBCJFIFD_;
         } else {
-          result.dAFKBCJFIFD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dAFKBCJFIFDBuilder_.buildProtobufList());
+          result.dAFKBCJFIFD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(dAFKBCJFIFDBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {

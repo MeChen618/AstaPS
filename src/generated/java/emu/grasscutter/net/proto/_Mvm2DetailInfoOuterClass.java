@@ -478,7 +478,7 @@ public final class _Mvm2DetailInfoOuterClass extends com.google.protobuf.Generat
           dBGPOMJFHGI_.makeImmutable();
           result.dBGPOMJFHGI_ = dBGPOMJFHGI_;
         } else {
-          result.dBGPOMJFHGI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dBGPOMJFHGIBuilder_.buildProtobufList());
+          result.dBGPOMJFHGI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(dBGPOMJFHGIBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

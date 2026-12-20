@@ -843,7 +843,7 @@ public final class CooperateChallengeInfo extends com.google.protobuf.GeneratedF
             gCCNFAJDJHI_.makeImmutable();
             result.gCCNFAJDJHI_ = gCCNFAJDJHI_;
           } else {
-            result.gCCNFAJDJHI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(gCCNFAJDJHIBuilder_.buildProtobufList());
+            result.gCCNFAJDJHI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(gCCNFAJDJHIBuilder_.buildProtobufList());
           }
           }
           result.bitField0_ |= to_bitField0_;
@@ -2199,7 +2199,7 @@ public final class CooperateChallengeInfo extends com.google.protobuf.GeneratedF
           levelInfoList_.makeImmutable();
           result.levelInfoList_ = levelInfoList_;
         } else {
-          result.levelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(levelInfoListBuilder_.buildProtobufList());
+          result.levelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(levelInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -2211,7 +2211,7 @@ public final class CooperateChallengeInfo extends com.google.protobuf.GeneratedF
           playerInfoList_.makeImmutable();
           result.playerInfoList_ = playerInfoList_;
         } else {
-          result.playerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(playerInfoListBuilder_.buildProtobufList());
+          result.playerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(playerInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {

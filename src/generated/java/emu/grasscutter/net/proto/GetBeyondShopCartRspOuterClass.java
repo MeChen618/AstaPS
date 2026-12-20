@@ -436,7 +436,7 @@ public final class GetBeyondShopCartRspOuterClass extends com.google.protobuf.Ge
           cartGoodsList_.makeImmutable();
           result.cartGoodsList_ = cartGoodsList_;
         } else {
-          result.cartGoodsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cartGoodsListBuilder_.buildProtobufList());
+          result.cartGoodsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(cartGoodsListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

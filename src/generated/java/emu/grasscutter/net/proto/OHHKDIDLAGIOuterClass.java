@@ -428,7 +428,7 @@ public final class OHHKDIDLAGIOuterClass extends com.google.protobuf.GeneratedFi
           nodeList_.makeImmutable();
           result.nodeList_ = nodeList_;
         } else {
-          result.nodeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(nodeListBuilder_.buildProtobufList());
+          result.nodeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(nodeListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

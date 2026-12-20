@@ -428,7 +428,7 @@ public final class BlessingGetFriendPicListRspOuterClass extends com.google.prot
           friendPicDataList_.makeImmutable();
           result.friendPicDataList_ = friendPicDataList_;
         } else {
-          result.friendPicDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(friendPicDataListBuilder_.buildProtobufList());
+          result.friendPicDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(friendPicDataListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

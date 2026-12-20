@@ -535,7 +535,7 @@ public final class AutoChessInLevelStartChallengeRspOuterClass extends com.googl
           pALFOCBDJMB_.makeImmutable();
           result.pALFOCBDJMB_ = pALFOCBDJMB_;
         } else {
-          result.pALFOCBDJMB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(pALFOCBDJMBBuilder_.buildProtobufList());
+          result.pALFOCBDJMB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(pALFOCBDJMBBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

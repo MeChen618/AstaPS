@@ -403,7 +403,7 @@ public final class BeyondActivityScheduleInfoNotify extends com.google.protobuf.
           activityScheduleList_.makeImmutable();
           result.activityScheduleList_ = activityScheduleList_;
         } else {
-          result.activityScheduleList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(activityScheduleListBuilder_.buildProtobufList());
+          result.activityScheduleList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(activityScheduleListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

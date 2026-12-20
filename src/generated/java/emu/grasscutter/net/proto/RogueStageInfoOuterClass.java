@@ -896,7 +896,7 @@ public final class RogueStageInfoOuterClass extends com.google.protobuf.Generate
           runeRecordList_.makeImmutable();
           result.runeRecordList_ = runeRecordList_;
         } else {
-          result.runeRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(runeRecordListBuilder_.buildProtobufList());
+          result.runeRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(runeRecordListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000800) != 0)) {

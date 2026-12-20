@@ -672,7 +672,7 @@ public final class _SceneGalleryFungusFighterV3InfoOuterClass extends com.google
           kGFEPBOEOFF_.makeImmutable();
           result.kGFEPBOEOFF_ = kGFEPBOEOFF_;
         } else {
-          result.kGFEPBOEOFF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(kGFEPBOEOFFBuilder_.buildProtobufList());
+          result.kGFEPBOEOFF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(kGFEPBOEOFFBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

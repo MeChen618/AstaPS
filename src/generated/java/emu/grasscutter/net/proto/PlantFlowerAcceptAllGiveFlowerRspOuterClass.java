@@ -461,7 +461,7 @@ public final class PlantFlowerAcceptAllGiveFlowerRspOuterClass extends com.googl
           acceptFlowerResultInfoList_.makeImmutable();
           result.acceptFlowerResultInfoList_ = acceptFlowerResultInfoList_;
         } else {
-          result.acceptFlowerResultInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(acceptFlowerResultInfoListBuilder_.buildProtobufList());
+          result.acceptFlowerResultInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(acceptFlowerResultInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

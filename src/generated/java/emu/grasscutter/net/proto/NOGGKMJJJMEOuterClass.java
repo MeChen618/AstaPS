@@ -620,7 +620,7 @@ public final class NOGGKMJJJMEOuterClass extends com.google.protobuf.GeneratedFi
           eFIELLHECEH_.makeImmutable();
           result.eFIELLHECEH_ = eFIELLHECEH_;
         } else {
-          result.eFIELLHECEH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eFIELLHECEHBuilder_.buildProtobufList());
+          result.eFIELLHECEH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(eFIELLHECEHBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

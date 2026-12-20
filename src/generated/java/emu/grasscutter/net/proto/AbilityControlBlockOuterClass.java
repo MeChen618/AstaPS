@@ -395,7 +395,7 @@ public final class AbilityControlBlockOuterClass extends com.google.protobuf.Gen
           abilityEmbryoList_.makeImmutable();
           result.abilityEmbryoList_ = abilityEmbryoList_;
         } else {
-          result.abilityEmbryoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(abilityEmbryoListBuilder_.buildProtobufList());
+          result.abilityEmbryoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(abilityEmbryoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -853,7 +853,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
           serverBuffList_.makeImmutable();
           result.serverBuffList_ = serverBuffList_;
         } else {
-          result.serverBuffList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(serverBuffListBuilder_.buildProtobufList());
+          result.serverBuffList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(serverBuffListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -869,7 +869,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
           weaponList_.makeImmutable();
           result.weaponList_ = weaponList_;
         } else {
-          result.weaponList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(weaponListBuilder_.buildProtobufList());
+          result.weaponList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(weaponListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {

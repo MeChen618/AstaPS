@@ -461,7 +461,7 @@ public final class PlantFlowerGetFriendFlowerWishListRspOuterClass extends com.g
           friendFlowerWishList_.makeImmutable();
           result.friendFlowerWishList_ = friendFlowerWishList_;
         } else {
-          result.friendFlowerWishList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(friendFlowerWishListBuilder_.buildProtobufList());
+          result.friendFlowerWishList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(friendFlowerWishListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

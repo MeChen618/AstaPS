@@ -479,7 +479,7 @@ public final class PlayerWorldSceneInfoListNotifyOuterClass extends com.google.p
           infoList_.makeImmutable();
           result.infoList_ = infoList_;
         } else {
-          result.infoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(infoListBuilder_.buildProtobufList());
+          result.infoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(infoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

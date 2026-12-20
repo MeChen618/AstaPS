@@ -395,7 +395,7 @@ public final class BeyondLocalEquipStuffBagConfigTemplateDataOuterClass extends 
           hHIMOGAHDPD_.makeImmutable();
           result.hHIMOGAHDPD_ = hHIMOGAHDPD_;
         } else {
-          result.hHIMOGAHDPD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(hHIMOGAHDPDBuilder_.buildProtobufList());
+          result.hHIMOGAHDPD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(hHIMOGAHDPDBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

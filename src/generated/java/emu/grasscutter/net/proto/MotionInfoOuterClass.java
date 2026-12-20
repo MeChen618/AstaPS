@@ -976,7 +976,7 @@ public final class MotionInfoOuterClass extends com.google.protobuf.GeneratedFil
           params_.makeImmutable();
           result.params_ = params_;
         } else {
-          result.params_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(paramsBuilder_.buildProtobufList());
+          result.params_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(paramsBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {

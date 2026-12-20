@@ -494,7 +494,7 @@ public final class AnecdoteConflictInfo extends com.google.protobuf.GeneratedFil
           AnecdoteConflictQuestList_.makeImmutable();
           result.AnecdoteConflictQuestList_ = AnecdoteConflictQuestList_;
         } else {
-          result.AnecdoteConflictQuestList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(AnecdoteConflictQuestListBuilder_.buildProtobufList());
+          result.AnecdoteConflictQuestList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(AnecdoteConflictQuestListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -502,7 +502,7 @@ public final class AnecdoteConflictInfo extends com.google.protobuf.GeneratedFil
           AnecdoteConflictOtherList_.makeImmutable();
           result.AnecdoteConflictOtherList_ = AnecdoteConflictOtherList_;
         } else {
-          result.AnecdoteConflictOtherList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(AnecdoteConflictOtherListBuilder_.buildProtobufList());
+          result.AnecdoteConflictOtherList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(AnecdoteConflictOtherListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

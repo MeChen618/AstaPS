@@ -576,7 +576,7 @@ public final class BeyondLocalChipDlcTrialDataOuterClass extends com.google.prot
           mFMOOBKABEM_.makeImmutable();
           result.mFMOOBKABEM_ = mFMOOBKABEM_;
         } else {
-          result.mFMOOBKABEM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mFMOOBKABEMBuilder_.buildProtobufList());
+          result.mFMOOBKABEM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(mFMOOBKABEMBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

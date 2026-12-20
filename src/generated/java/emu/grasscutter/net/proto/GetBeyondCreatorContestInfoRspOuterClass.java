@@ -436,7 +436,7 @@ public final class GetBeyondCreatorContestInfoRspOuterClass extends com.google.p
           hPDNPFNDPDG_.makeImmutable();
           result.hPDNPFNDPDG_ = hPDNPFNDPDG_;
         } else {
-          result.hPDNPFNDPDG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(hPDNPFNDPDGBuilder_.buildProtobufList());
+          result.hPDNPFNDPDG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(hPDNPFNDPDGBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

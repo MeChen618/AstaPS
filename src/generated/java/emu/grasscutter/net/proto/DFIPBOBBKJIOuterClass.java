@@ -817,7 +817,7 @@ public final class DFIPBOBBKJIOuterClass extends com.google.protobuf.GeneratedFi
           ePHHJBOJBCK_.makeImmutable();
           result.ePHHJBOJBCK_ = ePHHJBOJBCK_;
         } else {
-          result.ePHHJBOJBCK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(ePHHJBOJBCKBuilder_.buildProtobufList());
+          result.ePHHJBOJBCK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(ePHHJBOJBCKBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

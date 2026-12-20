@@ -728,7 +728,7 @@ public final class PathfindingEnterSceneReqOuterClass extends com.google.protobu
           obstacles_.makeImmutable();
           result.obstacles_ = obstacles_;
         } else {
-          result.obstacles_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(obstaclesBuilder_.buildProtobufList());
+          result.obstacles_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(obstaclesBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -744,7 +744,7 @@ public final class PathfindingEnterSceneReqOuterClass extends com.google.protobu
           oBOMHHMCJNC_.makeImmutable();
           result.oBOMHHMCJNC_ = oBOMHHMCJNC_;
         } else {
-          result.oBOMHHMCJNC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(oBOMHHMCJNCBuilder_.buildProtobufList());
+          result.oBOMHHMCJNC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(oBOMHHMCJNCBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {

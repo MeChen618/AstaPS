@@ -469,7 +469,7 @@ public final class AquariumDivingTaskInfo extends com.google.protobuf.GeneratedF
           TaskProgressPairList_.makeImmutable();
           result.TaskProgressPairList_ = TaskProgressPairList_;
         } else {
-          result.TaskProgressPairList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(TaskProgressPairListBuilder_.buildProtobufList());
+          result.TaskProgressPairList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(TaskProgressPairListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

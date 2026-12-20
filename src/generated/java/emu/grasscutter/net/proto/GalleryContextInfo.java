@@ -395,7 +395,7 @@ public final class GalleryContextInfo extends com.google.protobuf.GeneratedFile 
           dataList_.makeImmutable();
           result.dataList_ = dataList_;
         } else {
-          result.dataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dataListBuilder_.buildProtobufList());
+          result.dataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(dataListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

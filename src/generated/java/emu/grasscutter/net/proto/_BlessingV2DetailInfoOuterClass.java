@@ -624,7 +624,7 @@ public final class _BlessingV2DetailInfoOuterClass extends com.google.protobuf.G
           nPIEBLNJDKP_.makeImmutable();
           result.nPIEBLNJDKP_ = nPIEBLNJDKP_;
         } else {
-          result.nPIEBLNJDKP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(nPIEBLNJDKPBuilder_.buildProtobufList());
+          result.nPIEBLNJDKP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(nPIEBLNJDKPBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {

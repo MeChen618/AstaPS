@@ -586,7 +586,7 @@ public final class ReliquaryLockSchemeOuterClass extends com.google.protobuf.Gen
           mainPropFilterList_.makeImmutable();
           result.mainPropFilterList_ = mainPropFilterList_;
         } else {
-          result.mainPropFilterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mainPropFilterListBuilder_.buildProtobufList());
+          result.mainPropFilterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(mainPropFilterListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -598,7 +598,7 @@ public final class ReliquaryLockSchemeOuterClass extends com.google.protobuf.Gen
           appendPropFilterList_.makeImmutable();
           result.appendPropFilterList_ = appendPropFilterList_;
         } else {
-          result.appendPropFilterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(appendPropFilterListBuilder_.buildProtobufList());
+          result.appendPropFilterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(appendPropFilterListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {

@@ -403,7 +403,7 @@ public final class FinishedParentQuestUpdateNotifyOuterClass extends com.google.
           parentQuestList_.makeImmutable();
           result.parentQuestList_ = parentQuestList_;
         } else {
-          result.parentQuestList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(parentQuestListBuilder_.buildProtobufList());
+          result.parentQuestList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(parentQuestListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -1600,7 +1600,7 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
             bJJCPMOMJKD_.makeImmutable();
             result.bJJCPMOMJKD_ = bJJCPMOMJKD_;
           } else {
-            result.bJJCPMOMJKD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(bJJCPMOMJKDBuilder_.buildProtobufList());
+            result.bJJCPMOMJKD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(bJJCPMOMJKDBuilder_.buildProtobufList());
           }
           }
           if (((from_bitField0_ & 0x00000100) != 0)) {
@@ -1616,7 +1616,7 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
             lFABGJJKJLO_.makeImmutable();
             result.lFABGJJKJLO_ = lFABGJJKJLO_;
           } else {
-            result.lFABGJJKJLO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(lFABGJJKJLOBuilder_.buildProtobufList());
+            result.lFABGJJKJLO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(lFABGJJKJLOBuilder_.buildProtobufList());
           }
           }
           if (((from_bitField0_ & 0x00000800) != 0)) {
@@ -1624,7 +1624,7 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
             bFNODDNDGCH_.makeImmutable();
             result.bFNODDNDGCH_ = bFNODDNDGCH_;
           } else {
-            result.bFNODDNDGCH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(bFNODDNDGCHBuilder_.buildProtobufList());
+            result.bFNODDNDGCH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(bFNODDNDGCHBuilder_.buildProtobufList());
           }
           }
           if (((from_bitField0_ & 0x00001000) != 0)) {
@@ -4256,7 +4256,7 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
           BeyondGachaInfoList_.makeImmutable();
           result.BeyondGachaInfoList_ = BeyondGachaInfoList_;
         } else {
-          result.BeyondGachaInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(BeyondGachaInfoListBuilder_.buildProtobufList());
+          result.BeyondGachaInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(BeyondGachaInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

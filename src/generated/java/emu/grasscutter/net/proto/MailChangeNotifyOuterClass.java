@@ -582,7 +582,7 @@ public final class MailChangeNotifyOuterClass extends com.google.protobuf.Genera
           ChangeMailList_.makeImmutable();
           result.ChangeMailList_ = ChangeMailList_;
         } else {
-          result.ChangeMailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(ChangeMailListBuilder_.buildProtobufList());
+          result.ChangeMailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(ChangeMailListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -590,7 +590,7 @@ public final class MailChangeNotifyOuterClass extends com.google.protobuf.Genera
           mailList_.makeImmutable();
           result.mailList_ = mailList_;
         } else {
-          result.mailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mailListBuilder_.buildProtobufList());
+          result.mailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(mailListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -632,7 +632,7 @@ public final class BeyondMonsterSkillEditCardOuterClass extends com.google.proto
           events_.makeImmutable();
           result.events_ = events_;
         } else {
-          result.events_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eventsBuilder_.buildProtobufList());
+          result.events_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(eventsBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

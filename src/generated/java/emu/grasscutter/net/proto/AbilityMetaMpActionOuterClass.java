@@ -825,7 +825,7 @@ public final class AbilityMetaMpActionOuterClass extends com.google.protobuf.Gen
             bFNBJPDFFIJ_.makeImmutable();
             result.bFNBJPDFFIJ_ = bFNBJPDFFIJ_;
           } else {
-            result.bFNBJPDFFIJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(bFNBJPDFFIJBuilder_.buildProtobufList());
+            result.bFNBJPDFFIJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(bFNBJPDFFIJBuilder_.buildProtobufList());
           }
           }
           if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -833,7 +833,7 @@ public final class AbilityMetaMpActionOuterClass extends com.google.protobuf.Gen
             cFMOAKNPGNE_.makeImmutable();
             result.cFMOAKNPGNE_ = cFMOAKNPGNE_;
           } else {
-            result.cFMOAKNPGNE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cFMOAKNPGNEBuilder_.buildProtobufList());
+            result.cFMOAKNPGNE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(cFMOAKNPGNEBuilder_.buildProtobufList());
           }
           }
           if (((from_bitField0_ & 0x00000010) != 0)) {

@@ -6,6 +6,7 @@ import emu.grasscutter.net.packet.PacketOpcodes;
 import emu.grasscutter.net.proto.AbilityMetaUpdateTpsWeaponAmmunitionOuterClass.AbilityMetaUpdateTpsWeaponAmmunition;
 import emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfo;
 import emu.grasscutter.net.proto.AvatarEnterSceneInfoOuterClass.AvatarEnterSceneInfo;
+import emu.grasscutter.net.proto.AvatarEquipAffixInfoOuterClass.AvatarEquipAffixInfo;
 import emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo;
 import emu.grasscutter.net.proto.BeyondLocalRoleStatusSlotDataOuterClass.BeyondLocalRoleStatusSlotData;
 import emu.grasscutter.net.proto.BirthdayOuterClass.Birthday;
@@ -15,6 +16,7 @@ import emu.grasscutter.net.proto.SceneTeamAvatarOuterClass.SceneTeamAvatar;
 import emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo;
 import emu.grasscutter.net.proto.TpsEquipChangeNotifyOuterClass.TpsEquipChangeNotify;
 import emu.grasscutter.net.proto.TpsWeapon._TpsWeapon;
+import emu.grasscutter.tools.protocol.SerializableProtobufList;
 import java.util.HexFormat;
 import java.util.List;
 import org.junit.jupiter.api.Test;
@@ -85,5 +87,44 @@ public final class ProtocolGenerationTest {
         assertEquals(List.of(5001, 5003), request.getActivityIdListList());
 
         assertEquals(4, ActivityInfo.getDescriptor().findFieldByName("meet_cond_list").getNumber());
+    }
+
+    @Test
+    public void nestedBuilderListBuildDoesNotAliasTheBuiltMessage() {
+        var avatarBuilder = AvatarInfo.newBuilder();
+        avatarBuilder
+                .addEquipAffixListBuilder()
+                .setEquipAffixId(100)
+                .setLeftCdTime(20);
+
+        var original = avatarBuilder.build();
+        original.getSerializedSize(); // Cache the original message size before creating a child builder.
+        assertEquals(1, original.getEquipAffixListCount());
+
+        var modified =
+                original.toBuilder()
+                        .addEquipAffixList(
+                                AvatarEquipAffixInfo.newBuilder()
+                                        .setEquipAffixId(200)
+                                        .setLeftCdTime(40))
+                        .build();
+
+        assertEquals(1, original.getEquipAffixListCount());
+        assertEquals(100, original.getEquipAffixList(0).getEquipAffixId());
+        assertEquals(2, modified.getEquipAffixListCount());
+        assertEquals(200, modified.getEquipAffixList(1).getEquipAffixId());
+    }
+
+    @Test
+    public void mutableCopyStillCreatesAModifiableList() {
+        var immutable =
+                SerializableProtobufList.makeImmutableCopy(
+                        SerializableProtobufList.<AvatarEquipAffixInfo>emptyList(
+                                AvatarEquipAffixInfo.class));
+        var mutable = SerializableProtobufList.makeMutableCopy(immutable);
+
+        mutable.add(AvatarEquipAffixInfo.getDefaultInstance());
+        assertEquals(1, mutable.size());
+        assertEquals(false, immutable.isModifiable());
     }
 }

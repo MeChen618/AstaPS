@@ -437,7 +437,7 @@ public final class BeyondCostumeEmojiSaveReqOuterClass extends com.google.protob
           expressionInfoList_.makeImmutable();
           result.expressionInfoList_ = expressionInfoList_;
         } else {
-          result.expressionInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(expressionInfoListBuilder_.buildProtobufList());
+          result.expressionInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(expressionInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

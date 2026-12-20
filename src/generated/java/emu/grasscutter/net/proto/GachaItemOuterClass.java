@@ -638,7 +638,7 @@ public final class GachaItemOuterClass extends com.google.protobuf.GeneratedFile
           transferItems_.makeImmutable();
           result.transferItems_ = transferItems_;
         } else {
-          result.transferItems_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(transferItemsBuilder_.buildProtobufList());
+          result.transferItems_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(transferItemsBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -650,7 +650,7 @@ public final class GachaItemOuterClass extends com.google.protobuf.GeneratedFile
           tokenItemList_.makeImmutable();
           result.tokenItemList_ = tokenItemList_;
         } else {
-          result.tokenItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(tokenItemListBuilder_.buildProtobufList());
+          result.tokenItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(tokenItemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {

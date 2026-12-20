@@ -403,7 +403,7 @@ public final class QuestListNotifyOuterClass extends com.google.protobuf.Generat
           questList_.makeImmutable();
           result.questList_ = questList_;
         } else {
-          result.questList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(questListBuilder_.buildProtobufList());
+          result.questList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(questListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

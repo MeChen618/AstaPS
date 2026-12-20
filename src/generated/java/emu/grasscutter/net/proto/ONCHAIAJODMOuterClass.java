@@ -424,7 +424,7 @@ public final class ONCHAIAJODMOuterClass extends com.google.protobuf.GeneratedFi
           mBHDELFHOKJ_.makeImmutable();
           result.mBHDELFHOKJ_ = mBHDELFHOKJ_;
         } else {
-          result.mBHDELFHOKJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mBHDELFHOKJBuilder_.buildProtobufList());
+          result.mBHDELFHOKJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(mBHDELFHOKJBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

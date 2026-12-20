@@ -395,7 +395,7 @@ public final class CharAmusementDetailInfoOuterClass extends com.google.protobuf
           stageDataList_.makeImmutable();
           result.stageDataList_ = stageDataList_;
         } else {
-          result.stageDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(stageDataListBuilder_.buildProtobufList());
+          result.stageDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(stageDataListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

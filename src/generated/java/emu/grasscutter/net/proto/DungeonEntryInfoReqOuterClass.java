@@ -503,7 +503,7 @@ public final class DungeonEntryInfoReqOuterClass extends com.google.protobuf.Gen
           scenePointIdList_.makeImmutable();
           result.scenePointIdList_ = scenePointIdList_;
         } else {
-          result.scenePointIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(scenePointIdListBuilder_.buildProtobufList());
+          result.scenePointIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(scenePointIdListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

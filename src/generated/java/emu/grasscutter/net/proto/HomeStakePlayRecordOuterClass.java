@@ -428,7 +428,7 @@ public final class HomeStakePlayRecordOuterClass extends com.google.protobuf.Gen
           engagedPlayerInfoList_.makeImmutable();
           result.engagedPlayerInfoList_ = engagedPlayerInfoList_;
         } else {
-          result.engagedPlayerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(engagedPlayerInfoListBuilder_.buildProtobufList());
+          result.engagedPlayerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(engagedPlayerInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

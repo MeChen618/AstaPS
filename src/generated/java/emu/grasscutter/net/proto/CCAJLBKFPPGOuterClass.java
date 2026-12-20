@@ -980,7 +980,7 @@ public final class CCAJLBKFPPGOuterClass extends com.google.protobuf.GeneratedFi
           FlagInfoList_.makeImmutable();
           result.FlagInfoList_ = FlagInfoList_;
         } else {
-          result.FlagInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(FlagInfoListBuilder_.buildProtobufList());
+          result.FlagInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(FlagInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -992,7 +992,7 @@ public final class CCAJLBKFPPGOuterClass extends com.google.protobuf.GeneratedFi
           teamInfoList_.makeImmutable();
           result.teamInfoList_ = teamInfoList_;
         } else {
-          result.teamInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(teamInfoListBuilder_.buildProtobufList());
+          result.teamInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(teamInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
@@ -1000,7 +1000,7 @@ public final class CCAJLBKFPPGOuterClass extends com.google.protobuf.GeneratedFi
           MonsterCardList_.makeImmutable();
           result.MonsterCardList_ = MonsterCardList_;
         } else {
-          result.MonsterCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(MonsterCardListBuilder_.buildProtobufList());
+          result.MonsterCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(MonsterCardListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {

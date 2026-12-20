@@ -525,7 +525,7 @@ public final class BeyondClientMultiLanguageConfigOuterClass extends com.google.
           infoList_.makeImmutable();
           result.infoList_ = infoList_;
         } else {
-          result.infoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(infoListBuilder_.buildProtobufList());
+          result.infoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(infoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

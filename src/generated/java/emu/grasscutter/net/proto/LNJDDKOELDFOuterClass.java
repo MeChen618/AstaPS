@@ -395,7 +395,7 @@ public final class LNJDDKOELDFOuterClass extends com.google.protobuf.GeneratedFi
           tagList_.makeImmutable();
           result.tagList_ = tagList_;
         } else {
-          result.tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(tagListBuilder_.buildProtobufList());
+          result.tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(tagListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

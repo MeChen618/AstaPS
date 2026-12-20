@@ -478,7 +478,7 @@ public final class FriendRankGroup extends com.google.protobuf.GeneratedFile {
           RankRecordBriefList_.makeImmutable();
           result.RankRecordBriefList_ = RankRecordBriefList_;
         } else {
-          result.RankRecordBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(RankRecordBriefListBuilder_.buildProtobufList());
+          result.RankRecordBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(RankRecordBriefListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

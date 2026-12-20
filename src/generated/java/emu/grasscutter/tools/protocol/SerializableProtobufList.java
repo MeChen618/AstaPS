@@ -55,6 +55,18 @@ public class SerializableProtobufList<E extends Serializable>
         return new SerializableProtobufList<>(copy, true);
     }
 
+    public static <E extends Serializable> SerializableProtobufList<E> makeImmutableCopy(
+            Internal.ProtobufList<E> source) {
+        var copy = new ArrayList<E>(source.size());
+        copy.addAll(source);
+        return new SerializableProtobufList<>(copy, false);
+    }
+
+    public static <E extends Serializable> SerializableProtobufList<E> fromImmutable(
+            Internal.ProtobufList<E> source) {
+        return makeImmutableCopy(source);
+    }
+
     public static <E extends Serializable> SerializableProtobufList<E> makeMutableCopy(
             Internal.ProtobufList<E> source) {
         return from(source);

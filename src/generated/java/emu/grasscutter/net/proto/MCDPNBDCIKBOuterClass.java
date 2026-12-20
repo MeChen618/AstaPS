@@ -989,7 +989,7 @@ public final class MCDPNBDCIKBOuterClass extends com.google.protobuf.GeneratedFi
           paramList_.makeImmutable();
           result.paramList_ = paramList_;
         } else {
-          result.paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(paramListBuilder_.buildProtobufList());
+          result.paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(paramListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {

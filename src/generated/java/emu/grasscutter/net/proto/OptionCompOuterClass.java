@@ -494,7 +494,7 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
           colliderList_.makeImmutable();
           result.colliderList_ = colliderList_;
         } else {
-          result.colliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(colliderListBuilder_.buildProtobufList());
+          result.colliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(colliderListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -502,7 +502,7 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
           optionList_.makeImmutable();
           result.optionList_ = optionList_;
         } else {
-          result.optionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(optionListBuilder_.buildProtobufList());
+          result.optionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(optionListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

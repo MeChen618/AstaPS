@@ -494,7 +494,7 @@ public final class PBNavMeshTileOuterClass extends com.google.protobuf.Generated
           vecs_.makeImmutable();
           result.vecs_ = vecs_;
         } else {
-          result.vecs_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(vecsBuilder_.buildProtobufList());
+          result.vecs_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(vecsBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -502,7 +502,7 @@ public final class PBNavMeshTileOuterClass extends com.google.protobuf.Generated
           polys_.makeImmutable();
           result.polys_ = polys_;
         } else {
-          result.polys_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(polysBuilder_.buildProtobufList());
+          result.polys_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(polysBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

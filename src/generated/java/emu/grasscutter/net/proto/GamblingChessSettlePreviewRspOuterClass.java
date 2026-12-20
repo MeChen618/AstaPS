@@ -461,7 +461,7 @@ public final class GamblingChessSettlePreviewRspOuterClass extends com.google.pr
           SettleList_.makeImmutable();
           result.SettleList_ = SettleList_;
         } else {
-          result.SettleList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(SettleListBuilder_.buildProtobufList());
+          result.SettleList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(SettleListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

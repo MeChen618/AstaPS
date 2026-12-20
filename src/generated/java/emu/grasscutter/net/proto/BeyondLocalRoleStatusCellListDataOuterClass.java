@@ -471,7 +471,7 @@ public final class BeyondLocalRoleStatusCellListDataOuterClass extends com.googl
           editData_.makeImmutable();
           result.editData_ = editData_;
         } else {
-          result.editData_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(editDataBuilder_.buildProtobufList());
+          result.editData_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(editDataBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

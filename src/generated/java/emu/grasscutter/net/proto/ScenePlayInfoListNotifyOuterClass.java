@@ -403,7 +403,7 @@ public final class ScenePlayInfoListNotifyOuterClass extends com.google.protobuf
           playInfoList_.makeImmutable();
           result.playInfoList_ = playInfoList_;
         } else {
-          result.playInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(playInfoListBuilder_.buildProtobufList());
+          result.playInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(playInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

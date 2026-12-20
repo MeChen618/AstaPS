@@ -649,7 +649,7 @@ public final class _SceneGalleryHideAndSeekV4InfoOuterClass extends com.google.p
           dGIEHJFJAPP_.makeImmutable();
           result.dGIEHJFJAPP_ = dGIEHJFJAPP_;
         } else {
-          result.dGIEHJFJAPP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dGIEHJFJAPPBuilder_.buildProtobufList());
+          result.dGIEHJFJAPP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(dGIEHJFJAPPBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -661,7 +661,7 @@ public final class _SceneGalleryHideAndSeekV4InfoOuterClass extends com.google.p
           gOBNDKNHIKF_.makeImmutable();
           result.gOBNDKNHIKF_ = gOBNDKNHIKF_;
         } else {
-          result.gOBNDKNHIKF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(gOBNDKNHIKFBuilder_.buildProtobufList());
+          result.gOBNDKNHIKF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(gOBNDKNHIKFBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -428,7 +428,7 @@ public final class PGLIOBMPGNMOuterClass extends com.google.protobuf.GeneratedFi
           eAODHOFBLAI_.makeImmutable();
           result.eAODHOFBLAI_ = eAODHOFBLAI_;
         } else {
-          result.eAODHOFBLAI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eAODHOFBLAIBuilder_.buildProtobufList());
+          result.eAODHOFBLAI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(eAODHOFBLAIBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

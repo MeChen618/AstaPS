@@ -554,7 +554,7 @@ public final class ArenaChallengeFinishNotifyOuterClass extends com.google.proto
           childChallengeList_.makeImmutable();
           result.childChallengeList_ = childChallengeList_;
         } else {
-          result.childChallengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(childChallengeListBuilder_.buildProtobufList());
+          result.childChallengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(childChallengeListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {

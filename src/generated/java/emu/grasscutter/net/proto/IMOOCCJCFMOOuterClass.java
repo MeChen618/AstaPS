@@ -531,7 +531,7 @@ public final class IMOOCCJCFMOOuterClass extends com.google.protobuf.GeneratedFi
           markList_.makeImmutable();
           result.markList_ = markList_;
         } else {
-          result.markList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(markListBuilder_.buildProtobufList());
+          result.markList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(markListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

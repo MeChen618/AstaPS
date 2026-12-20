@@ -1521,7 +1521,7 @@ public final class PhotoUnderseaDetailInfo extends com.google.protobuf.Generated
           levelInfoList_.makeImmutable();
           result.levelInfoList_ = levelInfoList_;
         } else {
-          result.levelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(levelInfoListBuilder_.buildProtobufList());
+          result.levelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(levelInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -1529,7 +1529,7 @@ public final class PhotoUnderseaDetailInfo extends com.google.protobuf.Generated
           objectInfoList_.makeImmutable();
           result.objectInfoList_ = objectInfoList_;
         } else {
-          result.objectInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(objectInfoListBuilder_.buildProtobufList());
+          result.objectInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(objectInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

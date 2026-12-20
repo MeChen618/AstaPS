@@ -395,7 +395,7 @@ public final class BeyondMPActionTriggerAttackEventPanelAttackTagOuterClass exte
           iDPMHGPFMIG_.makeImmutable();
           result.iDPMHGPFMIG_ = iDPMHGPFMIG_;
         } else {
-          result.iDPMHGPFMIG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(iDPMHGPFMIGBuilder_.buildProtobufList());
+          result.iDPMHGPFMIG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(iDPMHGPFMIGBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

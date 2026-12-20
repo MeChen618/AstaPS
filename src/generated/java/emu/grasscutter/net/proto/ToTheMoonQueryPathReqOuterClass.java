@@ -1009,7 +1009,7 @@ public final class ToTheMoonQueryPathReqOuterClass extends com.google.protobuf.G
           fBGIMHKFEAM_.makeImmutable();
           result.fBGIMHKFEAM_ = fBGIMHKFEAM_;
         } else {
-          result.fBGIMHKFEAM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(fBGIMHKFEAMBuilder_.buildProtobufList());
+          result.fBGIMHKFEAM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(fBGIMHKFEAMBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {

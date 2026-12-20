@@ -765,7 +765,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
           serverBuffList_.makeImmutable();
           result.serverBuffList_ = serverBuffList_;
         } else {
-          result.serverBuffList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(serverBuffListBuilder_.buildProtobufList());
+          result.serverBuffList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(serverBuffListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

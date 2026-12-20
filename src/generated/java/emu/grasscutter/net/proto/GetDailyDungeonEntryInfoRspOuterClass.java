@@ -436,7 +436,7 @@ public final class GetDailyDungeonEntryInfoRspOuterClass extends com.google.prot
           dailyDungeonInfoList_.makeImmutable();
           result.dailyDungeonInfoList_ = dailyDungeonInfoList_;
         } else {
-          result.dailyDungeonInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dailyDungeonInfoListBuilder_.buildProtobufList());
+          result.dailyDungeonInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(dailyDungeonInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

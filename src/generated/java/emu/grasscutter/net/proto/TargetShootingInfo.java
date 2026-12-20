@@ -600,7 +600,7 @@ public final class TargetShootingInfo extends com.google.protobuf.GeneratedFile 
           aOKOHIAPPOL_.makeImmutable();
           result.aOKOHIAPPOL_ = aOKOHIAPPOL_;
         } else {
-          result.aOKOHIAPPOL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(aOKOHIAPPOLBuilder_.buildProtobufList());
+          result.aOKOHIAPPOL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(aOKOHIAPPOLBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {

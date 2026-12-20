@@ -461,7 +461,7 @@ public final class SceneGalleryTargetShootingInfo extends com.google.protobuf.Ge
           pAIHGPKLFOB_.makeImmutable();
           result.pAIHGPKLFOB_ = pAIHGPKLFOB_;
         } else {
-          result.pAIHGPKLFOB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(pAIHGPKLFOBBuilder_.buildProtobufList());
+          result.pAIHGPKLFOB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(pAIHGPKLFOBBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -403,7 +403,7 @@ public final class DeshretObeliskChestInfoNotifyOuterClass extends com.google.pr
           chestInfoList_.makeImmutable();
           result.chestInfoList_ = chestInfoList_;
         } else {
-          result.chestInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(chestInfoListBuilder_.buildProtobufList());
+          result.chestInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(chestInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

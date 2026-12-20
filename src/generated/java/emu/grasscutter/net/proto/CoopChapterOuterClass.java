@@ -1257,7 +1257,7 @@ public final class CoopChapterOuterClass extends com.google.protobuf.GeneratedFi
           coopPointList_.makeImmutable();
           result.coopPointList_ = coopPointList_;
         } else {
-          result.coopPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(coopPointListBuilder_.buildProtobufList());
+          result.coopPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(coopPointListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -1269,7 +1269,7 @@ public final class CoopChapterOuterClass extends com.google.protobuf.GeneratedFi
           coopRewardList_.makeImmutable();
           result.coopRewardList_ = coopRewardList_;
         } else {
-          result.coopRewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(coopRewardListBuilder_.buildProtobufList());
+          result.coopRewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(coopRewardListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -1281,7 +1281,7 @@ public final class CoopChapterOuterClass extends com.google.protobuf.GeneratedFi
           coopCgList_.makeImmutable();
           result.coopCgList_ = coopCgList_;
         } else {
-          result.coopCgList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(coopCgListBuilder_.buildProtobufList());
+          result.coopCgList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(coopCgListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {

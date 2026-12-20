@@ -395,7 +395,7 @@ public final class CustomValueDutyExtra extends com.google.protobuf.GeneratedFil
           mDIGKJJAEAB_.makeImmutable();
           result.mDIGKJJAEAB_ = mDIGKJJAEAB_;
         } else {
-          result.mDIGKJJAEAB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mDIGKJJAEABBuilder_.buildProtobufList());
+          result.mDIGKJJAEAB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(mDIGKJJAEABBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -395,7 +395,7 @@ public final class BeyondLocalArchiveAsyncMsgCollectionOuterClass extends com.go
           templateList_.makeImmutable();
           result.templateList_ = templateList_;
         } else {
-          result.templateList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(templateListBuilder_.buildProtobufList());
+          result.templateList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(templateListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -395,7 +395,7 @@ public final class GCGMatchInfoOuterClass extends com.google.protobuf.GeneratedF
           playerList_.makeImmutable();
           result.playerList_ = playerList_;
         } else {
-          result.playerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(playerListBuilder_.buildProtobufList());
+          result.playerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(playerListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

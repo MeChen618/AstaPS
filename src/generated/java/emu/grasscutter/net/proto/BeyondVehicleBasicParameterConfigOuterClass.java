@@ -538,7 +538,7 @@ public final class BeyondVehicleBasicParameterConfigOuterClass extends com.googl
             eBCOEJPHBLF_.makeImmutable();
             result.eBCOEJPHBLF_ = eBCOEJPHBLF_;
           } else {
-            result.eBCOEJPHBLF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eBCOEJPHBLFBuilder_.buildProtobufList());
+            result.eBCOEJPHBLF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(eBCOEJPHBLFBuilder_.buildProtobufList());
           }
           }
           result.bitField0_ |= to_bitField0_;

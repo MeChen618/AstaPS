@@ -428,7 +428,7 @@ public final class KKOKGGFENKHOuterClass extends com.google.protobuf.GeneratedFi
           jIIENFCKJFM_.makeImmutable();
           result.jIIENFCKJFM_ = jIIENFCKJFM_;
         } else {
-          result.jIIENFCKJFM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(jIIENFCKJFMBuilder_.buildProtobufList());
+          result.jIIENFCKJFM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(jIIENFCKJFMBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

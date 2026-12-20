@@ -425,7 +425,7 @@ public final class BeyondUiWidgetVisibilityEditConfigOuterClass extends com.goog
           cOLEODKDAKL_.makeImmutable();
           result.cOLEODKDAKL_ = cOLEODKDAKL_;
         } else {
-          result.cOLEODKDAKL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cOLEODKDAKLBuilder_.buildProtobufList());
+          result.cOLEODKDAKL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(cOLEODKDAKLBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

@@ -1032,7 +1032,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
           destinationPos_.makeImmutable();
           result.destinationPos_ = destinationPos_;
         } else {
-          result.destinationPos_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(destinationPosBuilder_.buildProtobufList());
+          result.destinationPos_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(destinationPosBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {

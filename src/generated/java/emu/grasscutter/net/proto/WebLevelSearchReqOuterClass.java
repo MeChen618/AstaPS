@@ -1158,7 +1158,7 @@ public final class WebLevelSearchReqOuterClass extends com.google.protobuf.Gener
           filterGroupList_.makeImmutable();
           result.filterGroupList_ = filterGroupList_;
         } else {
-          result.filterGroupList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(filterGroupListBuilder_.buildProtobufList());
+          result.filterGroupList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(filterGroupListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {

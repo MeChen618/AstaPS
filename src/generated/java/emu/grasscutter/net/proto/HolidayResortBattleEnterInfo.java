@@ -454,7 +454,7 @@ public final class HolidayResortBattleEnterInfo extends com.google.protobuf.Gene
           avatarList_.makeImmutable();
           result.avatarList_ = avatarList_;
         } else {
-          result.avatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(avatarListBuilder_.buildProtobufList());
+          result.avatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(avatarListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

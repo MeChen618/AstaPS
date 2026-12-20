@@ -494,7 +494,7 @@ public final class RainbowPrinceDetailInfo extends com.google.protobuf.Generated
           iLDCIPFLGHF_.makeImmutable();
           result.iLDCIPFLGHF_ = iLDCIPFLGHF_;
         } else {
-          result.iLDCIPFLGHF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(iLDCIPFLGHFBuilder_.buildProtobufList());
+          result.iLDCIPFLGHF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(iLDCIPFLGHFBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -502,7 +502,7 @@ public final class RainbowPrinceDetailInfo extends com.google.protobuf.Generated
           pMCABPLJKPI_.makeImmutable();
           result.pMCABPLJKPI_ = pMCABPLJKPI_;
         } else {
-          result.pMCABPLJKPI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(pMCABPLJKPIBuilder_.buildProtobufList());
+          result.pMCABPLJKPI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(pMCABPLJKPIBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

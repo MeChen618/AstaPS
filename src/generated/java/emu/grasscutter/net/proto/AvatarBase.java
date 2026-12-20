@@ -507,7 +507,7 @@ public final class AvatarBase extends com.google.protobuf.GeneratedFile {
           bOMICELEBFN_.makeImmutable();
           result.bOMICELEBFN_ = bOMICELEBFN_;
         } else {
-          result.bOMICELEBFN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(bOMICELEBFNBuilder_.buildProtobufList());
+          result.bOMICELEBFN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(bOMICELEBFNBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

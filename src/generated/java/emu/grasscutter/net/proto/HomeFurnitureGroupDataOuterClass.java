@@ -424,7 +424,7 @@ public final class HomeFurnitureGroupDataOuterClass extends com.google.protobuf.
           virtualFurniureList_.makeImmutable();
           result.virtualFurniureList_ = virtualFurniureList_;
         } else {
-          result.virtualFurniureList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(virtualFurniureListBuilder_.buildProtobufList());
+          result.virtualFurniureList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(virtualFurniureListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

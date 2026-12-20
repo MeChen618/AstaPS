@@ -516,7 +516,7 @@ public final class MIIGEJNDEICOuterClass extends com.google.protobuf.GeneratedFi
           iPPLNFDNGDK_.makeImmutable();
           result.iPPLNFDNGDK_ = iPPLNFDNGDK_;
         } else {
-          result.iPPLNFDNGDK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(iPPLNFDNGDKBuilder_.buildProtobufList());
+          result.iPPLNFDNGDK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(iPPLNFDNGDKBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

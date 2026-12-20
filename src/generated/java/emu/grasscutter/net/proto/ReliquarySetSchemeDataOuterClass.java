@@ -527,7 +527,7 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
           defaultSchemeList_.makeImmutable();
           result.defaultSchemeList_ = defaultSchemeList_;
         } else {
-          result.defaultSchemeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(defaultSchemeListBuilder_.buildProtobufList());
+          result.defaultSchemeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(defaultSchemeListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -535,7 +535,7 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
           customSchemeList_.makeImmutable();
           result.customSchemeList_ = customSchemeList_;
         } else {
-          result.customSchemeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(customSchemeListBuilder_.buildProtobufList());
+          result.customSchemeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(customSchemeListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

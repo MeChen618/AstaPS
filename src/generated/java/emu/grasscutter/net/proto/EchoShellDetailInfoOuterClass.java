@@ -629,7 +629,7 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
           summerTimeDungeonList_.makeImmutable();
           result.summerTimeDungeonList_ = summerTimeDungeonList_;
         } else {
-          result.summerTimeDungeonList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(summerTimeDungeonListBuilder_.buildProtobufList());
+          result.summerTimeDungeonList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(summerTimeDungeonListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

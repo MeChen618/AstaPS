@@ -562,7 +562,7 @@ public final class GetReliquaryOfferPurchaseInfoNotifyOuterClass extends com.goo
           purchaseRecordList_.makeImmutable();
           result.purchaseRecordList_ = purchaseRecordList_;
         } else {
-          result.purchaseRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(purchaseRecordListBuilder_.buildProtobufList());
+          result.purchaseRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(purchaseRecordListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {

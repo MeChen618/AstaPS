@@ -433,7 +433,7 @@ public final class TowerFloorRecordChangeNotifyOuterClass extends com.google.pro
           towerFloorRecordList_.makeImmutable();
           result.towerFloorRecordList_ = towerFloorRecordList_;
         } else {
-          result.towerFloorRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(towerFloorRecordListBuilder_.buildProtobufList());
+          result.towerFloorRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(towerFloorRecordListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

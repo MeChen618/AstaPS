@@ -424,7 +424,7 @@ public final class RouteOuterClass extends com.google.protobuf.GeneratedFile {
           routePoints_.makeImmutable();
           result.routePoints_ = routePoints_;
         } else {
-          result.routePoints_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(routePointsBuilder_.buildProtobufList());
+          result.routePoints_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(routePointsBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

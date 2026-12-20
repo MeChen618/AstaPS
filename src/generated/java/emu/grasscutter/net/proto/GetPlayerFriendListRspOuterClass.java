@@ -531,7 +531,7 @@ public final class GetPlayerFriendListRspOuterClass extends com.google.protobuf.
           friendList_.makeImmutable();
           result.friendList_ = friendList_;
         } else {
-          result.friendList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(friendListBuilder_.buildProtobufList());
+          result.friendList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(friendListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -543,7 +543,7 @@ public final class GetPlayerFriendListRspOuterClass extends com.google.protobuf.
           askFriendList_.makeImmutable();
           result.askFriendList_ = askFriendList_;
         } else {
-          result.askFriendList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(askFriendListBuilder_.buildProtobufList());
+          result.askFriendList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(askFriendListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

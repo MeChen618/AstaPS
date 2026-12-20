@@ -465,7 +465,7 @@ public final class GetSceneNpcPositionRspOuterClass extends com.google.protobuf.
           npcInfoList_.makeImmutable();
           result.npcInfoList_ = npcInfoList_;
         } else {
-          result.npcInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(npcInfoListBuilder_.buildProtobufList());
+          result.npcInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(npcInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

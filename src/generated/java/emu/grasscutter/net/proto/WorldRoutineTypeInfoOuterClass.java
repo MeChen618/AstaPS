@@ -461,7 +461,7 @@ public final class WorldRoutineTypeInfoOuterClass extends com.google.protobuf.Ge
           worldRoutineInfoList_.makeImmutable();
           result.worldRoutineInfoList_ = worldRoutineInfoList_;
         } else {
-          result.worldRoutineInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(worldRoutineInfoListBuilder_.buildProtobufList());
+          result.worldRoutineInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(worldRoutineInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

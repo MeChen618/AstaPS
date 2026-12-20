@@ -494,7 +494,7 @@ public final class CatcafeDetailInfo extends com.google.protobuf.GeneratedFile {
           mEFNLPBBKKH_.makeImmutable();
           result.mEFNLPBBKKH_ = mEFNLPBBKKH_;
         } else {
-          result.mEFNLPBBKKH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mEFNLPBBKKHBuilder_.buildProtobufList());
+          result.mEFNLPBBKKH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(mEFNLPBBKKHBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -502,7 +502,7 @@ public final class CatcafeDetailInfo extends com.google.protobuf.GeneratedFile {
           cAPJPLAFFME_.makeImmutable();
           result.cAPJPLAFFME_ = cAPJPLAFFME_;
         } else {
-          result.cAPJPLAFFME_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cAPJPLAFFMEBuilder_.buildProtobufList());
+          result.cAPJPLAFFME_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(cAPJPLAFFMEBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

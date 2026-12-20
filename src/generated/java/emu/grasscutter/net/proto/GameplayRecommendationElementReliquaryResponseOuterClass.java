@@ -556,7 +556,7 @@ public final class GameplayRecommendationElementReliquaryResponseOuterClass exte
           mainPropDataList_.makeImmutable();
           result.mainPropDataList_ = mainPropDataList_;
         } else {
-          result.mainPropDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mainPropDataListBuilder_.buildProtobufList());
+          result.mainPropDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(mainPropDataListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -564,7 +564,7 @@ public final class GameplayRecommendationElementReliquaryResponseOuterClass exte
           iLGHFHIGLGO_.makeImmutable();
           result.iLGHFHIGLGO_ = iLGHFHIGLGO_;
         } else {
-          result.iLGHFHIGLGO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(iLGHFHIGLGOBuilder_.buildProtobufList());
+          result.iLGHFHIGLGO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(iLGHFHIGLGOBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

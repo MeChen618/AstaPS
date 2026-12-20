@@ -395,7 +395,7 @@ public final class BeyondLocalLevelConfigFactionDataOuterClass extends com.googl
           factionList_.makeImmutable();
           result.factionList_ = factionList_;
         } else {
-          result.factionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(factionListBuilder_.buildProtobufList());
+          result.factionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(factionListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

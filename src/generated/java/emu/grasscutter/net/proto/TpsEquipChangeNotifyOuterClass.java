@@ -437,7 +437,7 @@ public final class TpsEquipChangeNotifyOuterClass extends com.google.protobuf.Ge
           weaponList_.makeImmutable();
           result.weaponList_ = weaponList_;
         } else {
-          result.weaponList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(weaponListBuilder_.buildProtobufList());
+          result.weaponList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(weaponListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

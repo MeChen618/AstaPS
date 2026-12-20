@@ -786,7 +786,7 @@ public final class TowerMonthlyCombatRecordOuterClass extends com.google.protobu
           mostRevealAvatarList_.makeImmutable();
           result.mostRevealAvatarList_ = mostRevealAvatarList_;
         } else {
-          result.mostRevealAvatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mostRevealAvatarListBuilder_.buildProtobufList());
+          result.mostRevealAvatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(mostRevealAvatarListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

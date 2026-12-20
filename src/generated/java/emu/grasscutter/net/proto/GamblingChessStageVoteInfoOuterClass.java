@@ -454,7 +454,7 @@ public final class GamblingChessStageVoteInfoOuterClass extends com.google.proto
           voteRecordList_.makeImmutable();
           result.voteRecordList_ = voteRecordList_;
         } else {
-          result.voteRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(voteRecordListBuilder_.buildProtobufList());
+          result.voteRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(voteRecordListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

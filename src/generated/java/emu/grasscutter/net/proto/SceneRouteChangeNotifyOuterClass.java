@@ -461,7 +461,7 @@ public final class SceneRouteChangeNotifyOuterClass extends com.google.protobuf.
           routeList_.makeImmutable();
           result.routeList_ = routeList_;
         } else {
-          result.routeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(routeListBuilder_.buildProtobufList());
+          result.routeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(routeListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

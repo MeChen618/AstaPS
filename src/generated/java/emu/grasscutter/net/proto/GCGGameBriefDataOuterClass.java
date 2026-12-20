@@ -556,7 +556,7 @@ public final class GCGGameBriefDataOuterClass extends com.google.protobuf.Genera
           playerBriefList_.makeImmutable();
           result.playerBriefList_ = playerBriefList_;
         } else {
-          result.playerBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(playerBriefListBuilder_.buildProtobufList());
+          result.playerBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(playerBriefListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

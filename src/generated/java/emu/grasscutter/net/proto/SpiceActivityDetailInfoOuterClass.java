@@ -453,7 +453,7 @@ public final class SpiceActivityDetailInfoOuterClass extends com.google.protobuf
           spiceStageDataList_.makeImmutable();
           result.spiceStageDataList_ = spiceStageDataList_;
         } else {
-          result.spiceStageDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(spiceStageDataListBuilder_.buildProtobufList());
+          result.spiceStageDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(spiceStageDataListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

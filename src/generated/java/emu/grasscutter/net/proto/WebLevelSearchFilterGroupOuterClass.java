@@ -428,7 +428,7 @@ public final class WebLevelSearchFilterGroupOuterClass extends com.google.protob
           optionList_.makeImmutable();
           result.optionList_ = optionList_;
         } else {
-          result.optionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(optionListBuilder_.buildProtobufList());
+          result.optionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(optionListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

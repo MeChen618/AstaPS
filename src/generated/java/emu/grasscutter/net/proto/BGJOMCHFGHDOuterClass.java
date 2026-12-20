@@ -395,7 +395,7 @@ public final class BGJOMCHFGHDOuterClass extends com.google.protobuf.GeneratedFi
           cOFMOLGIAGI_.makeImmutable();
           result.cOFMOLGIAGI_ = cOFMOLGIAGI_;
         } else {
-          result.cOFMOLGIAGI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cOFMOLGIAGIBuilder_.buildProtobufList());
+          result.cOFMOLGIAGI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(cOFMOLGIAGIBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

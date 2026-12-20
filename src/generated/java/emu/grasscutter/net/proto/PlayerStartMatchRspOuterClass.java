@@ -729,7 +729,7 @@ public final class PlayerStartMatchRspOuterClass extends com.google.protobuf.Gen
           jJHKBDBOLEI_.makeImmutable();
           result.jJHKBDBOLEI_ = jJHKBDBOLEI_;
         } else {
-          result.jJHKBDBOLEI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(jJHKBDBOLEIBuilder_.buildProtobufList());
+          result.jJHKBDBOLEI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(jJHKBDBOLEIBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

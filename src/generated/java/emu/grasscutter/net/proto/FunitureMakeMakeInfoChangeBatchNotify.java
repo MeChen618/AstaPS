@@ -403,7 +403,7 @@ public final class FunitureMakeMakeInfoChangeBatchNotify extends com.google.prot
           makeInfoList_.makeImmutable();
           result.makeInfoList_ = makeInfoList_;
         } else {
-          result.makeInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(makeInfoListBuilder_.buildProtobufList());
+          result.makeInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(makeInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

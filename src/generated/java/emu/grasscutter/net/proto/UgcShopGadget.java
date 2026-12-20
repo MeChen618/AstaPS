@@ -424,7 +424,7 @@ public final class UgcShopGadget extends com.google.protobuf.GeneratedFile {
           ShopItemInfoList_.makeImmutable();
           result.ShopItemInfoList_ = ShopItemInfoList_;
         } else {
-          result.ShopItemInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(ShopItemInfoListBuilder_.buildProtobufList());
+          result.ShopItemInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(ShopItemInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

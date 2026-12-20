@@ -395,7 +395,7 @@ public final class HBEKNBKHPAJOuterClass extends com.google.protobuf.GeneratedFi
           kAMKKFCGPFC_.makeImmutable();
           result.kAMKKFCGPFC_ = kAMKKFCGPFC_;
         } else {
-          result.kAMKKFCGPFC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(kAMKKFCGPFCBuilder_.buildProtobufList());
+          result.kAMKKFCGPFC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(kAMKKFCGPFCBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

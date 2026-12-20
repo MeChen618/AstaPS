@@ -403,7 +403,7 @@ public final class BattlePassMissionUpdateNotifyOuterClass extends com.google.pr
           missionList_.makeImmutable();
           result.missionList_ = missionList_;
         } else {
-          result.missionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(missionListBuilder_.buildProtobufList());
+          result.missionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(missionListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

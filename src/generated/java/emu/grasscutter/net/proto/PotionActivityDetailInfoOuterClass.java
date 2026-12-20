@@ -395,7 +395,7 @@ public final class PotionActivityDetailInfoOuterClass extends com.google.protobu
           stageList_.makeImmutable();
           result.stageList_ = stageList_;
         } else {
-          result.stageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(stageListBuilder_.buildProtobufList());
+          result.stageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(stageListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

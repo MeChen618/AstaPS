@@ -424,7 +424,7 @@ public final class InferencePageInfoOuterClass extends com.google.protobuf.Gener
           unlockWordList_.makeImmutable();
           result.unlockWordList_ = unlockWordList_;
         } else {
-          result.unlockWordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(unlockWordListBuilder_.buildProtobufList());
+          result.unlockWordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(unlockWordListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

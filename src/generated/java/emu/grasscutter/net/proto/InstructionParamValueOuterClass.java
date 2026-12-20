@@ -1597,7 +1597,7 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
           tagList_.makeImmutable();
           result.tagList_ = tagList_;
         } else {
-          result.tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(tagListBuilder_.buildProtobufList());
+          result.tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(tagListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -1605,7 +1605,7 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
           eMLEIEHEFPD_.makeImmutable();
           result.eMLEIEHEFPD_ = eMLEIEHEFPD_;
         } else {
-          result.eMLEIEHEFPD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eMLEIEHEFPDBuilder_.buildProtobufList());
+          result.eMLEIEHEFPD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(eMLEIEHEFPDBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
@@ -5969,7 +5969,7 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
           value_.makeImmutable();
           result.value_ = value_;
         } else {
-          result.value_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(valueBuilder_.buildProtobufList());
+          result.value_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(valueBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -6719,7 +6719,7 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
           value_.makeImmutable();
           result.value_ = value_;
         } else {
-          result.value_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(valueBuilder_.buildProtobufList());
+          result.value_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(valueBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -8265,7 +8265,7 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
           value_.makeImmutable();
           result.value_ = value_;
         } else {
-          result.value_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(valueBuilder_.buildProtobufList());
+          result.value_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(valueBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

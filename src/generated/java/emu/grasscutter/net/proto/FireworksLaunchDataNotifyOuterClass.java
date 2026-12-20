@@ -432,7 +432,7 @@ public final class FireworksLaunchDataNotifyOuterClass extends com.google.protob
           schemeDataList_.makeImmutable();
           result.schemeDataList_ = schemeDataList_;
         } else {
-          result.schemeDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(schemeDataListBuilder_.buildProtobufList());
+          result.schemeDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(schemeDataListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

@@ -395,7 +395,7 @@ public final class GCGSkillPreviewTokenChangeInfoOuterClass extends com.google.p
           tokenChangeList_.makeImmutable();
           result.tokenChangeList_ = tokenChangeList_;
         } else {
-          result.tokenChangeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(tokenChangeListBuilder_.buildProtobufList());
+          result.tokenChangeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(tokenChangeListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

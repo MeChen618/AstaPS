@@ -582,7 +582,7 @@ public final class RoleCombatFinishRspOuterClass extends com.google.protobuf.Gen
           finishedLevelList_.makeImmutable();
           result.finishedLevelList_ = finishedLevelList_;
         } else {
-          result.finishedLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(finishedLevelListBuilder_.buildProtobufList());
+          result.finishedLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(finishedLevelListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

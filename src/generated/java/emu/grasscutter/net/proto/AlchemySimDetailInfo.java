@@ -2143,7 +2143,7 @@ public final class AlchemySimDetailInfo extends com.google.protobuf.GeneratedFil
           mAJFIHPNFIM_.makeImmutable();
           result.mAJFIHPNFIM_ = mAJFIHPNFIM_;
         } else {
-          result.mAJFIHPNFIM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mAJFIHPNFIMBuilder_.buildProtobufList());
+          result.mAJFIHPNFIM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(mAJFIHPNFIMBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
@@ -2151,7 +2151,7 @@ public final class AlchemySimDetailInfo extends com.google.protobuf.GeneratedFil
           gDIGMJGPHIN_.makeImmutable();
           result.gDIGMJGPHIN_ = gDIGMJGPHIN_;
         } else {
-          result.gDIGMJGPHIN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(gDIGMJGPHINBuilder_.buildProtobufList());
+          result.gDIGMJGPHIN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(gDIGMJGPHINBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

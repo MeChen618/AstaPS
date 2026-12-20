@@ -773,7 +773,7 @@ public final class BeyondLocalClientScriptDataOuterClass extends com.google.prot
           lBPCNMCDPFK_.makeImmutable();
           result.lBPCNMCDPFK_ = lBPCNMCDPFK_;
         } else {
-          result.lBPCNMCDPFK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(lBPCNMCDPFKBuilder_.buildProtobufList());
+          result.lBPCNMCDPFK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(lBPCNMCDPFKBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
@@ -781,7 +781,7 @@ public final class BeyondLocalClientScriptDataOuterClass extends com.google.prot
           mMKKNDPIBFP_.makeImmutable();
           result.mMKKNDPIBFP_ = mMKKNDPIBFP_;
         } else {
-          result.mMKKNDPIBFP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mMKKNDPIBFPBuilder_.buildProtobufList());
+          result.mMKKNDPIBFP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(mMKKNDPIBFPBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

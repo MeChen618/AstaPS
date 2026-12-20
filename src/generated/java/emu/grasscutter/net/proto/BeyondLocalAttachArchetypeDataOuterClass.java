@@ -794,7 +794,7 @@ public final class BeyondLocalAttachArchetypeDataOuterClass extends com.google.p
           fBICDANDIHH_.makeImmutable();
           result.fBICDANDIHH_ = fBICDANDIHH_;
         } else {
-          result.fBICDANDIHH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(fBICDANDIHHBuilder_.buildProtobufList());
+          result.fBICDANDIHH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(fBICDANDIHHBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -802,7 +802,7 @@ public final class BeyondLocalAttachArchetypeDataOuterClass extends com.google.p
           gBILBOGEJJD_.makeImmutable();
           result.gBILBOGEJJD_ = gBILBOGEJJD_;
         } else {
-          result.gBILBOGEJJD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(gBILBOGEJJDBuilder_.buildProtobufList());
+          result.gBILBOGEJJD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(gBILBOGEJJDBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {

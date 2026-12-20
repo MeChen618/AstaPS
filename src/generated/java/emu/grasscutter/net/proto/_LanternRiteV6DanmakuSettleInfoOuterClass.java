@@ -803,7 +803,7 @@ public final class _LanternRiteV6DanmakuSettleInfoOuterClass extends com.google.
           DanmakuStatList_.makeImmutable();
           result.DanmakuStatList_ = DanmakuStatList_;
         } else {
-          result.DanmakuStatList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(DanmakuStatListBuilder_.buildProtobufList());
+          result.DanmakuStatList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(DanmakuStatListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

@@ -403,7 +403,7 @@ public final class TaskVarNotifyOuterClass extends com.google.protobuf.Generated
           taskVarList_.makeImmutable();
           result.taskVarList_ = taskVarList_;
         } else {
-          result.taskVarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(taskVarListBuilder_.buildProtobufList());
+          result.taskVarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(taskVarListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

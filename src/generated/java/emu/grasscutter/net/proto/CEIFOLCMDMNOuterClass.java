@@ -395,7 +395,7 @@ public final class CEIFOLCMDMNOuterClass extends com.google.protobuf.GeneratedFi
           iHEPPJMNJPO_.makeImmutable();
           result.iHEPPJMNJPO_ = iHEPPJMNJPO_;
         } else {
-          result.iHEPPJMNJPO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(iHEPPJMNJPOBuilder_.buildProtobufList());
+          result.iHEPPJMNJPO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(iHEPPJMNJPOBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

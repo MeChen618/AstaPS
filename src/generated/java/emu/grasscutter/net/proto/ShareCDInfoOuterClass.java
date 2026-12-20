@@ -428,7 +428,7 @@ public final class ShareCDInfoOuterClass extends com.google.protobuf.GeneratedFi
           ShareCdList_.makeImmutable();
           result.ShareCdList_ = ShareCdList_;
         } else {
-          result.ShareCdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(ShareCdListBuilder_.buildProtobufList());
+          result.ShareCdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(ShareCdListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

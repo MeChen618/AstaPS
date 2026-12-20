@@ -526,7 +526,7 @@ public final class GetCityReputationMapInfoRspOuterClass extends com.google.prot
           rewardInfoList_.makeImmutable();
           result.rewardInfoList_ = rewardInfoList_;
         } else {
-          result.rewardInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(rewardInfoListBuilder_.buildProtobufList());
+          result.rewardInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(rewardInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

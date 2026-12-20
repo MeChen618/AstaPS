@@ -403,7 +403,7 @@ public final class UgcDungeonPlayRecordNotify extends com.google.protobuf.Genera
           PlayRecordList_.makeImmutable();
           result.PlayRecordList_ = PlayRecordList_;
         } else {
-          result.PlayRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(PlayRecordListBuilder_.buildProtobufList());
+          result.PlayRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(PlayRecordListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

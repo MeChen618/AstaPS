@@ -508,7 +508,7 @@ public final class FireworksLaunchSchemeDataOuterClass extends com.google.protob
           launchParamList_.makeImmutable();
           result.launchParamList_ = launchParamList_;
         } else {
-          result.launchParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(launchParamListBuilder_.buildProtobufList());
+          result.launchParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(launchParamListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

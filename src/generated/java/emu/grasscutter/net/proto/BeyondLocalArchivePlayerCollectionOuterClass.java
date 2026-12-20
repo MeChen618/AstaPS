@@ -395,7 +395,7 @@ public final class BeyondLocalArchivePlayerCollectionOuterClass extends com.goog
           jOGPBLKFAPG_.makeImmutable();
           result.jOGPBLKFAPG_ = jOGPBLKFAPG_;
         } else {
-          result.jOGPBLKFAPG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(jOGPBLKFAPGBuilder_.buildProtobufList());
+          result.jOGPBLKFAPG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(jOGPBLKFAPGBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

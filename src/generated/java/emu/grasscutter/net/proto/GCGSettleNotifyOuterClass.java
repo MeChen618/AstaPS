@@ -1167,7 +1167,7 @@ public final class GCGSettleNotifyOuterClass extends com.google.protobuf.Generat
           rewardItemList_.makeImmutable();
           result.rewardItemList_ = rewardItemList_;
         } else {
-          result.rewardItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(rewardItemListBuilder_.buildProtobufList());
+          result.rewardItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(rewardItemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {

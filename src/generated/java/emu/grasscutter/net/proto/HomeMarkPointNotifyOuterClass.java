@@ -403,7 +403,7 @@ public final class HomeMarkPointNotifyOuterClass extends com.google.protobuf.Gen
           markPointDataList_.makeImmutable();
           result.markPointDataList_ = markPointDataList_;
         } else {
-          result.markPointDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(markPointDataListBuilder_.buildProtobufList());
+          result.markPointDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(markPointDataListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

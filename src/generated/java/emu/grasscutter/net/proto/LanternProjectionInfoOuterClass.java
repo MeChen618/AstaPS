@@ -705,7 +705,7 @@ public final class LanternProjectionInfoOuterClass extends com.google.protobuf.G
           levelList_.makeImmutable();
           result.levelList_ = levelList_;
         } else {
-          result.levelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(levelListBuilder_.buildProtobufList());
+          result.levelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(levelListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

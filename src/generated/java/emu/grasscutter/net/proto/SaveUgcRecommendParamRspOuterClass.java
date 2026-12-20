@@ -473,7 +473,7 @@ public final class SaveUgcRecommendParamRspOuterClass extends com.google.protobu
           paramList_.makeImmutable();
           result.paramList_ = paramList_;
         } else {
-          result.paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(paramListBuilder_.buildProtobufList());
+          result.paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(paramListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

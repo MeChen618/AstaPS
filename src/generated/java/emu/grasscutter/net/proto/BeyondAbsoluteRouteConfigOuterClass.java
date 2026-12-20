@@ -428,7 +428,7 @@ public final class BeyondAbsoluteRouteConfigOuterClass extends com.google.protob
           absolutePointList_.makeImmutable();
           result.absolutePointList_ = absolutePointList_;
         } else {
-          result.absolutePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(absolutePointListBuilder_.buildProtobufList());
+          result.absolutePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(absolutePointListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

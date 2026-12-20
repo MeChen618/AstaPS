@@ -516,7 +516,7 @@ public final class FriendRankRsp extends com.google.protobuf.GeneratedFile {
           FriendRankGroupList_.makeImmutable();
           result.FriendRankGroupList_ = FriendRankGroupList_;
         } else {
-          result.FriendRankGroupList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(FriendRankGroupListBuilder_.buildProtobufList());
+          result.FriendRankGroupList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(FriendRankGroupListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -590,7 +590,7 @@ public final class GCGWeekChallengeInfoNotifyOuterClass extends com.google.proto
           eAODHOFBLAI_.makeImmutable();
           result.eAODHOFBLAI_ = eAODHOFBLAI_;
         } else {
-          result.eAODHOFBLAI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eAODHOFBLAIBuilder_.buildProtobufList());
+          result.eAODHOFBLAI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(eAODHOFBLAIBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -602,7 +602,7 @@ public final class GCGWeekChallengeInfoNotifyOuterClass extends com.google.proto
           challengeInfoList_.makeImmutable();
           result.challengeInfoList_ = challengeInfoList_;
         } else {
-          result.challengeInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(challengeInfoListBuilder_.buildProtobufList());
+          result.challengeInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(challengeInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

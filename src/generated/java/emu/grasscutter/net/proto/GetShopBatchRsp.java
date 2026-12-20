@@ -436,7 +436,7 @@ public final class GetShopBatchRsp extends com.google.protobuf.GeneratedFile {
           ShopList_.makeImmutable();
           result.ShopList_ = ShopList_;
         } else {
-          result.ShopList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(ShopListBuilder_.buildProtobufList());
+          result.ShopList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(ShopListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

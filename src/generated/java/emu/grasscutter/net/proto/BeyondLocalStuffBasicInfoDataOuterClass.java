@@ -716,7 +716,7 @@ public final class BeyondLocalStuffBasicInfoDataOuterClass extends com.google.pr
           valueList_.makeImmutable();
           result.valueList_ = valueList_;
         } else {
-          result.valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(valueListBuilder_.buildProtobufList());
+          result.valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(valueListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

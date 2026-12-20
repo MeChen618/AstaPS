@@ -454,7 +454,7 @@ public final class TanukiTravelActivityDetailInfoOuterClass extends com.google.p
           tanukiTravelLevelDataList_.makeImmutable();
           result.tanukiTravelLevelDataList_ = tanukiTravelLevelDataList_;
         } else {
-          result.tanukiTravelLevelDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(tanukiTravelLevelDataListBuilder_.buildProtobufList());
+          result.tanukiTravelLevelDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(tanukiTravelLevelDataListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

@@ -1079,7 +1079,7 @@ public final class OEPFPOGFCOOOuterClass extends com.google.protobuf.GeneratedFi
           aBNHPMINOEK_.makeImmutable();
           result.aBNHPMINOEK_ = aBNHPMINOEK_;
         } else {
-          result.aBNHPMINOEK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(aBNHPMINOEKBuilder_.buildProtobufList());
+          result.aBNHPMINOEK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(aBNHPMINOEKBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
@@ -1087,7 +1087,7 @@ public final class OEPFPOGFCOOOuterClass extends com.google.protobuf.GeneratedFi
           lDANIGCIIDE_.makeImmutable();
           result.lDANIGCIIDE_ = lDANIGCIIDE_;
         } else {
-          result.lDANIGCIIDE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(lDANIGCIIDEBuilder_.buildProtobufList());
+          result.lDANIGCIIDE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(lDANIGCIIDEBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
@@ -1095,7 +1095,7 @@ public final class OEPFPOGFCOOOuterClass extends com.google.protobuf.GeneratedFi
           dMFOMOHNHFJ_.makeImmutable();
           result.dMFOMOHNHFJ_ = dMFOMOHNHFJ_;
         } else {
-          result.dMFOMOHNHFJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dMFOMOHNHFJBuilder_.buildProtobufList());
+          result.dMFOMOHNHFJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(dMFOMOHNHFJBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
@@ -1103,7 +1103,7 @@ public final class OEPFPOGFCOOOuterClass extends com.google.protobuf.GeneratedFi
           aBHALOPLBNL_.makeImmutable();
           result.aBHALOPLBNL_ = aBHALOPLBNL_;
         } else {
-          result.aBHALOPLBNL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(aBHALOPLBNLBuilder_.buildProtobufList());
+          result.aBHALOPLBNL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(aBHALOPLBNLBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {

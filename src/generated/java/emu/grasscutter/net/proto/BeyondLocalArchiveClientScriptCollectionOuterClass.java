@@ -424,7 +424,7 @@ public final class BeyondLocalArchiveClientScriptCollectionOuterClass extends co
           scriptList_.makeImmutable();
           result.scriptList_ = scriptList_;
         } else {
-          result.scriptList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(scriptListBuilder_.buildProtobufList());
+          result.scriptList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(scriptListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

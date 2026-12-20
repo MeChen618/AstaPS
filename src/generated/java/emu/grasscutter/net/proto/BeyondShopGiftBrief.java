@@ -629,7 +629,7 @@ public final class BeyondShopGiftBrief extends com.google.protobuf.GeneratedFile
           jHOEJCJGBHB_.makeImmutable();
           result.jHOEJCJGBHB_ = jHOEJCJGBHB_;
         } else {
-          result.jHOEJCJGBHB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(jHOEJCJGBHBBuilder_.buildProtobufList());
+          result.jHOEJCJGBHB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(jHOEJCJGBHBBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

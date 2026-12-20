@@ -428,7 +428,7 @@ public final class HomeSeekFurnitureOneRecordOuterClass extends com.google.proto
           engagedPlayerScoreList_.makeImmutable();
           result.engagedPlayerScoreList_ = engagedPlayerScoreList_;
         } else {
-          result.engagedPlayerScoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(engagedPlayerScoreListBuilder_.buildProtobufList());
+          result.engagedPlayerScoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(engagedPlayerScoreListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

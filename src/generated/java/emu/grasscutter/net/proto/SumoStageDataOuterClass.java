@@ -528,7 +528,7 @@ public final class SumoStageDataOuterClass extends com.google.protobuf.Generated
           teamList_.makeImmutable();
           result.teamList_ = teamList_;
         } else {
-          result.teamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(teamListBuilder_.buildProtobufList());
+          result.teamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(teamListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

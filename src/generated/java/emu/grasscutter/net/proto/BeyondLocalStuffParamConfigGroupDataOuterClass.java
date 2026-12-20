@@ -395,7 +395,7 @@ public final class BeyondLocalStuffParamConfigGroupDataOuterClass extends com.go
           mNDBIPMMOHB_.makeImmutable();
           result.mNDBIPMMOHB_ = mNDBIPMMOHB_;
         } else {
-          result.mNDBIPMMOHB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mNDBIPMMOHBBuilder_.buildProtobufList());
+          result.mNDBIPMMOHB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(mNDBIPMMOHBBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

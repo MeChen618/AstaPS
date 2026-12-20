@@ -811,7 +811,7 @@ public final class BeyondSceneShopInfoOuterClass extends com.google.protobuf.Gen
           eMFNKODHAKG_.makeImmutable();
           result.eMFNKODHAKG_ = eMFNKODHAKG_;
         } else {
-          result.eMFNKODHAKG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eMFNKODHAKGBuilder_.buildProtobufList());
+          result.eMFNKODHAKG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(eMFNKODHAKGBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -819,7 +819,7 @@ public final class BeyondSceneShopInfoOuterClass extends com.google.protobuf.Gen
           dBNCEKOLFFL_.makeImmutable();
           result.dBNCEKOLFFL_ = dBNCEKOLFFL_;
         } else {
-          result.dBNCEKOLFFL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dBNCEKOLFFLBuilder_.buildProtobufList());
+          result.dBNCEKOLFFL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(dBNCEKOLFFLBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {

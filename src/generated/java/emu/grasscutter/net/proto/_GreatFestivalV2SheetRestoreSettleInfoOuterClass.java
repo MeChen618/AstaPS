@@ -487,7 +487,7 @@ public final class _GreatFestivalV2SheetRestoreSettleInfoOuterClass extends com.
           gFNCACFEDLO_.makeImmutable();
           result.gFNCACFEDLO_ = gFNCACFEDLO_;
         } else {
-          result.gFNCACFEDLO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(gFNCACFEDLOBuilder_.buildProtobufList());
+          result.gFNCACFEDLO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(gFNCACFEDLOBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

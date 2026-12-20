@@ -424,7 +424,7 @@ public final class CKNNEFNPCKLOuterClass extends com.google.protobuf.GeneratedFi
           iDDHFNAJEKM_.makeImmutable();
           result.iDDHFNAJEKM_ = iDDHFNAJEKM_;
         } else {
-          result.iDDHFNAJEKM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(iDDHFNAJEKMBuilder_.buildProtobufList());
+          result.iDDHFNAJEKM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(iDDHFNAJEKMBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

@@ -574,7 +574,7 @@ public final class ChannelerSlabChallengeStageOuterClass extends com.google.prot
           challengeList_.makeImmutable();
           result.challengeList_ = challengeList_;
         } else {
-          result.challengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(challengeListBuilder_.buildProtobufList());
+          result.challengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(challengeListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {

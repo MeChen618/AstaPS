@@ -463,7 +463,7 @@ public final class BeyondClientEnvironmentFloatConfigOuterClass extends com.goog
           timePointList_.makeImmutable();
           result.timePointList_ = timePointList_;
         } else {
-          result.timePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(timePointListBuilder_.buildProtobufList());
+          result.timePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(timePointListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

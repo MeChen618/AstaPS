@@ -956,7 +956,7 @@ public final class LJDHBFNPBBKOuterClass extends com.google.protobuf.GeneratedFi
           mLCOGBEEKCG_.makeImmutable();
           result.mLCOGBEEKCG_ = mLCOGBEEKCG_;
         } else {
-          result.mLCOGBEEKCG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mLCOGBEEKCGBuilder_.buildProtobufList());
+          result.mLCOGBEEKCG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(mLCOGBEEKCGBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {

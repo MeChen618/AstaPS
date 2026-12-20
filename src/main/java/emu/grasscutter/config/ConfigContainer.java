@@ -216,9 +216,9 @@ public class ConfigContainer {
     }
 
     public static class Language {
-        public Locale language = Locale.getDefault();
-        public Locale fallback = Locale.US;
-        public String document = "EN";
+        public Locale language = Locale.CHINA;
+        public Locale fallback = Locale.CHINA;
+        public String document = "CHS";
     }
 
     public static class Account {

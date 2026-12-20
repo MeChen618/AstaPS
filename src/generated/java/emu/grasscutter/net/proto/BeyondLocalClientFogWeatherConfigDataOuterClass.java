@@ -1742,7 +1742,7 @@ public final class BeyondLocalClientFogWeatherConfigDataOuterClass extends com.g
           kDCMFPEDGKP_.makeImmutable();
           result.kDCMFPEDGKP_ = kDCMFPEDGKP_;
         } else {
-          result.kDCMFPEDGKP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(kDCMFPEDGKPBuilder_.buildProtobufList());
+          result.kDCMFPEDGKP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(kDCMFPEDGKPBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x04000000) != 0)) {

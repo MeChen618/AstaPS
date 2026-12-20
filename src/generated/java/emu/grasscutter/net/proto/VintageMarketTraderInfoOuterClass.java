@@ -428,7 +428,7 @@ public final class VintageMarketTraderInfoOuterClass extends com.google.protobuf
           availableItemList_.makeImmutable();
           result.availableItemList_ = availableItemList_;
         } else {
-          result.availableItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(availableItemListBuilder_.buildProtobufList());
+          result.availableItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(availableItemListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -395,7 +395,7 @@ public final class CountDownCompOuterClass extends com.google.protobuf.Generated
           aIGKCJBFBDG_.makeImmutable();
           result.aIGKCJBFBDG_ = aIGKCJBFBDG_;
         } else {
-          result.aIGKCJBFBDG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(aIGKCJBFBDGBuilder_.buildProtobufList());
+          result.aIGKCJBFBDG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(aIGKCJBFBDGBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

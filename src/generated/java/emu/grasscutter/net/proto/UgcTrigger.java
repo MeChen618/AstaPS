@@ -523,7 +523,7 @@ public final class UgcTrigger extends com.google.protobuf.GeneratedFile {
           actionList_.makeImmutable();
           result.actionList_ = actionList_;
         } else {
-          result.actionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(actionListBuilder_.buildProtobufList());
+          result.actionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(actionListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -535,7 +535,7 @@ public final class UgcTrigger extends com.google.protobuf.GeneratedFile {
           ConditionList_.makeImmutable();
           result.ConditionList_ = ConditionList_;
         } else {
-          result.ConditionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(ConditionListBuilder_.buildProtobufList());
+          result.ConditionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(ConditionListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -498,7 +498,7 @@ public final class QuestUpdateQuestVarReqOuterClass extends com.google.protobuf.
           questVarOpList_.makeImmutable();
           result.questVarOpList_ = questVarOpList_;
         } else {
-          result.questVarOpList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(questVarOpListBuilder_.buildProtobufList());
+          result.questVarOpList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(questVarOpListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

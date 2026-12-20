@@ -425,7 +425,7 @@ public final class BeyondLocalUiContainerVisibilityEditDataOuterClass extends co
           oBFJDKEIKNO_.makeImmutable();
           result.oBFJDKEIKNO_ = oBFJDKEIKNO_;
         } else {
-          result.oBFJDKEIKNO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(oBFJDKEIKNOBuilder_.buildProtobufList());
+          result.oBFJDKEIKNO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(oBFJDKEIKNOBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

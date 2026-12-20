@@ -403,7 +403,7 @@ public final class SetPlayerPropReqOuterClass extends com.google.protobuf.Genera
           propList_.makeImmutable();
           result.propList_ = propList_;
         } else {
-          result.propList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(propListBuilder_.buildProtobufList());
+          result.propList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(propListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

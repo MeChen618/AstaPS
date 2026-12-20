@@ -436,7 +436,7 @@ public final class CombatInvocationsNotifyOuterClass extends com.google.protobuf
           invokeList_.makeImmutable();
           result.invokeList_ = invokeList_;
         } else {
-          result.invokeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(invokeListBuilder_.buildProtobufList());
+          result.invokeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(invokeListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

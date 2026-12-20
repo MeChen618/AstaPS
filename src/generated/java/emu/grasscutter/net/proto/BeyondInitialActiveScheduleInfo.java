@@ -528,7 +528,7 @@ public final class BeyondInitialActiveScheduleInfo extends com.google.protobuf.G
           watcherList_.makeImmutable();
           result.watcherList_ = watcherList_;
         } else {
-          result.watcherList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(watcherListBuilder_.buildProtobufList());
+          result.watcherList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(watcherListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

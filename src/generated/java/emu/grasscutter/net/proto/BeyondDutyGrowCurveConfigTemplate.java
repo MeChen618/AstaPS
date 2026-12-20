@@ -395,7 +395,7 @@ public final class BeyondDutyGrowCurveConfigTemplate extends com.google.protobuf
           lBHPKAEIAJE_.makeImmutable();
           result.lBHPKAEIAJE_ = lBHPKAEIAJE_;
         } else {
-          result.lBHPKAEIAJE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(lBHPKAEIAJEBuilder_.buildProtobufList());
+          result.lBHPKAEIAJE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(lBHPKAEIAJEBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

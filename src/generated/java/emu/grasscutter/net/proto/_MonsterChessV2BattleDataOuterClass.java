@@ -1211,7 +1211,7 @@ public final class _MonsterChessV2BattleDataOuterClass extends com.google.protob
           DrawCardListF8_.makeImmutable();
           result.DrawCardListF8_ = DrawCardListF8_;
         } else {
-          result.DrawCardListF8_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(DrawCardListF8Builder_.buildProtobufList());
+          result.DrawCardListF8_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(DrawCardListF8Builder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -1227,7 +1227,7 @@ public final class _MonsterChessV2BattleDataOuterClass extends com.google.protob
           kAOBCJNHINA_.makeImmutable();
           result.kAOBCJNHINA_ = kAOBCJNHINA_;
         } else {
-          result.kAOBCJNHINA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(kAOBCJNHINABuilder_.buildProtobufList());
+          result.kAOBCJNHINA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(kAOBCJNHINABuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
@@ -1255,7 +1255,7 @@ public final class _MonsterChessV2BattleDataOuterClass extends com.google.protob
           DrawCardList_.makeImmutable();
           result.DrawCardList_ = DrawCardList_;
         } else {
-          result.DrawCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(DrawCardListBuilder_.buildProtobufList());
+          result.DrawCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(DrawCardListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00001000) != 0)) {

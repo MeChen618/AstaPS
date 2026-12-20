@@ -403,7 +403,7 @@ public final class GCGTCTavernChallengeDataNotifyOuterClass extends com.google.p
           tavernChallengeList_.makeImmutable();
           result.tavernChallengeList_ = tavernChallengeList_;
         } else {
-          result.tavernChallengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(tavernChallengeListBuilder_.buildProtobufList());
+          result.tavernChallengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(tavernChallengeListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

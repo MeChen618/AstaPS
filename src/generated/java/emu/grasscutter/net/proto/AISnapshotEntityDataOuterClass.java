@@ -896,7 +896,7 @@ public final class AISnapshotEntityDataOuterClass extends com.google.protobuf.Ge
           finishedSkillCycles_.makeImmutable();
           result.finishedSkillCycles_ = finishedSkillCycles_;
         } else {
-          result.finishedSkillCycles_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(finishedSkillCyclesBuilder_.buildProtobufList());
+          result.finishedSkillCycles_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(finishedSkillCyclesBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {

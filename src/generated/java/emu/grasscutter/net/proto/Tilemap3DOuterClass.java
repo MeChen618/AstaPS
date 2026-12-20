@@ -754,7 +754,7 @@ public final class Tilemap3DOuterClass extends com.google.protobuf.GeneratedFile
           aCFDEBGJMJC_.makeImmutable();
           result.aCFDEBGJMJC_ = aCFDEBGJMJC_;
         } else {
-          result.aCFDEBGJMJC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(aCFDEBGJMJCBuilder_.buildProtobufList());
+          result.aCFDEBGJMJC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(aCFDEBGJMJCBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
@@ -762,7 +762,7 @@ public final class Tilemap3DOuterClass extends com.google.protobuf.GeneratedFile
           nPFAFCEOHJJ_.makeImmutable();
           result.nPFAFCEOHJJ_ = nPFAFCEOHJJ_;
         } else {
-          result.nPFAFCEOHJJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(nPFAFCEOHJJBuilder_.buildProtobufList());
+          result.nPFAFCEOHJJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(nPFAFCEOHJJBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

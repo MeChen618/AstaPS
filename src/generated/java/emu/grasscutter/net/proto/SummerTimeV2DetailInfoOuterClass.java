@@ -582,7 +582,7 @@ public final class SummerTimeV2DetailInfoOuterClass extends com.google.protobuf.
           dungeonStageInfoList_.makeImmutable();
           result.dungeonStageInfoList_ = dungeonStageInfoList_;
         } else {
-          result.dungeonStageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dungeonStageInfoListBuilder_.buildProtobufList());
+          result.dungeonStageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(dungeonStageInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -590,7 +590,7 @@ public final class SummerTimeV2DetailInfoOuterClass extends com.google.protobuf.
           boatStageInfoList_.makeImmutable();
           result.boatStageInfoList_ = boatStageInfoList_;
         } else {
-          result.boatStageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(boatStageInfoListBuilder_.buildProtobufList());
+          result.boatStageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(boatStageInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

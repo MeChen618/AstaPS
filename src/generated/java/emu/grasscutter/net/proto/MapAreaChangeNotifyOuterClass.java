@@ -403,7 +403,7 @@ public final class MapAreaChangeNotifyOuterClass extends com.google.protobuf.Gen
           mapAreaInfoList_.makeImmutable();
           result.mapAreaInfoList_ = mapAreaInfoList_;
         } else {
-          result.mapAreaInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mapAreaInfoListBuilder_.buildProtobufList());
+          result.mapAreaInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(mapAreaInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

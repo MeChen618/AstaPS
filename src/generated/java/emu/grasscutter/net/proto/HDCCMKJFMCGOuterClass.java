@@ -726,7 +726,7 @@ public final class HDCCMKJFMCGOuterClass extends com.google.protobuf.GeneratedFi
           weaponList_.makeImmutable();
           result.weaponList_ = weaponList_;
         } else {
-          result.weaponList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(weaponListBuilder_.buildProtobufList());
+          result.weaponList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(weaponListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
@@ -734,7 +734,7 @@ public final class HDCCMKJFMCGOuterClass extends com.google.protobuf.GeneratedFi
           reliquaryList_.makeImmutable();
           result.reliquaryList_ = reliquaryList_;
         } else {
-          result.reliquaryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(reliquaryListBuilder_.buildProtobufList());
+          result.reliquaryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(reliquaryListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

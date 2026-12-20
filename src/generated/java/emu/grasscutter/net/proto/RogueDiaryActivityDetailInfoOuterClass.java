@@ -542,7 +542,7 @@ public final class RogueDiaryActivityDetailInfoOuterClass extends com.google.pro
           stageList_.makeImmutable();
           result.stageList_ = stageList_;
         } else {
-          result.stageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(stageListBuilder_.buildProtobufList());
+          result.stageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(stageListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

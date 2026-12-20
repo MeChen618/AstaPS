@@ -529,7 +529,7 @@ public final class EffigyActivityDetailInfoOuterClass extends com.google.protobu
           dailyInfoList_.makeImmutable();
           result.dailyInfoList_ = dailyInfoList_;
         } else {
-          result.dailyInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dailyInfoListBuilder_.buildProtobufList());
+          result.dailyInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(dailyInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

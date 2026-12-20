@@ -432,7 +432,7 @@ public final class GetHomeExchangeWoodInfoRspOuterClass extends com.google.proto
           woodInfoList_.makeImmutable();
           result.woodInfoList_ = woodInfoList_;
         } else {
-          result.woodInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(woodInfoListBuilder_.buildProtobufList());
+          result.woodInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(woodInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

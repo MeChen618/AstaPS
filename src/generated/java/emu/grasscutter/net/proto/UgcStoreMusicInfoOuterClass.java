@@ -395,7 +395,7 @@ public final class UgcStoreMusicInfoOuterClass extends com.google.protobuf.Gener
           briefInfoList_.makeImmutable();
           result.briefInfoList_ = briefInfoList_;
         } else {
-          result.briefInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(briefInfoListBuilder_.buildProtobufList());
+          result.briefInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(briefInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

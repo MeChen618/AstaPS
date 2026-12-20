@@ -454,7 +454,7 @@ public final class TreasureSeelieActivityDetailInfoOuterClass extends com.google
           regionDataList_.makeImmutable();
           result.regionDataList_ = regionDataList_;
         } else {
-          result.regionDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(regionDataListBuilder_.buildProtobufList());
+          result.regionDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(regionDataListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

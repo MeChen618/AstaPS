@@ -395,7 +395,7 @@ public final class BeyondLocalArchiveConfigPrefabCollectionOuterClass extends co
           configPrefabList_.makeImmutable();
           result.configPrefabList_ = configPrefabList_;
         } else {
-          result.configPrefabList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(configPrefabListBuilder_.buildProtobufList());
+          result.configPrefabList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(configPrefabListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

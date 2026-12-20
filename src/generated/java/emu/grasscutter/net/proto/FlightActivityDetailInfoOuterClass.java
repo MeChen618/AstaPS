@@ -453,7 +453,7 @@ public final class FlightActivityDetailInfoOuterClass extends com.google.protobu
           dailyRecordList_.makeImmutable();
           result.dailyRecordList_ = dailyRecordList_;
         } else {
-          result.dailyRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dailyRecordListBuilder_.buildProtobufList());
+          result.dailyRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(dailyRecordListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

@@ -953,7 +953,7 @@ public final class BeyondLocalMpActionAttackParamConfigDataOuterClass extends co
           attackTagList_.makeImmutable();
           result.attackTagList_ = attackTagList_;
         } else {
-          result.attackTagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(attackTagListBuilder_.buildProtobufList());
+          result.attackTagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(attackTagListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000800) != 0)) {

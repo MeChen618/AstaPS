@@ -801,7 +801,7 @@ public final class BeyondCurDungeonDataStatusNotifyOuterClass extends com.google
           lAJKPPKKALI_.makeImmutable();
           result.lAJKPPKKALI_ = lAJKPPKKALI_;
         } else {
-          result.lAJKPPKKALI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(lAJKPPKKALIBuilder_.buildProtobufList());
+          result.lAJKPPKKALI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(lAJKPPKKALIBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

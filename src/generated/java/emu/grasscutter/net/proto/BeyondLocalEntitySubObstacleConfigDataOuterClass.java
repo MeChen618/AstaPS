@@ -561,7 +561,7 @@ public final class BeyondLocalEntitySubObstacleConfigDataOuterClass extends com.
           kBAODPEOMFP_.makeImmutable();
           result.kBAODPEOMFP_ = kBAODPEOMFP_;
         } else {
-          result.kBAODPEOMFP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(kBAODPEOMFPBuilder_.buildProtobufList());
+          result.kBAODPEOMFP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(kBAODPEOMFPBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -569,7 +569,7 @@ public final class BeyondLocalEntitySubObstacleConfigDataOuterClass extends com.
           obstacleList_.makeImmutable();
           result.obstacleList_ = obstacleList_;
         } else {
-          result.obstacleList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(obstacleListBuilder_.buildProtobufList());
+          result.obstacleList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(obstacleListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

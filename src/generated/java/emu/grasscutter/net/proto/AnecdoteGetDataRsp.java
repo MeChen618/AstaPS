@@ -669,7 +669,7 @@ public final class AnecdoteGetDataRsp extends com.google.protobuf.GeneratedFile 
           AnecdoteInfoList_.makeImmutable();
           result.AnecdoteInfoList_ = AnecdoteInfoList_;
         } else {
-          result.AnecdoteInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(AnecdoteInfoListBuilder_.buildProtobufList());
+          result.AnecdoteInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(AnecdoteInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {

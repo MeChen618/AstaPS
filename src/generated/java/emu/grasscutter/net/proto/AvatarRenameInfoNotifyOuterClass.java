@@ -403,7 +403,7 @@ public final class AvatarRenameInfoNotifyOuterClass extends com.google.protobuf.
           avatarRenameList_.makeImmutable();
           result.avatarRenameList_ = avatarRenameList_;
         } else {
-          result.avatarRenameList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(avatarRenameListBuilder_.buildProtobufList());
+          result.avatarRenameList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(avatarRenameListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

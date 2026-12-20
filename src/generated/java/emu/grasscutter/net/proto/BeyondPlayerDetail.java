@@ -788,7 +788,7 @@ public final class BeyondPlayerDetail extends com.google.protobuf.GeneratedFile 
           lDFMEOANCLO_.makeImmutable();
           result.lDFMEOANCLO_ = lDFMEOANCLO_;
         } else {
-          result.lDFMEOANCLO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(lDFMEOANCLOBuilder_.buildProtobufList());
+          result.lDFMEOANCLO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(lDFMEOANCLOBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -796,7 +796,7 @@ public final class BeyondPlayerDetail extends com.google.protobuf.GeneratedFile 
           jFBFLKGHEOG_.makeImmutable();
           result.jFBFLKGHEOG_ = jFBFLKGHEOG_;
         } else {
-          result.jFBFLKGHEOG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(jFBFLKGHEOGBuilder_.buildProtobufList());
+          result.jFBFLKGHEOG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(jFBFLKGHEOGBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -808,7 +808,7 @@ public final class BeyondPlayerDetail extends com.google.protobuf.GeneratedFile 
           CostumeInfoList_.makeImmutable();
           result.CostumeInfoList_ = CostumeInfoList_;
         } else {
-          result.CostumeInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(CostumeInfoListBuilder_.buildProtobufList());
+          result.CostumeInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(CostumeInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

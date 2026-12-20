@@ -583,7 +583,7 @@ public final class TowerLevelEndNotifyOuterClass extends com.google.protobuf.Gen
           rewardItemList_.makeImmutable();
           result.rewardItemList_ = rewardItemList_;
         } else {
-          result.rewardItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(rewardItemListBuilder_.buildProtobufList());
+          result.rewardItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(rewardItemListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

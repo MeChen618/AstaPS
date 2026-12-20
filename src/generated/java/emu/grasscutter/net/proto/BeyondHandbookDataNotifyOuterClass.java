@@ -500,7 +500,7 @@ public final class BeyondHandbookDataNotifyOuterClass extends com.google.protobu
           taskList_.makeImmutable();
           result.taskList_ = taskList_;
         } else {
-          result.taskList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(taskListBuilder_.buildProtobufList());
+          result.taskList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(taskListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

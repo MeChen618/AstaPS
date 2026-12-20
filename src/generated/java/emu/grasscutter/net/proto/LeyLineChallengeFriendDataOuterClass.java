@@ -578,7 +578,7 @@ public final class LeyLineChallengeFriendDataOuterClass extends com.google.proto
           scheduleAvatarRecordList_.makeImmutable();
           result.scheduleAvatarRecordList_ = scheduleAvatarRecordList_;
         } else {
-          result.scheduleAvatarRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(scheduleAvatarRecordListBuilder_.buildProtobufList());
+          result.scheduleAvatarRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(scheduleAvatarRecordListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -586,7 +586,7 @@ public final class LeyLineChallengeFriendDataOuterClass extends com.google.proto
           scheduleRecordList_.makeImmutable();
           result.scheduleRecordList_ = scheduleRecordList_;
         } else {
-          result.scheduleRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(scheduleRecordListBuilder_.buildProtobufList());
+          result.scheduleRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(scheduleRecordListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

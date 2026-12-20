@@ -469,7 +469,7 @@ public final class GetBeyondShopCartBydMcoinCostRspOuterClass extends com.google
           goodsCostList_.makeImmutable();
           result.goodsCostList_ = goodsCostList_;
         } else {
-          result.goodsCostList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(goodsCostListBuilder_.buildProtobufList());
+          result.goodsCostList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(goodsCostListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

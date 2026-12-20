@@ -578,7 +578,7 @@ public final class GCGLevelChallengeNotifyOuterClass extends com.google.protobuf
           unlockBossChallengeList_.makeImmutable();
           result.unlockBossChallengeList_ = unlockBossChallengeList_;
         } else {
-          result.unlockBossChallengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(unlockBossChallengeListBuilder_.buildProtobufList());
+          result.unlockBossChallengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(unlockBossChallengeListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -586,7 +586,7 @@ public final class GCGLevelChallengeNotifyOuterClass extends com.google.protobuf
           levelList_.makeImmutable();
           result.levelList_ = levelList_;
         } else {
-          result.levelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(levelListBuilder_.buildProtobufList());
+          result.levelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(levelListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

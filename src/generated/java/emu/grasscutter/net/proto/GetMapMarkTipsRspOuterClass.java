@@ -432,7 +432,7 @@ public final class GetMapMarkTipsRspOuterClass extends com.google.protobuf.Gener
           markTipsList_.makeImmutable();
           result.markTipsList_ = markTipsList_;
         } else {
-          result.markTipsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(markTipsListBuilder_.buildProtobufList());
+          result.markTipsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(markTipsListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

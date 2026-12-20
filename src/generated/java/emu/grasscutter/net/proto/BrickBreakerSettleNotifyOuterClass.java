@@ -1005,7 +1005,7 @@ public final class BrickBreakerSettleNotifyOuterClass extends com.google.protobu
           updateSkillList_.makeImmutable();
           result.updateSkillList_ = updateSkillList_;
         } else {
-          result.updateSkillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(updateSkillListBuilder_.buildProtobufList());
+          result.updateSkillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(updateSkillListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000400) != 0)) {

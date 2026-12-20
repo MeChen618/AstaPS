@@ -403,7 +403,7 @@ public final class ServerAnnounceNotifyOuterClass extends com.google.protobuf.Ge
           announceDataList_.makeImmutable();
           result.announceDataList_ = announceDataList_;
         } else {
-          result.announceDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(announceDataListBuilder_.buildProtobufList());
+          result.announceDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(announceDataListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

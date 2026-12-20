@@ -494,7 +494,7 @@ public final class BeyondLocalArchiveMirrorChipCollectionOuterClass extends com.
           templateList_.makeImmutable();
           result.templateList_ = templateList_;
         } else {
-          result.templateList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(templateListBuilder_.buildProtobufList());
+          result.templateList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(templateListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -502,7 +502,7 @@ public final class BeyondLocalArchiveMirrorChipCollectionOuterClass extends com.
           trialDataList_.makeImmutable();
           result.trialDataList_ = trialDataList_;
         } else {
-          result.trialDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(trialDataListBuilder_.buildProtobufList());
+          result.trialDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(trialDataListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

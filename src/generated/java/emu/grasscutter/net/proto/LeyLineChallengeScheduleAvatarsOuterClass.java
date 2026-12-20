@@ -424,7 +424,7 @@ public final class LeyLineChallengeScheduleAvatarsOuterClass extends com.google.
           avatarRecordList_.makeImmutable();
           result.avatarRecordList_ = avatarRecordList_;
         } else {
-          result.avatarRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(avatarRecordListBuilder_.buildProtobufList());
+          result.avatarRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(avatarRecordListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

@@ -951,7 +951,7 @@ public final class AutoChessSettleNotify extends com.google.protobuf.GeneratedFi
           scoreList_.makeImmutable();
           result.scoreList_ = scoreList_;
         } else {
-          result.scoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(scoreListBuilder_.buildProtobufList());
+          result.scoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(scoreListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
@@ -967,7 +967,7 @@ public final class AutoChessSettleNotify extends com.google.protobuf.GeneratedFi
           eJFAEGJNJLF_.makeImmutable();
           result.eJFAEGJNJLF_ = eJFAEGJNJLF_;
         } else {
-          result.eJFAEGJNJLF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eJFAEGJNJLFBuilder_.buildProtobufList());
+          result.eJFAEGJNJLF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(eJFAEGJNJLFBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000800) != 0)) {

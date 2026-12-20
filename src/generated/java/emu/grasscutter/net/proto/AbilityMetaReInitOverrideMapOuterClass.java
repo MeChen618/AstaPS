@@ -395,7 +395,7 @@ public final class AbilityMetaReInitOverrideMapOuterClass extends com.google.pro
           overrideMap_.makeImmutable();
           result.overrideMap_ = overrideMap_;
         } else {
-          result.overrideMap_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(overrideMapBuilder_.buildProtobufList());
+          result.overrideMap_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(overrideMapBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

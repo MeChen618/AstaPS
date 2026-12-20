@@ -713,7 +713,7 @@ public final class SignInInfoOuterClass extends com.google.protobuf.GeneratedFil
           signinDataList_.makeImmutable();
           result.signinDataList_ = signinDataList_;
         } else {
-          result.signinDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(signinDataListBuilder_.buildProtobufList());
+          result.signinDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(signinDataListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

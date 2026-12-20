@@ -632,7 +632,7 @@ public final class BeyondLocalCustomUiNodeDataOuterClass extends com.google.prot
           jOOLLMPDFJG_.makeImmutable();
           result.jOOLLMPDFJG_ = jOOLLMPDFJG_;
         } else {
-          result.jOOLLMPDFJG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(jOOLLMPDFJGBuilder_.buildProtobufList());
+          result.jOOLLMPDFJG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(jOOLLMPDFJGBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -648,7 +648,7 @@ public final class BeyondLocalCustomUiNodeDataOuterClass extends com.google.prot
           fOPNNMGFDGI_.makeImmutable();
           result.fOPNNMGFDGI_ = fOPNNMGFDGI_;
         } else {
-          result.fOPNNMGFDGI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(fOPNNMGFDGIBuilder_.buildProtobufList());
+          result.fOPNNMGFDGI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(fOPNNMGFDGIBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

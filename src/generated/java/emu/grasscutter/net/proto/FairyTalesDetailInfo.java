@@ -784,7 +784,7 @@ public final class FairyTalesDetailInfo extends com.google.protobuf.GeneratedFil
           kFOAECOGOEH_.makeImmutable();
           result.kFOAECOGOEH_ = kFOAECOGOEH_;
         } else {
-          result.kFOAECOGOEH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(kFOAECOGOEHBuilder_.buildProtobufList());
+          result.kFOAECOGOEH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(kFOAECOGOEHBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -792,7 +792,7 @@ public final class FairyTalesDetailInfo extends com.google.protobuf.GeneratedFil
           iDBEOIHAEGE_.makeImmutable();
           result.iDBEOIHAEGE_ = iDBEOIHAEGE_;
         } else {
-          result.iDBEOIHAEGE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(iDBEOIHAEGEBuilder_.buildProtobufList());
+          result.iDBEOIHAEGE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(iDBEOIHAEGEBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -800,7 +800,7 @@ public final class FairyTalesDetailInfo extends com.google.protobuf.GeneratedFil
           iCLGFCHIOMK_.makeImmutable();
           result.iCLGFCHIOMK_ = iCLGFCHIOMK_;
         } else {
-          result.iCLGFCHIOMK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(iCLGFCHIOMKBuilder_.buildProtobufList());
+          result.iCLGFCHIOMK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(iCLGFCHIOMKBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {

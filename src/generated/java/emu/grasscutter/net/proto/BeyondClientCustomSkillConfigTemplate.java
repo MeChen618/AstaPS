@@ -478,7 +478,7 @@ public final class BeyondClientCustomSkillConfigTemplate extends com.google.prot
           nBLFAHAALOI_.makeImmutable();
           result.nBLFAHAALOI_ = nBLFAHAALOI_;
         } else {
-          result.nBLFAHAALOI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(nBLFAHAALOIBuilder_.buildProtobufList());
+          result.nBLFAHAALOI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(nBLFAHAALOIBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

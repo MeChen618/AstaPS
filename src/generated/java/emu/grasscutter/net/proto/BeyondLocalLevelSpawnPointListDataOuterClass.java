@@ -429,7 +429,7 @@ public final class BeyondLocalLevelSpawnPointListDataOuterClass extends com.goog
           spawnPoints_.makeImmutable();
           result.spawnPoints_ = spawnPoints_;
         } else {
-          result.spawnPoints_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(spawnPointsBuilder_.buildProtobufList());
+          result.spawnPoints_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(spawnPointsBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

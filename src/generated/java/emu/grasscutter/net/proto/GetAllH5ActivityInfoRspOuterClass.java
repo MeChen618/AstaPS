@@ -469,7 +469,7 @@ public final class GetAllH5ActivityInfoRspOuterClass extends com.google.protobuf
           h5ActivityInfoList_.makeImmutable();
           result.h5ActivityInfoList_ = h5ActivityInfoList_;
         } else {
-          result.h5ActivityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(h5ActivityInfoListBuilder_.buildProtobufList());
+          result.h5ActivityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(h5ActivityInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

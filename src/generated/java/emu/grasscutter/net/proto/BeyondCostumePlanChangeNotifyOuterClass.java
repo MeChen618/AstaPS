@@ -433,7 +433,7 @@ public final class BeyondCostumePlanChangeNotifyOuterClass extends com.google.pr
           CostumeSetList_.makeImmutable();
           result.CostumeSetList_ = CostumeSetList_;
         } else {
-          result.CostumeSetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(CostumeSetListBuilder_.buildProtobufList());
+          result.CostumeSetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(CostumeSetListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

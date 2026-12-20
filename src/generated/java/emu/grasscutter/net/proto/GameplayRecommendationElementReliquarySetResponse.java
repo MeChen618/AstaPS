@@ -428,7 +428,7 @@ public final class GameplayRecommendationElementReliquarySetResponse extends com
           ReliquaryDataList_.makeImmutable();
           result.ReliquaryDataList_ = ReliquaryDataList_;
         } else {
-          result.ReliquaryDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(ReliquaryDataListBuilder_.buildProtobufList());
+          result.ReliquaryDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(ReliquaryDataListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

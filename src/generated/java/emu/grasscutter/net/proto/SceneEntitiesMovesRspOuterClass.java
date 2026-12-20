@@ -403,7 +403,7 @@ public final class SceneEntitiesMovesRspOuterClass extends com.google.protobuf.G
           entityMoveFailInfoList_.makeImmutable();
           result.entityMoveFailInfoList_ = entityMoveFailInfoList_;
         } else {
-          result.entityMoveFailInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(entityMoveFailInfoListBuilder_.buildProtobufList());
+          result.entityMoveFailInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(entityMoveFailInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

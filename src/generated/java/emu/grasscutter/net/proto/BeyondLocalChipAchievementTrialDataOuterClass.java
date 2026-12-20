@@ -610,7 +610,7 @@ public final class BeyondLocalChipAchievementTrialDataOuterClass extends com.goo
           oINEFFLCAAO_.makeImmutable();
           result.oINEFFLCAAO_ = oINEFFLCAAO_;
         } else {
-          result.oINEFFLCAAO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(oINEFFLCAAOBuilder_.buildProtobufList());
+          result.oINEFFLCAAO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(oINEFFLCAAOBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

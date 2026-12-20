@@ -677,7 +677,7 @@ public final class AdventurerStatueDriftBottleCardDetail extends com.google.prot
           bPALCFPAGEB_.makeImmutable();
           result.bPALCFPAGEB_ = bPALCFPAGEB_;
         } else {
-          result.bPALCFPAGEB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(bPALCFPAGEBBuilder_.buildProtobufList());
+          result.bPALCFPAGEB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(bPALCFPAGEBBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -697,7 +697,7 @@ public final class AdventurerStatueDriftBottleCardDetail extends com.google.prot
           mHGFKGGMKOO_.makeImmutable();
           result.mHGFKGGMKOO_ = mHGFKGGMKOO_;
         } else {
-          result.mHGFKGGMKOO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mHGFKGGMKOOBuilder_.buildProtobufList());
+          result.mHGFKGGMKOO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(mHGFKGGMKOOBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {

@@ -1659,7 +1659,7 @@ public final class BreakoutSnapShotOuterClass extends com.google.protobuf.Genera
           ballList_.makeImmutable();
           result.ballList_ = ballList_;
         } else {
-          result.ballList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(ballListBuilder_.buildProtobufList());
+          result.ballList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(ballListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -1667,7 +1667,7 @@ public final class BreakoutSnapShotOuterClass extends com.google.protobuf.Genera
           physicalObjectList_.makeImmutable();
           result.physicalObjectList_ = physicalObjectList_;
         } else {
-          result.physicalObjectList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(physicalObjectListBuilder_.buildProtobufList());
+          result.physicalObjectList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(physicalObjectListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
@@ -1675,7 +1675,7 @@ public final class BreakoutSnapShotOuterClass extends com.google.protobuf.Genera
           actionList_.makeImmutable();
           result.actionList_ = actionList_;
         } else {
-          result.actionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(actionListBuilder_.buildProtobufList());
+          result.actionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(actionListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
@@ -1711,7 +1711,7 @@ public final class BreakoutSnapShotOuterClass extends com.google.protobuf.Genera
           spawnPointList_.makeImmutable();
           result.spawnPointList_ = spawnPointList_;
         } else {
-          result.spawnPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(spawnPointListBuilder_.buildProtobufList());
+          result.spawnPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(spawnPointListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00004000) != 0)) {
@@ -1723,7 +1723,7 @@ public final class BreakoutSnapShotOuterClass extends com.google.protobuf.Genera
           brickElementReactionList_.makeImmutable();
           result.brickElementReactionList_ = brickElementReactionList_;
         } else {
-          result.brickElementReactionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(brickElementReactionListBuilder_.buildProtobufList());
+          result.brickElementReactionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(brickElementReactionListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00010000) != 0)) {
@@ -1731,7 +1731,7 @@ public final class BreakoutSnapShotOuterClass extends com.google.protobuf.Genera
           ballElementReactionList_.makeImmutable();
           result.ballElementReactionList_ = ballElementReactionList_;
         } else {
-          result.ballElementReactionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(ballElementReactionListBuilder_.buildProtobufList());
+          result.ballElementReactionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(ballElementReactionListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00020000) != 0)) {
@@ -1739,7 +1739,7 @@ public final class BreakoutSnapShotOuterClass extends com.google.protobuf.Genera
           uidInfoList_.makeImmutable();
           result.uidInfoList_ = uidInfoList_;
         } else {
-          result.uidInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(uidInfoListBuilder_.buildProtobufList());
+          result.uidInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(uidInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00040000) != 0)) {
@@ -1747,7 +1747,7 @@ public final class BreakoutSnapShotOuterClass extends com.google.protobuf.Genera
           dynamicObjectList_.makeImmutable();
           result.dynamicObjectList_ = dynamicObjectList_;
         } else {
-          result.dynamicObjectList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dynamicObjectListBuilder_.buildProtobufList());
+          result.dynamicObjectList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(dynamicObjectListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00080000) != 0)) {

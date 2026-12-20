@@ -686,7 +686,7 @@ public final class BeyondLocalRouteDataOuterClass extends com.google.protobuf.Ge
           pointList_.makeImmutable();
           result.pointList_ = pointList_;
         } else {
-          result.pointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(pointListBuilder_.buildProtobufList());
+          result.pointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(pointListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -694,7 +694,7 @@ public final class BeyondLocalRouteDataOuterClass extends com.google.protobuf.Ge
           oNGLJCJPJFG_.makeImmutable();
           result.oNGLJCJPJFG_ = oNGLJCJPJFG_;
         } else {
-          result.oNGLJCJPJFG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(oNGLJCJPJFGBuilder_.buildProtobufList());
+          result.oNGLJCJPJFG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(oNGLJCJPJFGBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {

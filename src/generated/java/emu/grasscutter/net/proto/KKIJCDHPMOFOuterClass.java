@@ -729,7 +729,7 @@ public final class KKIJCDHPMOFOuterClass extends com.google.protobuf.GeneratedFi
           nodeList_.makeImmutable();
           result.nodeList_ = nodeList_;
         } else {
-          result.nodeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(nodeListBuilder_.buildProtobufList());
+          result.nodeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(nodeListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -741,7 +741,7 @@ public final class KKIJCDHPMOFOuterClass extends com.google.protobuf.GeneratedFi
           aGGKPHGFIHA_.makeImmutable();
           result.aGGKPHGFIHA_ = aGGKPHGFIHA_;
         } else {
-          result.aGGKPHGFIHA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(aGGKPHGFIHABuilder_.buildProtobufList());
+          result.aGGKPHGFIHA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(aGGKPHGFIHABuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

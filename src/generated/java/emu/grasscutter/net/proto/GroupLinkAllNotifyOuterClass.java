@@ -403,7 +403,7 @@ public final class GroupLinkAllNotifyOuterClass extends com.google.protobuf.Gene
           bundleList_.makeImmutable();
           result.bundleList_ = bundleList_;
         } else {
-          result.bundleList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(bundleListBuilder_.buildProtobufList());
+          result.bundleList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(bundleListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

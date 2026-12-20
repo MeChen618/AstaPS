@@ -632,7 +632,7 @@ public final class JDCKELPBPKFOuterClass extends com.google.protobuf.GeneratedFi
           jAPIKILNBGI_.makeImmutable();
           result.jAPIKILNBGI_ = jAPIKILNBGI_;
         } else {
-          result.jAPIKILNBGI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(jAPIKILNBGIBuilder_.buildProtobufList());
+          result.jAPIKILNBGI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(jAPIKILNBGIBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

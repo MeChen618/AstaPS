@@ -694,7 +694,7 @@ public final class BreakoutSpawnPointOuterClass extends com.google.protobuf.Gene
           spawnedBrickList_.makeImmutable();
           result.spawnedBrickList_ = spawnedBrickList_;
         } else {
-          result.spawnedBrickList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(spawnedBrickListBuilder_.buildProtobufList());
+          result.spawnedBrickList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(spawnedBrickListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -710,7 +710,7 @@ public final class BreakoutSpawnPointOuterClass extends com.google.protobuf.Gene
           pHNIPOOLLKH_.makeImmutable();
           result.pHNIPOOLLKH_ = pHNIPOOLLKH_;
         } else {
-          result.pHNIPOOLLKH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(pHNIPOOLLKHBuilder_.buildProtobufList());
+          result.pHNIPOOLLKH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(pHNIPOOLLKHBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {

@@ -478,7 +478,7 @@ public final class BeyondLocalArchiveChatChannelCollectionOuterClass extends com
           bKKGOKGHEIF_.makeImmutable();
           result.bKKGOKGHEIF_ = bKKGOKGHEIF_;
         } else {
-          result.bKKGOKGHEIF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(bKKGOKGHEIFBuilder_.buildProtobufList());
+          result.bKKGOKGHEIF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(bKKGOKGHEIFBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

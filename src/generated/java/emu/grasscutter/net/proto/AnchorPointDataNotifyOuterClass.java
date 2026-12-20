@@ -502,7 +502,7 @@ public final class AnchorPointDataNotifyOuterClass extends com.google.protobuf.G
           anchorPointList_.makeImmutable();
           result.anchorPointList_ = anchorPointList_;
         } else {
-          result.anchorPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(anchorPointListBuilder_.buildProtobufList());
+          result.anchorPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(anchorPointListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -510,7 +510,7 @@ public final class AnchorPointDataNotifyOuterClass extends com.google.protobuf.G
           AnchorPointMaterialNextUsableTimeList_.makeImmutable();
           result.AnchorPointMaterialNextUsableTimeList_ = AnchorPointMaterialNextUsableTimeList_;
         } else {
-          result.AnchorPointMaterialNextUsableTimeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(AnchorPointMaterialNextUsableTimeListBuilder_.buildProtobufList());
+          result.AnchorPointMaterialNextUsableTimeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(AnchorPointMaterialNextUsableTimeListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

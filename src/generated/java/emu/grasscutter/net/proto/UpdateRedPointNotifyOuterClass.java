@@ -403,7 +403,7 @@ public final class UpdateRedPointNotifyOuterClass extends com.google.protobuf.Ge
           redPointList_.makeImmutable();
           result.redPointList_ = redPointList_;
         } else {
-          result.redPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(redPointListBuilder_.buildProtobufList());
+          result.redPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(redPointListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

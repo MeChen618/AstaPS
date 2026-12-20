@@ -395,7 +395,7 @@ public final class BubbleDramaPhotoLevelInfo extends com.google.protobuf.Generat
           jNOEJBAAIEF_.makeImmutable();
           result.jNOEJBAAIEF_ = jNOEJBAAIEF_;
         } else {
-          result.jNOEJBAAIEF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(jNOEJBAAIEFBuilder_.buildProtobufList());
+          result.jNOEJBAAIEF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(jNOEJBAAIEFBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

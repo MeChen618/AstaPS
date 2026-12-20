@@ -632,7 +632,7 @@ public final class BHNCLBCKACNOuterClass extends com.google.protobuf.GeneratedFi
           iIPEJNKDKFA_.makeImmutable();
           result.iIPEJNKDKFA_ = iIPEJNKDKFA_;
         } else {
-          result.iIPEJNKDKFA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(iIPEJNKDKFABuilder_.buildProtobufList());
+          result.iIPEJNKDKFA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(iIPEJNKDKFABuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

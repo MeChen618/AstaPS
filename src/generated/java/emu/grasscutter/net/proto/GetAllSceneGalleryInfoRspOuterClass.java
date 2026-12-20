@@ -432,7 +432,7 @@ public final class GetAllSceneGalleryInfoRspOuterClass extends com.google.protob
           galleryInfoList_.makeImmutable();
           result.galleryInfoList_ = galleryInfoList_;
         } else {
-          result.galleryInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(galleryInfoListBuilder_.buildProtobufList());
+          result.galleryInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(galleryInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

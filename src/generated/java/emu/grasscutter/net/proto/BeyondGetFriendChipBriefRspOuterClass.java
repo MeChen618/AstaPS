@@ -491,7 +491,7 @@ public final class BeyondGetFriendChipBriefRspOuterClass extends com.google.prot
           lIGGCLDBPDL_.makeImmutable();
           result.lIGGCLDBPDL_ = lIGGCLDBPDL_;
         } else {
-          result.lIGGCLDBPDL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(lIGGCLDBPDLBuilder_.buildProtobufList());
+          result.lIGGCLDBPDL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(lIGGCLDBPDLBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

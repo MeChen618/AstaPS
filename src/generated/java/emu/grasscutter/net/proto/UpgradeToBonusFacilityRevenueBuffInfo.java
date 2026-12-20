@@ -458,7 +458,7 @@ public final class UpgradeToBonusFacilityRevenueBuffInfo extends com.google.prot
           fEJFMEBGMNI_.makeImmutable();
           result.fEJFMEBGMNI_ = fEJFMEBGMNI_;
         } else {
-          result.fEJFMEBGMNI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(fEJFMEBGMNIBuilder_.buildProtobufList());
+          result.fEJFMEBGMNI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(fEJFMEBGMNIBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

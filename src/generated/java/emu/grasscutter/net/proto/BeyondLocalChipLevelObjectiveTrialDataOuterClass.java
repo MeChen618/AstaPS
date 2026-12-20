@@ -576,7 +576,7 @@ public final class BeyondLocalChipLevelObjectiveTrialDataOuterClass extends com.
           oLOMMJDKHKP_.makeImmutable();
           result.oLOMMJDKHKP_ = oLOMMJDKHKP_;
         } else {
-          result.oLOMMJDKHKP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(oLOMMJDKHKPBuilder_.buildProtobufList());
+          result.oLOMMJDKHKP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(oLOMMJDKHKPBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

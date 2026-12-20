@@ -573,7 +573,7 @@ emu.grasscutter.net.proto.FishInfoOuterClass.FishInfo defaultValue) {
           fishingScoreList_.makeImmutable();
           result.fishingScoreList_ = fishingScoreList_;
         } else {
-          result.fishingScoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(fishingScoreListBuilder_.buildProtobufList());
+          result.fishingScoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(fishingScoreListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -395,7 +395,7 @@ public final class _LanV6CardTextInfoOuterClass extends com.google.protobuf.Gene
           CardText_.makeImmutable();
           result.CardText_ = CardText_;
         } else {
-          result.CardText_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(CardTextBuilder_.buildProtobufList());
+          result.CardText_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(CardTextBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

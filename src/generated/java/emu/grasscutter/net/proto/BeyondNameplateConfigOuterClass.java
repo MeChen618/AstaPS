@@ -1250,7 +1250,7 @@ public final class BeyondNameplateConfigOuterClass extends com.google.protobuf.G
           indicatorList_.makeImmutable();
           result.indicatorList_ = indicatorList_;
         } else {
-          result.indicatorList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(indicatorListBuilder_.buildProtobufList());
+          result.indicatorList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(indicatorListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00002000) != 0)) {
@@ -1258,7 +1258,7 @@ public final class BeyondNameplateConfigOuterClass extends com.google.protobuf.G
           billboardList_.makeImmutable();
           result.billboardList_ = billboardList_;
         } else {
-          result.billboardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(billboardListBuilder_.buildProtobufList());
+          result.billboardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(billboardListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00004000) != 0)) {

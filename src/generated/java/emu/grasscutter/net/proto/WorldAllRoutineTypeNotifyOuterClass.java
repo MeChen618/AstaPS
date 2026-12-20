@@ -403,7 +403,7 @@ public final class WorldAllRoutineTypeNotifyOuterClass extends com.google.protob
           worldRoutineTypeList_.makeImmutable();
           result.worldRoutineTypeList_ = worldRoutineTypeList_;
         } else {
-          result.worldRoutineTypeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(worldRoutineTypeListBuilder_.buildProtobufList());
+          result.worldRoutineTypeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(worldRoutineTypeListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

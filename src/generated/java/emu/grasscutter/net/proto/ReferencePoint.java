@@ -395,7 +395,7 @@ public final class ReferencePoint extends com.google.protobuf.GeneratedFile {
           referencePointList_.makeImmutable();
           result.referencePointList_ = referencePointList_;
         } else {
-          result.referencePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(referencePointListBuilder_.buildProtobufList());
+          result.referencePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(referencePointListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -395,7 +395,7 @@ public final class AttachPointDutyExtra extends com.google.protobuf.GeneratedFil
           aPNIMNCAGML_.makeImmutable();
           result.aPNIMNCAGML_ = aPNIMNCAGML_;
         } else {
-          result.aPNIMNCAGML_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(aPNIMNCAGMLBuilder_.buildProtobufList());
+          result.aPNIMNCAGML_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(aPNIMNCAGMLBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

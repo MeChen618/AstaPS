@@ -403,7 +403,7 @@ public final class TpsRegionalPlaySupplyInfoNotifyOuterClass extends com.google.
           cKBJPMGHPOM_.makeImmutable();
           result.cKBJPMGHPOM_ = cKBJPMGHPOM_;
         } else {
-          result.cKBJPMGHPOM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cKBJPMGHPOMBuilder_.buildProtobufList());
+          result.cKBJPMGHPOM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(cKBJPMGHPOMBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

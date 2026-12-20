@@ -424,7 +424,7 @@ public final class GCGSkillLimitsInfoOuterClass extends com.google.protobuf.Gene
           limitsList_.makeImmutable();
           result.limitsList_ = limitsList_;
         } else {
-          result.limitsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(limitsListBuilder_.buildProtobufList());
+          result.limitsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(limitsListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

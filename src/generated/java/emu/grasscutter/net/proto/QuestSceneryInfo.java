@@ -395,7 +395,7 @@ public final class QuestSceneryInfo extends com.google.protobuf.GeneratedFile {
           QuestSceneryList_.makeImmutable();
           result.QuestSceneryList_ = QuestSceneryList_;
         } else {
-          result.QuestSceneryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(QuestSceneryListBuilder_.buildProtobufList());
+          result.QuestSceneryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(QuestSceneryListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

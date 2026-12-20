@@ -395,7 +395,7 @@ public final class MinimapMarkDutyExtra extends com.google.protobuf.GeneratedFil
           cMJCEEIMELH_.makeImmutable();
           result.cMJCEEIMELH_ = cMJCEEIMELH_;
         } else {
-          result.cMJCEEIMELH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cMJCEEIMELHBuilder_.buildProtobufList());
+          result.cMJCEEIMELH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(cMJCEEIMELHBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

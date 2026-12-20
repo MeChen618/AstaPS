@@ -403,7 +403,7 @@ public final class FireworksReformDataNotifyOuterClass extends com.google.protob
           fireworksReformDataList_.makeImmutable();
           result.fireworksReformDataList_ = fireworksReformDataList_;
         } else {
-          result.fireworksReformDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(fireworksReformDataListBuilder_.buildProtobufList());
+          result.fireworksReformDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(fireworksReformDataListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

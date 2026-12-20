@@ -494,7 +494,7 @@ public final class BeyondUgcAiSkillParameterConfigOuterClass extends com.google.
           hLGFGNFKMKP_.makeImmutable();
           result.hLGFGNFKMKP_ = hLGFGNFKMKP_;
         } else {
-          result.hLGFGNFKMKP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(hLGFGNFKMKPBuilder_.buildProtobufList());
+          result.hLGFGNFKMKP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(hLGFGNFKMKPBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -502,7 +502,7 @@ public final class BeyondUgcAiSkillParameterConfigOuterClass extends com.google.
           fAGHGCEAKIF_.makeImmutable();
           result.fAGHGCEAKIF_ = fAGHGCEAKIF_;
         } else {
-          result.fAGHGCEAKIF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(fAGHGCEAKIFBuilder_.buildProtobufList());
+          result.fAGHGCEAKIF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(fAGHGCEAKIFBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

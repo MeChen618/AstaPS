@@ -395,7 +395,7 @@ public final class RoleStatusDutyExtra extends com.google.protobuf.GeneratedFile
           aFJJHLPFDML_.makeImmutable();
           result.aFJJHLPFDML_ = aFJJHLPFDML_;
         } else {
-          result.aFJJHLPFDML_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(aFJJHLPFDMLBuilder_.buildProtobufList());
+          result.aFJJHLPFDML_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(aFJJHLPFDMLBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

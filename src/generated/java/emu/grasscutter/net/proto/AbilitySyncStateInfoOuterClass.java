@@ -825,7 +825,7 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
           dynamicValueMap_.makeImmutable();
           result.dynamicValueMap_ = dynamicValueMap_;
         } else {
-          result.dynamicValueMap_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dynamicValueMapBuilder_.buildProtobufList());
+          result.dynamicValueMap_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(dynamicValueMapBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -833,7 +833,7 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
           appliedAbilities_.makeImmutable();
           result.appliedAbilities_ = appliedAbilities_;
         } else {
-          result.appliedAbilities_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(appliedAbilitiesBuilder_.buildProtobufList());
+          result.appliedAbilities_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(appliedAbilitiesBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -841,7 +841,7 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
           appliedModifiers_.makeImmutable();
           result.appliedModifiers_ = appliedModifiers_;
         } else {
-          result.appliedModifiers_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(appliedModifiersBuilder_.buildProtobufList());
+          result.appliedModifiers_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(appliedModifiersBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -849,7 +849,7 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
           mixinRecoverInfos_.makeImmutable();
           result.mixinRecoverInfos_ = mixinRecoverInfos_;
         } else {
-          result.mixinRecoverInfos_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mixinRecoverInfosBuilder_.buildProtobufList());
+          result.mixinRecoverInfos_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(mixinRecoverInfosBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
@@ -857,7 +857,7 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
           sgvDynamicValueMap_.makeImmutable();
           result.sgvDynamicValueMap_ = sgvDynamicValueMap_;
         } else {
-          result.sgvDynamicValueMap_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(sgvDynamicValueMapBuilder_.buildProtobufList());
+          result.sgvDynamicValueMap_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(sgvDynamicValueMapBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -395,7 +395,7 @@ public final class SandwormCannonDetailInfo extends com.google.protobuf.Generate
           jMFGNPHDEGD_.makeImmutable();
           result.jMFGNPHDEGD_ = jMFGNPHDEGD_;
         } else {
-          result.jMFGNPHDEGD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(jMFGNPHDEGDBuilder_.buildProtobufList());
+          result.jMFGNPHDEGD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(jMFGNPHDEGDBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

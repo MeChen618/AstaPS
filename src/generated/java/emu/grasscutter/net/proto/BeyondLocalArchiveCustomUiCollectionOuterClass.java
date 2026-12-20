@@ -504,7 +504,7 @@ public final class BeyondLocalArchiveCustomUiCollectionOuterClass extends com.go
           nodeList_.makeImmutable();
           result.nodeList_ = nodeList_;
         } else {
-          result.nodeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(nodeListBuilder_.buildProtobufList());
+          result.nodeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(nodeListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

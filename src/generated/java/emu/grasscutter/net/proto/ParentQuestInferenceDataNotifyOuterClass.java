@@ -470,7 +470,7 @@ public final class ParentQuestInferenceDataNotifyOuterClass extends com.google.p
           inferencePageList_.makeImmutable();
           result.inferencePageList_ = inferencePageList_;
         } else {
-          result.inferencePageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(inferencePageListBuilder_.buildProtobufList());
+          result.inferencePageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(inferencePageListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

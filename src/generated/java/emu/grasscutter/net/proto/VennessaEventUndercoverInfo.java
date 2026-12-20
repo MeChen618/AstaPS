@@ -789,7 +789,7 @@ public final class VennessaEventUndercoverInfo extends com.google.protobuf.Gener
           recordList_.makeImmutable();
           result.recordList_ = recordList_;
         } else {
-          result.recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(recordListBuilder_.buildProtobufList());
+          result.recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(recordListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -809,7 +809,7 @@ public final class VennessaEventUndercoverInfo extends com.google.protobuf.Gener
           cMBLCCNAGGP_.makeImmutable();
           result.cMBLCCNAGGP_ = cMBLCCNAGGP_;
         } else {
-          result.cMBLCCNAGGP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cMBLCCNAGGPBuilder_.buildProtobufList());
+          result.cMBLCCNAGGP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(cMBLCCNAGGPBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
@@ -817,7 +817,7 @@ public final class VennessaEventUndercoverInfo extends com.google.protobuf.Gener
           iEKPMGMMBNB_.makeImmutable();
           result.iEKPMGMMBNB_ = iEKPMGMMBNB_;
         } else {
-          result.iEKPMGMMBNB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(iEKPMGMMBNBBuilder_.buildProtobufList());
+          result.iEKPMGMMBNB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(iEKPMGMMBNBBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {

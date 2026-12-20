@@ -597,7 +597,7 @@ public final class BatchBuyGoodsRspOuterClass extends com.google.protobuf.Genera
           buyGoodsList_.makeImmutable();
           result.buyGoodsList_ = buyGoodsList_;
         } else {
-          result.buyGoodsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(buyGoodsListBuilder_.buildProtobufList());
+          result.buyGoodsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(buyGoodsListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -605,7 +605,7 @@ public final class BatchBuyGoodsRspOuterClass extends com.google.protobuf.Genera
           goodsList_.makeImmutable();
           result.goodsList_ = goodsList_;
         } else {
-          result.goodsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(goodsListBuilder_.buildProtobufList());
+          result.goodsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(goodsListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {

@@ -403,7 +403,7 @@ public final class ReliquaryFilterStateSaveNotifyOuterClass extends com.google.p
           reliquaryFilterStateMap_.makeImmutable();
           result.reliquaryFilterStateMap_ = reliquaryFilterStateMap_;
         } else {
-          result.reliquaryFilterStateMap_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(reliquaryFilterStateMapBuilder_.buildProtobufList());
+          result.reliquaryFilterStateMap_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(reliquaryFilterStateMapBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

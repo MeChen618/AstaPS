@@ -403,7 +403,7 @@ public final class AddQuestContentProgressBatchReq extends com.google.protobuf.G
           progressInfoList_.makeImmutable();
           result.progressInfoList_ = progressInfoList_;
         } else {
-          result.progressInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(progressInfoListBuilder_.buildProtobufList());
+          result.progressInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(progressInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

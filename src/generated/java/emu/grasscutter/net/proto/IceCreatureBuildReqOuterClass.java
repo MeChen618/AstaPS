@@ -849,7 +849,7 @@ public final class IceCreatureBuildReqOuterClass extends com.google.protobuf.Gen
           globalValueList_.makeImmutable();
           result.globalValueList_ = globalValueList_;
         } else {
-          result.globalValueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(globalValueListBuilder_.buildProtobufList());
+          result.globalValueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(globalValueListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {

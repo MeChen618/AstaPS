@@ -914,7 +914,7 @@ public final class ALIFDJAMMGPOuterClass extends com.google.protobuf.GeneratedFi
           lNGFENKKNEE_.makeImmutable();
           result.lNGFENKKNEE_ = lNGFENKKNEE_;
         } else {
-          result.lNGFENKKNEE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(lNGFENKKNEEBuilder_.buildProtobufList());
+          result.lNGFENKKNEE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(lNGFENKKNEEBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000400) != 0)) {

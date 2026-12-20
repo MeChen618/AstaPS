@@ -395,7 +395,7 @@ public final class SetTeamOp extends com.google.protobuf.GeneratedFile {
           teamInfoList_.makeImmutable();
           result.teamInfoList_ = teamInfoList_;
         } else {
-          result.teamInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(teamInfoListBuilder_.buildProtobufList());
+          result.teamInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(teamInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -395,7 +395,7 @@ public final class BuoyantCombatDetailInfoOuterClass extends com.google.protobuf
           dailyInfoList_.makeImmutable();
           result.dailyInfoList_ = dailyInfoList_;
         } else {
-          result.dailyInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dailyInfoListBuilder_.buildProtobufList());
+          result.dailyInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(dailyInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

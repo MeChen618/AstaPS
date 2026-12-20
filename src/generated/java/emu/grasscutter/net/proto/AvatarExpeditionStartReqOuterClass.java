@@ -403,7 +403,7 @@ public final class AvatarExpeditionStartReqOuterClass extends com.google.protobu
           BasicInfoList_.makeImmutable();
           result.BasicInfoList_ = BasicInfoList_;
         } else {
-          result.BasicInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(BasicInfoListBuilder_.buildProtobufList());
+          result.BasicInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(BasicInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

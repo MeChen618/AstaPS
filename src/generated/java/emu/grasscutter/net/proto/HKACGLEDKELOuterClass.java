@@ -395,7 +395,7 @@ public final class HKACGLEDKELOuterClass extends com.google.protobuf.GeneratedFi
           nKLPGLIPNMG_.makeImmutable();
           result.nKLPGLIPNMG_ = nKLPGLIPNMG_;
         } else {
-          result.nKLPGLIPNMG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(nKLPGLIPNMGBuilder_.buildProtobufList());
+          result.nKLPGLIPNMG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(nKLPGLIPNMGBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

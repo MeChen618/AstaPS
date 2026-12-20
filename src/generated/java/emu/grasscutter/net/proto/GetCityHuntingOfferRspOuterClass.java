@@ -606,7 +606,7 @@ public final class GetCityHuntingOfferRspOuterClass extends com.google.protobuf.
           huntingOfferList_.makeImmutable();
           result.huntingOfferList_ = huntingOfferList_;
         } else {
-          result.huntingOfferList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(huntingOfferListBuilder_.buildProtobufList());
+          result.huntingOfferList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(huntingOfferListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

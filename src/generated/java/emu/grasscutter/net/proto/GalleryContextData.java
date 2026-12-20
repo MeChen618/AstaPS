@@ -458,7 +458,7 @@ public final class GalleryContextData extends com.google.protobuf.GeneratedFile 
           GalleryContextEntryList_.makeImmutable();
           result.GalleryContextEntryList_ = GalleryContextEntryList_;
         } else {
-          result.GalleryContextEntryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(GalleryContextEntryListBuilder_.buildProtobufList());
+          result.GalleryContextEntryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(GalleryContextEntryListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

@@ -462,7 +462,7 @@ public final class BeyondSubHitboxConfigOuterClass extends com.google.protobuf.G
           hitboxsList_.makeImmutable();
           result.hitboxsList_ = hitboxsList_;
         } else {
-          result.hitboxsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(hitboxsListBuilder_.buildProtobufList());
+          result.hitboxsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(hitboxsListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

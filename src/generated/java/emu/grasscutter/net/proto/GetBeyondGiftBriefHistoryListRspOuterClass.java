@@ -565,7 +565,7 @@ public final class GetBeyondGiftBriefHistoryListRspOuterClass extends com.google
           giftHistoryList_.makeImmutable();
           result.giftHistoryList_ = giftHistoryList_;
         } else {
-          result.giftHistoryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(giftHistoryListBuilder_.buildProtobufList());
+          result.giftHistoryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(giftHistoryListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -577,7 +577,7 @@ public final class GetBeyondGiftBriefHistoryListRspOuterClass extends com.google
           friendBriefList_.makeImmutable();
           result.friendBriefList_ = friendBriefList_;
         } else {
-          result.friendBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(friendBriefListBuilder_.buildProtobufList());
+          result.friendBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(friendBriefListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -713,7 +713,7 @@ public final class BartenderActivityDetailInfoOuterClass extends com.google.prot
           unlockTaskList_.makeImmutable();
           result.unlockTaskList_ = unlockTaskList_;
         } else {
-          result.unlockTaskList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(unlockTaskListBuilder_.buildProtobufList());
+          result.unlockTaskList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(unlockTaskListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -721,7 +721,7 @@ public final class BartenderActivityDetailInfoOuterClass extends com.google.prot
           unlockLevelList_.makeImmutable();
           result.unlockLevelList_ = unlockLevelList_;
         } else {
-          result.unlockLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(unlockLevelListBuilder_.buildProtobufList());
+          result.unlockLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(unlockLevelListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {

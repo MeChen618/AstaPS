@@ -482,7 +482,7 @@ public final class ConfigIntByMultiComboBox extends com.google.protobuf.Generate
           nPNDGNFPHHC_.makeImmutable();
           result.nPNDGNFPHHC_ = nPNDGNFPHHC_;
         } else {
-          result.nPNDGNFPHHC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(nPNDGNFPHHCBuilder_.buildProtobufList());
+          result.nPNDGNFPHHC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(nPNDGNFPHHCBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

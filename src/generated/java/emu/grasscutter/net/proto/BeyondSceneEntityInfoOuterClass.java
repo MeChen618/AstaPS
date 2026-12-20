@@ -1157,7 +1157,7 @@ public final class BeyondSceneEntityInfoOuterClass extends com.google.protobuf.G
           pPJEOBPNBPN_.makeImmutable();
           result.pPJEOBPNBPN_ = pPJEOBPNBPN_;
         } else {
-          result.pPJEOBPNBPN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(pPJEOBPNBPNBuilder_.buildProtobufList());
+          result.pPJEOBPNBPN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(pPJEOBPNBPNBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {

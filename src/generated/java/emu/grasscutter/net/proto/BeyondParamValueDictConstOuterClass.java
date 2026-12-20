@@ -395,7 +395,7 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
           jBNCMPJEBHE_.makeImmutable();
           result.jBNCMPJEBHE_ = jBNCMPJEBHE_;
         } else {
-          result.jBNCMPJEBHE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(jBNCMPJEBHEBuilder_.buildProtobufList());
+          result.jBNCMPJEBHE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(jBNCMPJEBHEBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -1145,7 +1145,7 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
           memberList_.makeImmutable();
           result.memberList_ = memberList_;
         } else {
-          result.memberList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(memberListBuilder_.buildProtobufList());
+          result.memberList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(memberListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -1895,7 +1895,7 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
           structList_.makeImmutable();
           result.structList_ = structList_;
         } else {
-          result.structList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(structListBuilder_.buildProtobufList());
+          result.structList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(structListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -4328,7 +4328,7 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
             valueList_.makeImmutable();
             result.valueList_ = valueList_;
           } else {
-            result.valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(valueListBuilder_.buildProtobufList());
+            result.valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(valueListBuilder_.buildProtobufList());
           }
           }
           result.bitField0_ |= to_bitField0_;
@@ -6014,7 +6014,7 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
             valueList_.makeImmutable();
             result.valueList_ = valueList_;
           } else {
-            result.valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(valueListBuilder_.buildProtobufList());
+            result.valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(valueListBuilder_.buildProtobufList());
           }
           }
           result.bitField0_ |= to_bitField0_;

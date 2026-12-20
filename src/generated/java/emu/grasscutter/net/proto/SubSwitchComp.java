@@ -395,7 +395,7 @@ public final class SubSwitchComp extends com.google.protobuf.GeneratedFile {
           lBFOJBMMGMI_.makeImmutable();
           result.lBFOJBMMGMI_ = lBFOJBMMGMI_;
         } else {
-          result.lBFOJBMMGMI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(lBFOJBMMGMIBuilder_.buildProtobufList());
+          result.lBFOJBMMGMI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(lBFOJBMMGMIBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

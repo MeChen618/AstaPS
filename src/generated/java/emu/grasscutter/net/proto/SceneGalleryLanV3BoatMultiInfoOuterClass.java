@@ -395,7 +395,7 @@ public final class SceneGalleryLanV3BoatMultiInfoOuterClass extends com.google.p
           playerData_.makeImmutable();
           result.playerData_ = playerData_;
         } else {
-          result.playerData_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(playerDataBuilder_.buildProtobufList());
+          result.playerData_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(playerDataBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

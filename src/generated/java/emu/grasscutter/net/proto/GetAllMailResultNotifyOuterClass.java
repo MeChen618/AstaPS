@@ -595,7 +595,7 @@ public final class GetAllMailResultNotifyOuterClass extends com.google.protobuf.
           mailList_.makeImmutable();
           result.mailList_ = mailList_;
         } else {
-          result.mailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mailListBuilder_.buildProtobufList());
+          result.mailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(mailListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {

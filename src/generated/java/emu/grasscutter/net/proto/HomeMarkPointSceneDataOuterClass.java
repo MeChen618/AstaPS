@@ -617,7 +617,7 @@ public final class HomeMarkPointSceneDataOuterClass extends com.google.protobuf.
           furnitureList_.makeImmutable();
           result.furnitureList_ = furnitureList_;
         } else {
-          result.furnitureList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(furnitureListBuilder_.buildProtobufList());
+          result.furnitureList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(furnitureListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {

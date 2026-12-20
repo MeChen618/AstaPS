@@ -490,7 +490,7 @@ public final class AddAvatarTalentNotifyOuterClass extends com.google.protobuf.G
           transferItemList_.makeImmutable();
           result.transferItemList_ = transferItemList_;
         } else {
-          result.transferItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(transferItemListBuilder_.buildProtobufList());
+          result.transferItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(transferItemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

@@ -395,7 +395,7 @@ public final class CJMKAFEANOLOuterClass extends com.google.protobuf.GeneratedFi
           oOPFJGAIBDB_.makeImmutable();
           result.oOPFJGAIBDB_ = oOPFJGAIBDB_;
         } else {
-          result.oOPFJGAIBDB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(oOPFJGAIBDBBuilder_.buildProtobufList());
+          result.oOPFJGAIBDB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(oOPFJGAIBDBBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

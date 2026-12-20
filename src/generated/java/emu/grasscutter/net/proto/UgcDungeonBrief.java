@@ -1166,7 +1166,7 @@ public final class UgcDungeonBrief extends com.google.protobuf.GeneratedFile {
           RoomBriefList_.makeImmutable();
           result.RoomBriefList_ = RoomBriefList_;
         } else {
-          result.RoomBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(RoomBriefListBuilder_.buildProtobufList());
+          result.RoomBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(RoomBriefListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00004000) != 0)) {

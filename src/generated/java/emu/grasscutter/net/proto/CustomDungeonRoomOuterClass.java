@@ -424,7 +424,7 @@ public final class CustomDungeonRoomOuterClass extends com.google.protobuf.Gener
           blockList_.makeImmutable();
           result.blockList_ = blockList_;
         } else {
-          result.blockList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(blockListBuilder_.buildProtobufList());
+          result.blockList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(blockListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

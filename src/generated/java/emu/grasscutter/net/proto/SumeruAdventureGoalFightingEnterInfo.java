@@ -617,7 +617,7 @@ public final class SumeruAdventureGoalFightingEnterInfo extends com.google.proto
           nCHLDOLGAMG_.makeImmutable();
           result.nCHLDOLGAMG_ = nCHLDOLGAMG_;
         } else {
-          result.nCHLDOLGAMG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(nCHLDOLGAMGBuilder_.buildProtobufList());
+          result.nCHLDOLGAMG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(nCHLDOLGAMGBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -625,7 +625,7 @@ public final class SumeruAdventureGoalFightingEnterInfo extends com.google.proto
           kJLFBPHGFAB_.makeImmutable();
           result.kJLFBPHGFAB_ = kJLFBPHGFAB_;
         } else {
-          result.kJLFBPHGFAB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(kJLFBPHGFABBuilder_.buildProtobufList());
+          result.kJLFBPHGFAB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(kJLFBPHGFABBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

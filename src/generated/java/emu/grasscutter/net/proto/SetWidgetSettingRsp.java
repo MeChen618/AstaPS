@@ -436,7 +436,7 @@ public final class SetWidgetSettingRsp extends com.google.protobuf.GeneratedFile
           WidgetSettingList_.makeImmutable();
           result.WidgetSettingList_ = WidgetSettingList_;
         } else {
-          result.WidgetSettingList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(WidgetSettingListBuilder_.buildProtobufList());
+          result.WidgetSettingList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(WidgetSettingListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

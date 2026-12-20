@@ -178,7 +178,7 @@ public final class ProtocolJavaGenerator {
                                         "emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(")
                                 .replaceAll(
                                         "(?<![A-Za-z0-9_$])([A-Za-z_$][A-Za-z0-9_$]*)\\.buildProtobufList\\(\\)",
-                                        "emu.grasscutter.tools.protocol.SerializableProtobufList.from($1.buildProtobufList())");
+                                        "emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy($1.buildProtobufList())");
                 if (!updated.equals(original)) {
                     Files.writeString(javaFile, updated, StandardCharsets.UTF_8);
                 }

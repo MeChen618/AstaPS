@@ -429,7 +429,7 @@ public final class BeyondChipAchievementTrialConfigOuterClass extends com.google
           oINEFFLCAAO_.makeImmutable();
           result.oINEFFLCAAO_ = oINEFFLCAAO_;
         } else {
-          result.oINEFFLCAAO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(oINEFFLCAAOBuilder_.buildProtobufList());
+          result.oINEFFLCAAO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(oINEFFLCAAOBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

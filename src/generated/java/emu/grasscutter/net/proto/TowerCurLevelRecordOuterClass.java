@@ -597,7 +597,7 @@ public final class TowerCurLevelRecordOuterClass extends com.google.protobuf.Gen
           towerTeamList_.makeImmutable();
           result.towerTeamList_ = towerTeamList_;
         } else {
-          result.towerTeamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(towerTeamListBuilder_.buildProtobufList());
+          result.towerTeamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(towerTeamListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

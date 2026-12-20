@@ -492,7 +492,7 @@ public final class BeyondUiBuffListItemConfigOuterClass extends com.google.proto
             gBEGJPNMJBP_.makeImmutable();
             result.gBEGJPNMJBP_ = gBEGJPNMJBP_;
           } else {
-            result.gBEGJPNMJBP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(gBEGJPNMJBPBuilder_.buildProtobufList());
+            result.gBEGJPNMJBP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(gBEGJPNMJBPBuilder_.buildProtobufList());
           }
           }
           result.bitField0_ |= to_bitField0_;
@@ -1242,7 +1242,7 @@ public final class BeyondUiBuffListItemConfigOuterClass extends com.google.proto
             variableMappingList_.makeImmutable();
             result.variableMappingList_ = variableMappingList_;
           } else {
-            result.variableMappingList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(variableMappingListBuilder_.buildProtobufList());
+            result.variableMappingList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(variableMappingListBuilder_.buildProtobufList());
           }
           }
           result.bitField0_ |= to_bitField0_;

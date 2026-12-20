@@ -395,7 +395,7 @@ public final class GCGMsgUpdateControllerOuterClass extends com.google.protobuf.
           allowControllerList_.makeImmutable();
           result.allowControllerList_ = allowControllerList_;
         } else {
-          result.allowControllerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(allowControllerListBuilder_.buildProtobufList());
+          result.allowControllerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(allowControllerListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -523,7 +523,7 @@ public final class _LanternRiteV6CardInfoOuterClass extends com.google.protobuf.
           CardTemplateList_.makeImmutable();
           result.CardTemplateList_ = CardTemplateList_;
         } else {
-          result.CardTemplateList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(CardTemplateListBuilder_.buildProtobufList());
+          result.CardTemplateList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(CardTemplateListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -531,7 +531,7 @@ public final class _LanternRiteV6CardInfoOuterClass extends com.google.protobuf.
           CardGiftList_.makeImmutable();
           result.CardGiftList_ = CardGiftList_;
         } else {
-          result.CardGiftList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(CardGiftListBuilder_.buildProtobufList());
+          result.CardGiftList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(CardGiftListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

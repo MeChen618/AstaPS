@@ -649,7 +649,7 @@ public final class Heal extends com.google.protobuf.GeneratedFile {
           fNJMKLLGHBL_.makeImmutable();
           result.fNJMKLLGHBL_ = fNJMKLLGHBL_;
         } else {
-          result.fNJMKLLGHBL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(fNJMKLLGHBLBuilder_.buildProtobufList());
+          result.fNJMKLLGHBL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(fNJMKLLGHBLBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

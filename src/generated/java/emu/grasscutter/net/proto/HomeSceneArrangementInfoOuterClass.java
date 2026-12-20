@@ -1351,7 +1351,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
           mIACKHOKGAM_.makeImmutable();
           result.mIACKHOKGAM_ = mIACKHOKGAM_;
         } else {
-          result.mIACKHOKGAM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mIACKHOKGAMBuilder_.buildProtobufList());
+          result.mIACKHOKGAM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(mIACKHOKGAMBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000400) != 0)) {
@@ -1363,7 +1363,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
           kDJKDGOCICI_.makeImmutable();
           result.kDJKDGOCICI_ = kDJKDGOCICI_;
         } else {
-          result.kDJKDGOCICI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(kDJKDGOCICIBuilder_.buildProtobufList());
+          result.kDJKDGOCICI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(kDJKDGOCICIBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00001000) != 0)) {
@@ -1379,7 +1379,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
           blockArrangementInfoList_.makeImmutable();
           result.blockArrangementInfoList_ = blockArrangementInfoList_;
         } else {
-          result.blockArrangementInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(blockArrangementInfoListBuilder_.buildProtobufList());
+          result.blockArrangementInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(blockArrangementInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00008000) != 0)) {
@@ -1387,7 +1387,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
           blockPlacePosList_.makeImmutable();
           result.blockPlacePosList_ = blockPlacePosList_;
         } else {
-          result.blockPlacePosList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(blockPlacePosListBuilder_.buildProtobufList());
+          result.blockPlacePosList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(blockPlacePosListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

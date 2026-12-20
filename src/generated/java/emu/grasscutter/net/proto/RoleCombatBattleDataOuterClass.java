@@ -1351,7 +1351,7 @@ public final class RoleCombatBattleDataOuterClass extends com.google.protobuf.Ge
           reserveAvatarList_.makeImmutable();
           result.reserveAvatarList_ = reserveAvatarList_;
         } else {
-          result.reserveAvatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(reserveAvatarListBuilder_.buildProtobufList());
+          result.reserveAvatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(reserveAvatarListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -1363,7 +1363,7 @@ public final class RoleCombatBattleDataOuterClass extends com.google.protobuf.Ge
           avatarPositionList_.makeImmutable();
           result.avatarPositionList_ = avatarPositionList_;
         } else {
-          result.avatarPositionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(avatarPositionListBuilder_.buildProtobufList());
+          result.avatarPositionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(avatarPositionListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
@@ -1371,7 +1371,7 @@ public final class RoleCombatBattleDataOuterClass extends com.google.protobuf.Ge
           finishedLevelList_.makeImmutable();
           result.finishedLevelList_ = finishedLevelList_;
         } else {
-          result.finishedLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(finishedLevelListBuilder_.buildProtobufList());
+          result.finishedLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(finishedLevelListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
@@ -1387,7 +1387,7 @@ public final class RoleCombatBattleDataOuterClass extends com.google.protobuf.Ge
           buildGroupList_.makeImmutable();
           result.buildGroupList_ = buildGroupList_;
         } else {
-          result.buildGroupList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(buildGroupListBuilder_.buildProtobufList());
+          result.buildGroupList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(buildGroupListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
@@ -1407,7 +1407,7 @@ public final class RoleCombatBattleDataOuterClass extends com.google.protobuf.Ge
           avatarUseList_.makeImmutable();
           result.avatarUseList_ = avatarUseList_;
         } else {
-          result.avatarUseList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(avatarUseListBuilder_.buildProtobufList());
+          result.avatarUseList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(avatarUseListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00002000) != 0)) {

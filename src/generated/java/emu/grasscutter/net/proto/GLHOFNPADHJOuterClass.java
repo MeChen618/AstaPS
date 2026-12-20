@@ -395,7 +395,7 @@ public final class GLHOFNPADHJOuterClass extends com.google.protobuf.GeneratedFi
           fALOAPGPIDH_.makeImmutable();
           result.fALOAPGPIDH_ = fALOAPGPIDH_;
         } else {
-          result.fALOAPGPIDH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(fALOAPGPIDHBuilder_.buildProtobufList());
+          result.fALOAPGPIDH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(fALOAPGPIDHBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

@@ -545,7 +545,7 @@ public final class GetBeyondPlayerSocialInfoRsp extends com.google.protobuf.Gene
           BeyondPlayerSocialInfoList_.makeImmutable();
           result.BeyondPlayerSocialInfoList_ = BeyondPlayerSocialInfoList_;
         } else {
-          result.BeyondPlayerSocialInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(BeyondPlayerSocialInfoListBuilder_.buildProtobufList());
+          result.BeyondPlayerSocialInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(BeyondPlayerSocialInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {

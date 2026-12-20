@@ -496,7 +496,7 @@ public final class GetAllMailRspOuterClass extends com.google.protobuf.Generated
           mailList_.makeImmutable();
           result.mailList_ = mailList_;
         } else {
-          result.mailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mailListBuilder_.buildProtobufList());
+          result.mailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(mailListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

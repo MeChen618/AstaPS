@@ -436,7 +436,7 @@ public final class GMShowObstacleRspOuterClass extends com.google.protobuf.Gener
           obstacles_.makeImmutable();
           result.obstacles_ = obstacles_;
         } else {
-          result.obstacles_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(obstaclesBuilder_.buildProtobufList());
+          result.obstacles_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(obstaclesBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

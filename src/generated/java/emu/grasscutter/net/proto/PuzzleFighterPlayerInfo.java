@@ -1379,7 +1379,7 @@ public final class PuzzleFighterPlayerInfo extends com.google.protobuf.Generated
           PuzzleFighterTimedEffectList_.makeImmutable();
           result.PuzzleFighterTimedEffectList_ = PuzzleFighterTimedEffectList_;
         } else {
-          result.PuzzleFighterTimedEffectList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(PuzzleFighterTimedEffectListBuilder_.buildProtobufList());
+          result.PuzzleFighterTimedEffectList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(PuzzleFighterTimedEffectListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00020000) != 0)) {

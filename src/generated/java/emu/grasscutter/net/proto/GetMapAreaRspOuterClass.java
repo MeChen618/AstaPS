@@ -432,7 +432,7 @@ public final class GetMapAreaRspOuterClass extends com.google.protobuf.Generated
           mapAreaInfoList_.makeImmutable();
           result.mapAreaInfoList_ = mapAreaInfoList_;
         } else {
-          result.mapAreaInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mapAreaInfoListBuilder_.buildProtobufList());
+          result.mapAreaInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(mapAreaInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {

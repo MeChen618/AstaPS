@@ -395,7 +395,7 @@ public final class ColorPaletteeHistoryData extends com.google.protobuf.Generate
           nPKAPIKGFKP_.makeImmutable();
           result.nPKAPIKGFKP_ = nPKAPIKGFKP_;
         } else {
-          result.nPKAPIKGFKP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(nPKAPIKGFKPBuilder_.buildProtobufList());
+          result.nPKAPIKGFKP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(nPKAPIKGFKPBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

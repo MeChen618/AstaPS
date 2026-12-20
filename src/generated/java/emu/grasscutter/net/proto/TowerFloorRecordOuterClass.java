@@ -636,7 +636,7 @@ public final class TowerFloorRecordOuterClass extends com.google.protobuf.Genera
           passedLevelRecordList_.makeImmutable();
           result.passedLevelRecordList_ = passedLevelRecordList_;
         } else {
-          result.passedLevelRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(passedLevelRecordListBuilder_.buildProtobufList());
+          result.passedLevelRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(passedLevelRecordListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

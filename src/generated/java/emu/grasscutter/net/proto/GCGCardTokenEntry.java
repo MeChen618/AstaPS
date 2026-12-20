@@ -711,7 +711,7 @@ public final class GCGCardTokenEntry extends com.google.protobuf.GeneratedFile {
           tokenList_.makeImmutable();
           result.tokenList_ = tokenList_;
         } else {
-          result.tokenList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(tokenListBuilder_.buildProtobufList());
+          result.tokenList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(tokenListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -727,7 +727,7 @@ public final class GCGCardTokenEntry extends com.google.protobuf.GeneratedFile {
           uint32PairList_.makeImmutable();
           result.uint32PairList_ = uint32PairList_;
         } else {
-          result.uint32PairList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(uint32PairListBuilder_.buildProtobufList());
+          result.uint32PairList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(uint32PairListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

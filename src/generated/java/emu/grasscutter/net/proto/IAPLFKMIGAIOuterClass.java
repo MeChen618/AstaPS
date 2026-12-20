@@ -486,7 +486,7 @@ public final class IAPLFKMIGAIOuterClass extends com.google.protobuf.GeneratedFi
           aCKFMEFEIIG_.makeImmutable();
           result.aCKFMEFEIIG_ = aCKFMEFEIIG_;
         } else {
-          result.aCKFMEFEIIG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(aCKFMEFEIIGBuilder_.buildProtobufList());
+          result.aCKFMEFEIIG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(aCKFMEFEIIGBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

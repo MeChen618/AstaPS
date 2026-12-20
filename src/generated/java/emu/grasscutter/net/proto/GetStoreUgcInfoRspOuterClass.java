@@ -495,7 +495,7 @@ public final class GetStoreUgcInfoRspOuterClass extends com.google.protobuf.Gene
             briefInfoList_.makeImmutable();
             result.briefInfoList_ = briefInfoList_;
           } else {
-            result.briefInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(briefInfoListBuilder_.buildProtobufList());
+            result.briefInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(briefInfoListBuilder_.buildProtobufList());
           }
           }
           result.bitField0_ |= to_bitField0_;

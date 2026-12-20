@@ -403,7 +403,7 @@ public final class ExclusiveRuleNotifyOuterClass extends com.google.protobuf.Gen
           oNGKAMKBOPK_.makeImmutable();
           result.oNGKAMKBOPK_ = oNGKAMKBOPK_;
         } else {
-          result.oNGKAMKBOPK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(oNGKAMKBOPKBuilder_.buildProtobufList());
+          result.oNGKAMKBOPK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(oNGKAMKBOPKBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;

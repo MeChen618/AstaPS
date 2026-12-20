@@ -645,7 +645,7 @@ public final class BirdBallSettleInfo extends com.google.protobuf.GeneratedFile 
           mBCIKHFHLNF_.makeImmutable();
           result.mBCIKHFHLNF_ = mBCIKHFHLNF_;
         } else {
-          result.mBCIKHFHLNF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mBCIKHFHLNFBuilder_.buildProtobufList());
+          result.mBCIKHFHLNF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(mBCIKHFHLNFBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {

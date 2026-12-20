@@ -599,7 +599,7 @@ public final class LevelScoreDetailInfo extends com.google.protobuf.GeneratedFil
           eLAMGMFNMDI_.makeImmutable();
           result.eLAMGMFNMDI_ = eLAMGMFNMDI_;
         } else {
-          result.eLAMGMFNMDI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eLAMGMFNMDIBuilder_.buildProtobufList());
+          result.eLAMGMFNMDI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(eLAMGMFNMDIBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -607,7 +607,7 @@ public final class LevelScoreDetailInfo extends com.google.protobuf.GeneratedFil
           levelList_.makeImmutable();
           result.levelList_ = levelList_;
         } else {
-          result.levelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(levelListBuilder_.buildProtobufList());
+          result.levelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(levelListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {

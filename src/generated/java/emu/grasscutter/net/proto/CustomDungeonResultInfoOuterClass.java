@@ -638,7 +638,7 @@ public final class CustomDungeonResultInfoOuterClass extends com.google.protobuf
           childChallengeList_.makeImmutable();
           result.childChallengeList_ = childChallengeList_;
         } else {
-          result.childChallengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(childChallengeListBuilder_.buildProtobufList());
+          result.childChallengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeImmutableCopy(childChallengeListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
