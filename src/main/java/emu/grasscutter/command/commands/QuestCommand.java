@@ -296,16 +296,10 @@ public final class QuestCommand implements CommandHandler {
                 description = "Do not reload the scene after skipping")
         private boolean noRefreshOption;
 
-        @Parameters(
-                index = "0",
-                arity = "0..1",
-                paramLabel = "<questId|steps|all>")
+        @Parameters(index = "0", arity = "0..1", paramLabel = "<questId|steps|all>")
         private String firstArg;
 
-        @Parameters(
-                index = "1",
-                arity = "0..1",
-                paramLabel = "<steps|all>")
+        @Parameters(index = "1", arity = "0..1", paramLabel = "<steps|all>")
         private String secondArg;
 
         private Skip(Player sender, Player targetPlayer) {
@@ -317,10 +311,16 @@ public final class QuestCommand implements CommandHandler {
         public void run() {
             // Real dungeon entry is asynchronous. Never wait for a client handshake on Netty.
             Thread.startVirtualThread(() -> {
-                try { runSkip(); }
-                catch (RuntimeException unexpected) {
-                    emu.grasscutter.Grasscutter.getLogger().error("Quest skip failed for uid {}", targetPlayer.getUid(), unexpected);
-                    CommandOutput.sendMessage(sender, translate(sender, "commands.quest.skip.execution_failed"));
+                try {
+                    runSkip();
+                } catch (RuntimeException unexpected) {
+                    emu.grasscutter.Grasscutter.getLogger()
+                            .error(
+                                    "Quest skip failed for uid {}",
+                                    targetPlayer.getUid(),
+                                    unexpected);
+                    CommandOutput.sendMessage(
+                            sender, translate(sender, "commands.quest.skip.execution_failed"));
                 }
             });
         }
@@ -350,7 +350,8 @@ public final class QuestCommand implements CommandHandler {
             if (request.questId() == null) {
                 var candidates = skippableMainQuests(questManager.getActiveMainQuests());
                 if (candidates.isEmpty()) {
-                    CommandOutput.sendMessage(sender, translate(sender, "commands.quest.skip.none"));
+                    CommandOutput.sendMessage(
+                            sender, translate(sender, "commands.quest.skip.none"));
                     return;
                 }
                 if (candidates.size() > 1) {
@@ -411,52 +412,52 @@ public final class QuestCommand implements CommandHandler {
             var initialSubQuest = explicitSubQuest;
             boolean acquired;
             try {
-                acquired = questManager.runWithDeferredQuestUpdates(
-                    () -> {
-                        int roundsDone = 0;
-                        if (initialSubQuest != null) {
-                            finishAndRecord(List.of(initialSubQuest), questManager, completed);
-                            roundsDone++;
-                            questManager.flushPendingEvents();
-                            unblockHiddenBridges(targetMain, questManager, completed);
-                        }
+                acquired =
+                        questManager.runWithDeferredQuestUpdates(() -> {
+                            int roundsDone = 0;
+                            if (initialSubQuest != null) {
+                                finishAndRecord(List.of(initialSubQuest), questManager, completed);
+                                roundsDone++;
+                                questManager.flushPendingEvents();
+                                unblockHiddenBridges(targetMain, questManager, completed);
+                            }
 
-                        while (roundsDone < request.maxRounds() && !targetMain.isFinished()) {
-                            var visibleTargets =
-                                    filterNonRollback(activeQuests(List.of(targetMain), false));
-                            if (!visibleTargets.isEmpty()) {
+                            while (roundsDone < request.maxRounds() && !targetMain.isFinished()) {
+                                var visibleTargets =
+                                        filterNonRollback(activeQuests(List.of(targetMain), false));
+                                if (!visibleTargets.isEmpty()) {
+                                    int before = completed.size();
+                                    finishAndRecord(visibleTargets, questManager, completed);
+                                    if (completed.size() == before) break;
+                                    roundsDone++;
+                                    questManager.flushPendingEvents();
+                                    unblockHiddenBridges(targetMain, questManager, completed);
+                                    continue;
+                                }
+
                                 int before = completed.size();
-                                finishAndRecord(visibleTargets, questManager, completed);
+                                unblockHiddenBridges(targetMain, questManager, completed);
+                                if (completed.size() > before) {
+                                    roundsDone++;
+                                    continue;
+                                }
+
+                                var fallbackHidden =
+                                        filterNonRollback(activeQuests(List.of(targetMain), true));
+                                if (fallbackHidden.isEmpty()) break;
+                                finishAndRecord(fallbackHidden, questManager, completed);
                                 if (completed.size() == before) break;
                                 roundsDone++;
                                 questManager.flushPendingEvents();
                                 unblockHiddenBridges(targetMain, questManager, completed);
-                                continue;
                             }
-
-                            int before = completed.size();
-                            unblockHiddenBridges(targetMain, questManager, completed);
-                            if (completed.size() > before) {
-                                roundsDone++;
-                                continue;
-                            }
-
-                            var fallbackHidden =
-                                    filterNonRollback(activeQuests(List.of(targetMain), true));
-                            if (fallbackHidden.isEmpty()) break;
-                            finishAndRecord(fallbackHidden, questManager, completed);
-                            if (completed.size() == before) break;
-                            roundsDone++;
-                            questManager.flushPendingEvents();
-                            unblockHiddenBridges(targetMain, questManager, completed);
-                        }
-
-                    });
+                        });
             } catch (SkipActionBlocked blocked) {
                 CommandOutput.sendMessage(sender, translate(sender, blocked.key, blocked.id));
                 return;
             } catch (SkipClockUnavailable blocked) {
-                CommandOutput.sendMessage(sender, translate(sender, "commands.quest.skip.clock_blocked"));
+                CommandOutput.sendMessage(
+                        sender, translate(sender, "commands.quest.skip.clock_blocked"));
                 return;
             } catch (QuestManager.QuestEventsPendingException pending) {
                 CommandOutput.sendMessage(sender, translate(sender, "commands.quest.skip.pending"));
@@ -475,14 +476,11 @@ public final class QuestCommand implements CommandHandler {
                 return;
             }
 
-            var nextSteps = targetMain.isFinished() ? List.<GameQuest>of() : skipTargets(targetMain);
+            var nextSteps =
+                    targetMain.isFinished() ? List.<GameQuest>of() : skipTargets(targetMain);
             if (!noRefreshOption) {
                 refreshSceneAfterSkip(
-                        targetPlayer,
-                        targetMain,
-                        completed,
-                        nextSteps,
-                        teleportToNextOption);
+                        targetPlayer, targetMain, completed, nextSteps, teleportToNextOption);
             }
 
             var stepLabels =
@@ -538,17 +536,21 @@ public final class QuestCommand implements CommandHandler {
 
     record SafeDestination(int sceneId, Position position) {}
 
-    /** An action is implied only if the author's finish formula cannot pass without it.
-     * For positive formulas, setting every other condition true tests every alternative at once.
-     * NOT never entails a positive action; malformed compound formulas grant nothing. */
+    /**
+     * An action is implied only if the author's finish formula cannot pass without it. For positive
+     * formulas, setting every other condition true tests every alternative at once. NOT never
+     * entails a positive action; malformed compound formulas grant nothing.
+     */
     private static Set<Integer> requiredConditionIds(QuestData data, QuestContent type) {
         var result = new LinkedHashSet<Integer>();
         if (data == null || data.getFinishCond() == null) return result;
         var conditions = data.getFinishCond();
         var logic = Objects.requireNonNullElse(data.getFinishCondComb(), LogicType.LOGIC_NONE);
         if (conditions.isEmpty() || logic == LogicType.LOGIC_NOT) return result;
-        if ((logic == LogicType.LOGIC_A_AND_B_AND_ETCOR || logic == LogicType.LOGIC_A_OR_B_OR_ETCAND
-                || logic == LogicType.LOGIC_A_AND_B_OR_ETCAND) && conditions.size() < 3) return result;
+        if ((logic == LogicType.LOGIC_A_AND_B_AND_ETCOR
+                        || logic == LogicType.LOGIC_A_OR_B_OR_ETCAND
+                        || logic == LogicType.LOGIC_A_AND_B_OR_ETCAND)
+                && conditions.size() < 3) return result;
         if ((logic == LogicType.LOGIC_A_AND_ETCOR || logic == LogicType.LOGIC_A_OR_ETCAND)
                 && conditions.size() < 2) return result;
         int[] ids = new int[conditions.size()];
@@ -560,12 +562,18 @@ public final class QuestCommand implements CommandHandler {
                 var paramStr = condition.getParamStr();
                 if (paramStr == null || paramStr.isBlank()) continue;
                 try {
-                    var options = Arrays.stream(paramStr.split(",")).map(String::trim)
-                            .mapToInt(Integer::parseInt).distinct().toArray();
+                    var options =
+                            Arrays.stream(paramStr.split(","))
+                                    .map(String::trim)
+                                    .mapToInt(Integer::parseInt)
+                                    .distinct()
+                                    .toArray();
                     if (options.length == 1 && options[0] > 0) {
-                        ids[i] = options[0]; result.add(ids[i]);
+                        ids[i] = options[0];
+                        result.add(ids[i]);
                     }
-                } catch (NumberFormatException ignored) { }
+                } catch (NumberFormatException ignored) {
+                }
                 continue;
             }
             if (condition.getType() != type) continue;
@@ -575,8 +583,9 @@ public final class QuestCommand implements CommandHandler {
                 result.add(ids[i]);
             }
         }
-        result.removeIf(id -> LogicType.calculate(logic,
-                Arrays.stream(ids).map(value -> value == id ? 0 : 1).toArray()));
+        result.removeIf(id ->
+                LogicType.calculate(
+                        logic, Arrays.stream(ids).map(value -> value == id ? 0 : 1).toArray()));
         return result;
     }
 
@@ -597,7 +606,11 @@ public final class QuestCommand implements CommandHandler {
     private static class SkipActionBlocked extends IllegalStateException {
         final String key;
         final int id;
-        SkipActionBlocked(String key, int id) { this.key = key; this.id = id; }
+
+        SkipActionBlocked(String key, int id) {
+            this.key = key;
+            this.id = id;
+        }
     }
 
     static boolean isRollbackQuest(GameQuest quest) {
@@ -830,9 +843,7 @@ public final class QuestCommand implements CommandHandler {
             var stepSummary =
                     active.stream()
                             .map(q ->
-                                    formatQuestLabel(
-                                                    q.getSubQuestId(),
-                                                    subQuestTitle(q, language))
+                                    formatQuestLabel(q.getSubQuestId(), subQuestTitle(q, language))
                                             + (q.getQuestData() != null
                                                             && q.getQuestData().isHidden()
                                                     ? " [hidden]"
@@ -854,12 +865,20 @@ public final class QuestCommand implements CommandHandler {
 
     private static void handleSkipClock(GameQuest quest, boolean apply) {
         var data = quest.getQuestData();
-        if (data == null || data.getFinishCond() == null || data.getFinishCond().stream().noneMatch(
-                c -> c != null && c.getType() == QuestContent.QUEST_CONTENT_GAME_TIME_TICK)) return;
+        if (data == null
+                || data.getFinishCond() == null
+                || data.getFinishCond().stream()
+                        .noneMatch(c ->
+                                c != null
+                                        && c.getType()
+                                                == QuestContent.QUEST_CONTENT_GAME_TIME_TICK))
+            return;
         var world = quest.getOwner().getWorld();
         if (world == null) throw new SkipClockUnavailable();
-        java.util.function.LongUnaryOperator earliest = now -> QuestSkipTime.earliest(data, quest.getStartGameDay(), now)
-                .orElseThrow(SkipClockUnavailable::new);
+        java.util.function.LongUnaryOperator earliest =
+                now ->
+                        QuestSkipTime.earliest(data, quest.getStartGameDay(), now)
+                                .orElseThrow(SkipClockUnavailable::new);
         if (apply) world.advanceQuestClock(earliest);
         else earliest.applyAsLong(world.getTotalGameTimeMinutes());
     }
@@ -869,30 +888,47 @@ public final class QuestCommand implements CommandHandler {
         for (var quest : targets) {
             var preparedTalks = new ArrayList<emu.grasscutter.game.talk.TalkManager.PreparedTalk>();
             try {
-            if (quest.finishForSkip(() -> {
-                handleSkipClock(quest, false);
-                for (var id : skippableTalkIds(quest.getQuestData())) {
-                    var effect = quest.getOwner().getTalkManager().prepareQuestSkipTalk(id);
-                    if (effect == null) throw new SkipActionBlocked("commands.quest.skip.talk_blocked", id);
-                    preparedTalks.add(effect);
-                }
-            }, () -> {
-                var owner = quest.getOwner();
-                var required = requiredDungeonIds(quest.getQuestData());
-                var current = owner.getScene() == null ? null : owner.getScene().getDungeonManager();
-                int currentId = current == null ? 0 : current.getDungeonData().getId();
-                for (var id : orderedDungeons(required, currentId)) {
-                    if (owner.getPlayerProgress().hasCompletedDungeon(id)) continue;
-                    var system = owner.getServer().getDungeonSystem();
-                    if (!system.leaveSettledQuestRun(owner, required) || !system.finishForQuestSkip(owner, id,
-                            () -> isInProgress(quest) && !quest.getMainQuest().isFinished()))
-                        throw new SkipActionBlocked("commands.quest.skip.dungeon_blocked", id);
-                    questManager.flushPendingEvents();
-                }
-                handleSkipClock(quest, true);
-                preparedTalks.forEach(Runnable::run);
-            })) completed.add(quest);
-            } finally { preparedTalks.forEach(emu.grasscutter.game.talk.TalkManager.PreparedTalk::close); }
+                if (quest.finishForSkip(
+                        () -> {
+                            handleSkipClock(quest, false);
+                            for (var id : skippableTalkIds(quest.getQuestData())) {
+                                var effect =
+                                        quest.getOwner().getTalkManager().prepareQuestSkipTalk(id);
+                                if (effect == null)
+                                    throw new SkipActionBlocked(
+                                            "commands.quest.skip.talk_blocked", id);
+                                preparedTalks.add(effect);
+                            }
+                        },
+                        () -> {
+                            var owner = quest.getOwner();
+                            var required = requiredDungeonIds(quest.getQuestData());
+                            var current =
+                                    owner.getScene() == null
+                                            ? null
+                                            : owner.getScene().getDungeonManager();
+                            int currentId = current == null ? 0 : current.getDungeonData().getId();
+                            for (var id : orderedDungeons(required, currentId)) {
+                                if (owner.getPlayerProgress().hasCompletedDungeon(id)) continue;
+                                var system = owner.getServer().getDungeonSystem();
+                                if (!system.leaveSettledQuestRun(owner, required)
+                                        || !system.finishForQuestSkip(
+                                                owner,
+                                                id,
+                                                () ->
+                                                        isInProgress(quest)
+                                                                && !quest.getMainQuest()
+                                                                        .isFinished()))
+                                    throw new SkipActionBlocked(
+                                            "commands.quest.skip.dungeon_blocked", id);
+                                questManager.flushPendingEvents();
+                            }
+                            handleSkipClock(quest, true);
+                            preparedTalks.forEach(Runnable::run);
+                        })) completed.add(quest);
+            } finally {
+                preparedTalks.forEach(emu.grasscutter.game.talk.TalkManager.PreparedTalk::close);
+            }
         }
     }
 
@@ -925,22 +961,19 @@ public final class QuestCommand implements CommandHandler {
 
     static boolean hasFinishedVisibleStep(GameMainQuest main) {
         return main.getChildQuests().values().stream()
-                .anyMatch(
-                        quest ->
-                                quest.getState() != null
-                                        && quest.getState().getValue()
-                                                == QuestState.QUEST_STATE_FINISHED.getValue()
-                                        && (quest.getQuestData() == null
-                                                || !quest.getQuestData().isHidden()));
+                .anyMatch(quest ->
+                        quest.getState() != null
+                                && quest.getState().getValue()
+                                        == QuestState.QUEST_STATE_FINISHED.getValue()
+                                && (quest.getQuestData() == null
+                                        || !quest.getQuestData().isHidden()));
     }
 
     static boolean isPureHiddenMainQuest(GameMainQuest main) {
         return !main.getChildQuests().isEmpty()
                 && main.getChildQuests().values().stream()
-                        .allMatch(
-                                quest ->
-                                        quest.getQuestData() != null
-                                                && quest.getQuestData().isHidden());
+                        .allMatch(quest ->
+                                quest.getQuestData() != null && quest.getQuestData().isHidden());
     }
 
     private static Set<Integer> requiredFinishedSubQuestIds(GameMainQuest main) {
@@ -979,15 +1012,13 @@ public final class QuestCommand implements CommandHandler {
         var requiredSubIds = requiredFinishedSubQuestIds(main);
         var ownBridges =
                 filterNonRollback(activeQuests(List.of(main), true)).stream()
-                        .filter(
-                                quest -> {
-                                    var data = quest.getQuestData();
-                                    return data != null
-                                            && data.isHidden()
-                                            && (data.isFinishParent()
-                                                    || requiredSubIds.contains(
-                                                            quest.getSubQuestId()));
-                                })
+                        .filter(quest -> {
+                            var data = quest.getQuestData();
+                            return data != null
+                                    && data.isHidden()
+                                    && (data.isFinishParent()
+                                            || requiredSubIds.contains(quest.getSubQuestId()));
+                        })
                         .toList();
         if (!ownBridges.isEmpty()) return ownBridges;
 
@@ -1012,15 +1043,13 @@ public final class QuestCommand implements CommandHandler {
 
         var companionMains =
                 activeMainQuests.stream()
-                        .filter(
-                                other ->
-                                        other != null
-                                                && !other.isFinished()
-                                                && other.getParentQuestId()
-                                                        != main.getParentQuestId()
-                                                && isPureHiddenMainQuest(other)
-                                                && other.getChildQuests().keySet().stream()
-                                                        .anyMatch(requiredSubIds::contains))
+                        .filter(other ->
+                                other != null
+                                        && !other.isFinished()
+                                        && other.getParentQuestId() != main.getParentQuestId()
+                                        && isPureHiddenMainQuest(other)
+                                        && other.getChildQuests().keySet().stream()
+                                                .anyMatch(requiredSubIds::contains))
                         .toList();
         return activeQuests(companionMains, true);
     }
@@ -1049,10 +1078,8 @@ public final class QuestCommand implements CommandHandler {
         var withVisible =
                 mainQuests.stream()
                         .filter(main -> !main.isFinished())
-                        .filter(
-                                main ->
-                                        !filterNonRollback(activeQuests(List.of(main), false))
-                                                .isEmpty())
+                        .filter(main ->
+                                !filterNonRollback(activeQuests(List.of(main), false)).isEmpty())
                         .sorted(Comparator.comparingInt(GameMainQuest::getParentQuestId))
                         .toList();
         if (!withVisible.isEmpty()) return withVisible;
@@ -1063,26 +1090,24 @@ public final class QuestCommand implements CommandHandler {
         var mixedOnHidden =
                 mainQuests.stream()
                         .filter(main -> !main.isFinished() && !isPureHiddenMainQuest(main))
-                        .filter(
-                                main ->
-                                        !activeQuests(List.of(main), true).isEmpty()
-                                                || (hasFinishedVisibleStep(main)
-                                                        && !blockingHiddenTargets(main, mainQuests)
-                                                                .isEmpty()))
+                        .filter(main ->
+                                !activeQuests(List.of(main), true).isEmpty()
+                                        || (hasFinishedVisibleStep(main)
+                                                && !blockingHiddenTargets(main, mainQuests)
+                                                        .isEmpty()))
                         .sorted(Comparator.comparingInt(GameMainQuest::getParentQuestId))
                         .toList();
         if (!mixedOnHidden.isEmpty()) return mixedOnHidden;
 
         // Final fallback for pure-hidden story-bridge quests that unlock a successor main quest
-        // (such as 309 -> 370 after the three Mondstadt temples), while still excluding 303/359/363.
+        // (such as 309 -> 370 after the three Mondstadt temples), while still excluding
+        // 303/359/363.
         return mainQuests.stream()
-                .filter(
-                        main ->
-                                !main.isFinished()
-                                        && isPureHiddenMainQuest(main)
-                                        && !filterNonRollback(activeQuests(List.of(main), true))
-                                                .isEmpty()
-                                        && hasSuccessorMainQuest.test(main.getParentQuestId()))
+                .filter(main ->
+                        !main.isFinished()
+                                && isPureHiddenMainQuest(main)
+                                && !filterNonRollback(activeQuests(List.of(main), true)).isEmpty()
+                                && hasSuccessorMainQuest.test(main.getParentQuestId()))
                 .sorted(Comparator.comparingInt(GameMainQuest::getParentQuestId))
                 .toList();
     }
@@ -1279,8 +1304,7 @@ public final class QuestCommand implements CommandHandler {
     // A quest may be running in the server while deliberately hidden from the client.
     // This is common for statue / waypoint unlock bookkeeping (e.g. main quest 303).
     static List<GameQuest> activeQuests(
-            Collection<GameMainQuest> mainQuests,
-            boolean includeHidden) {
+            Collection<GameMainQuest> mainQuests, boolean includeHidden) {
         return mainQuests.stream()
                 .flatMap(main -> main.getActiveQuests().stream())
                 .filter(quest ->

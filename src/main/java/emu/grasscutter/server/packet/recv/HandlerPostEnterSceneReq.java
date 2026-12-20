@@ -66,7 +66,8 @@ public class HandlerPostEnterSceneReq extends PacketHandler {
         // Fresh 7.1 starts the opening from AQ351/35104. Do not add the independent legacy
         // first-login cutscene on top of that bootstrap.
         if (!freshPlayerBootstrap) this.playOpeningCutscene(player);
-        if (player.acknowledgePostEntry(scene, entryToken) && entryRun != null) entryRun.notePostEntry(player, entryToken);
+        if (player.acknowledgePostEntry(scene, entryToken) && entryRun != null)
+            entryRun.notePostEntry(player, entryToken);
     }
 
     static void queueOwnWorldSceneEntryQuestEvent(Player player, Scene scene) {

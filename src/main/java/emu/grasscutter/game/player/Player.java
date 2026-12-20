@@ -504,7 +504,9 @@ public class Player implements PlayerHook, FieldFetch {
         }
     }
 
-    /** Copy the authoritative world clock to the save model without writing it back to the world. */
+    /**
+     * Copy the authoritative world clock to the save model without writing it back to the world.
+     */
     public boolean recordPlayerGameTime(long gameTime) {
         if (playerGameTime == gameTime) return false;
         playerGameTime = gameTime;
@@ -512,10 +514,13 @@ public class Player implements PlayerHook, FieldFetch {
     }
 
     private record PostEntry(Scene scene, int token) {}
+
     private transient volatile PostEntry lastPostEntry;
 
     public boolean acknowledgePostEntry(Scene observed, int requestToken) {
-        if (observed == null || observed != getScene() || requestToken != getEnterSceneToken()
+        if (observed == null
+                || observed != getScene()
+                || requestToken != getEnterSceneToken()
                 || getSceneLoadState() != SceneLoadState.LOADED) return false;
         lastPostEntry = new PostEntry(observed, requestToken);
         return true;

@@ -817,8 +817,11 @@ public final class QuestManager extends BasePlayerManager {
         var pool = (ThreadPoolExecutor) eventExecutor;
         for (int round = 0; round < 32; round++) {
             try {
-                boolean drained = pool.submit(() -> Thread.currentThread() == eventExecutorThread
-                        && pool.getQueue().isEmpty()).get(5, TimeUnit.SECONDS);
+                boolean drained =
+                        pool.submit(() ->
+                                        Thread.currentThread() == eventExecutorThread
+                                                && pool.getQueue().isEmpty())
+                                .get(5, TimeUnit.SECONDS);
                 if (drained) return;
             } catch (InterruptedException e) {
                 Thread.currentThread().interrupt();
@@ -832,7 +835,10 @@ public final class QuestManager extends BasePlayerManager {
 
     public static final class QuestEventsPendingException extends IllegalStateException {
         QuestEventsPendingException() {}
-        QuestEventsPendingException(Exception cause) { super(cause); }
+
+        QuestEventsPendingException(Exception cause) {
+            super(cause);
+        }
     }
 
     public void sendQuestUpdate(GameQuest quest) {
@@ -915,7 +921,8 @@ public final class QuestManager extends BasePlayerManager {
 
     @FunctionalInterface
     private interface BatchClose extends AutoCloseable {
-        @Override void close();
+        @Override
+        void close();
     }
 
     private void sendDeferredQuestUpdates() {
@@ -923,14 +930,19 @@ public final class QuestManager extends BasePlayerManager {
         List<GameQuest> finalProgress;
         synchronized (deferredQuestLock) {
             finalUpdates = new ArrayList<>(deferredQuestUpdates.values());
-            finalProgress = deferredProgressUpdates.values().stream()
-                    .filter(q -> q.getState() == QuestState.QUEST_STATE_UNFINISHED && !q.isRetiredWithParent())
-                    .toList();
+            finalProgress =
+                    deferredProgressUpdates.values().stream()
+                            .filter(q ->
+                                    q.getState() == QuestState.QUEST_STATE_UNFINISHED
+                                            && !q.isRetiredWithParent())
+                            .toList();
             deferredQuestUpdates = null;
             deferredProgressUpdates = null;
         }
-        if (!finalUpdates.isEmpty()) this.player.sendPacket(new PacketQuestListUpdateNotify(finalUpdates));
-        for (var quest : finalProgress) this.player.sendPacket(new PacketQuestProgressUpdateNotify(quest));
+        if (!finalUpdates.isEmpty())
+            this.player.sendPacket(new PacketQuestListUpdateNotify(finalUpdates));
+        for (var quest : finalProgress)
+            this.player.sendPacket(new PacketQuestProgressUpdateNotify(quest));
     }
 
     public void triggerEvent(QuestCond condType, String paramStr, int... params) {

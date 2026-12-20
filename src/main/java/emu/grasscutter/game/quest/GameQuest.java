@@ -244,8 +244,10 @@ public class GameQuest {
     }
 
     public boolean isRetiredWithParent() {
-        return state != null && state.getValue() == QuestState.QUEST_STATE_UNFINISHED.getValue()
-                && mainQuest != null && mainQuest.isFinished();
+        return state != null
+                && state.getValue() == QuestState.QUEST_STATE_UNFINISHED.getValue()
+                && mainQuest != null
+                && mainQuest.isFinished();
     }
 
     public void finish() {
@@ -262,7 +264,8 @@ public class GameQuest {
 
     private boolean finish(Runnable preflight, Runnable acceptedEffects) {
         synchronized (this) {
-            if (finishing || state == QuestState.QUEST_STATE_FINISHED
+            if (finishing
+                    || state == QuestState.QUEST_STATE_FINISHED
                     || (acceptedEffects != null && !maySkip())) return false;
             finishing = true;
         }
@@ -270,24 +273,31 @@ public class GameQuest {
             if (!allowCompletion()) return false;
             if (preflight != null) preflight.run();
             if (acceptedEffects != null && !maySkip()) return false;
-            if (acceptedEffects != null && !getMainQuest().canPrepareRewardIndexActions(questData.getFinishExec())) return false;
+            if (acceptedEffects != null
+                    && !getMainQuest().canPrepareRewardIndexActions(questData.getFinishExec()))
+                return false;
             // Publish completion only after required server-side actions actually succeeded.
             if (acceptedEffects != null) acceptedEffects.run();
             synchronized (this) {
                 if (acceptedEffects != null && !maySkip()) return false;
-                if (!getMainQuest().prepareRewardIndexActions(questData.getFinishExec())) return false;
+                if (!getMainQuest().prepareRewardIndexActions(questData.getFinishExec()))
+                    return false;
                 state = QuestState.QUEST_STATE_FINISHED;
             }
             completeAcceptedQuest();
             return true;
         } finally {
-            synchronized (this) { finishing = false; }
+            synchronized (this) {
+                finishing = false;
+            }
         }
     }
 
     private boolean maySkip() {
-        return state != null && state.getValue() == QuestState.QUEST_STATE_UNFINISHED.getValue()
-                && mainQuest != null && !mainQuest.isFinished();
+        return state != null
+                && state.getValue() == QuestState.QUEST_STATE_UNFINISHED.getValue()
+                && mainQuest != null
+                && !mainQuest.isFinished();
     }
 
     boolean allowCompletion() {

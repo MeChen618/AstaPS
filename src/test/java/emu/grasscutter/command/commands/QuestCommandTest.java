@@ -11,12 +11,12 @@ import emu.grasscutter.data.excels.quest.QuestData;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.quest.GameMainQuest;
 import emu.grasscutter.game.quest.GameQuest;
+import emu.grasscutter.game.quest.enums.QuestState;
 import emu.grasscutter.net.packet.BasePacket;
 import emu.grasscutter.net.proto.QuestListUpdateNotifyOuterClass.QuestListUpdateNotify;
 import emu.grasscutter.server.packet.send.PacketQuestListUpdateNotify;
-import java.util.ArrayList;
-import emu.grasscutter.game.quest.enums.QuestState;
 import java.lang.reflect.Field;
+import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 import java.util.stream.Collectors;
@@ -325,20 +325,19 @@ public final class QuestCommandTest {
         }
 
         var manager = player.getQuestManager();
-        manager.runWithDeferredQuestUpdates(
-                () -> {
-                    first.setState(QuestState.QUEST_STATE_FINISHED);
-                    manager.sendQuestUpdate(first);
+        manager.runWithDeferredQuestUpdates(() -> {
+            first.setState(QuestState.QUEST_STATE_FINISHED);
+            manager.sendQuestUpdate(first);
 
-                    // Intermediate dialogue step starts as UNFINISHED then immediately finishes.
-                    middleDialogue.setState(QuestState.QUEST_STATE_UNFINISHED);
-                    manager.sendQuestUpdate(middleDialogue);
-                    middleDialogue.setState(QuestState.QUEST_STATE_FINISHED);
-                    manager.sendQuestUpdate(middleDialogue);
+            // Intermediate dialogue step starts as UNFINISHED then immediately finishes.
+            middleDialogue.setState(QuestState.QUEST_STATE_UNFINISHED);
+            manager.sendQuestUpdate(middleDialogue);
+            middleDialogue.setState(QuestState.QUEST_STATE_FINISHED);
+            manager.sendQuestUpdate(middleDialogue);
 
-                    landing.setState(QuestState.QUEST_STATE_UNFINISHED);
-                    manager.sendQuestUpdate(landing);
-                });
+            landing.setState(QuestState.QUEST_STATE_UNFINISHED);
+            manager.sendQuestUpdate(landing);
+        });
 
         assertEquals(1, sentPackets.size());
         assertTrue(sentPackets.get(0) instanceof PacketQuestListUpdateNotify);
@@ -388,23 +387,20 @@ public final class QuestCommandTest {
         setField(successorStep, "mainQuestId", 356);
 
         var manager = player.getQuestManager();
-        manager.runWithDeferredQuestUpdates(
-                () -> {
-                    finalStep.setState(QuestState.QUEST_STATE_FINISHED);
-                    manager.sendQuestUpdate(finalStep);
+        manager.runWithDeferredQuestUpdates(() -> {
+            finalStep.setState(QuestState.QUEST_STATE_FINISHED);
+            manager.sendQuestUpdate(finalStep);
 
-                    // Simulate GameMainQuest.finish() flushing completed children before parent
-                    // notify.
-                    manager.flushFinishedQuestUpdates();
-                    events.add("parentFinished[360]");
+            // Simulate GameMainQuest.finish() flushing completed children before parent
+            // notify.
+            manager.flushFinishedQuestUpdates();
+            events.add("parentFinished[360]");
 
-                    successorStep.setState(QuestState.QUEST_STATE_UNFINISHED);
-                    manager.sendQuestUpdate(successorStep);
-                });
+            successorStep.setState(QuestState.QUEST_STATE_UNFINISHED);
+            manager.sendQuestUpdate(successorStep);
+        });
 
-        assertEquals(
-                List.of("sub[36005:3]", "parentFinished[360]", "sub[35601:2]"),
-                events);
+        assertEquals(List.of("sub[36005:3]", "parentFinished[360]", "sub[35601:2]"), events);
     }
 
     @Test
@@ -502,8 +498,7 @@ public final class QuestCommandTest {
                                 QuestData.class));
 
         assertFalse(QuestCommand.needsSceneRefresh(false, List.of(triggerStep), false, false));
-        assertFalse(
-                QuestCommand.needsReposition(false, false, List.of(triggerStep), false, false));
+        assertFalse(QuestCommand.needsReposition(false, false, List.of(triggerStep), false, false));
 
         assertTrue(QuestCommand.needsSceneRefresh(false, List.of(talkStep), false, false));
         assertFalse(QuestCommand.needsReposition(false, false, List.of(talkStep), false, false));
@@ -610,32 +605,44 @@ public final class QuestCommandTest {
     @Test
     void optionalBranchesDoNotReplayTalksAdvanceTimeOrAwardDungeonClears() {
         var gson = new Gson();
-        var mixed = gson.fromJson("""
-                {"finishCondComb":"LOGIC_OR","finishCond":[
-                {"type":"QUEST_CONTENT_COMPLETE_TALK","param":[45202,0]},
-                {"type":"QUEST_CONTENT_ADD_QUEST_PROGRESS","param":[45203,0]}]}
-                """, QuestData.class);
+        var mixed =
+                gson.fromJson(
+                        """
+                        {"finishCondComb":"LOGIC_OR","finishCond":[
+                        {"type":"QUEST_CONTENT_COMPLETE_TALK","param":[45202,0]},
+                        {"type":"QUEST_CONTENT_ADD_QUEST_PROGRESS","param":[45203,0]}]}
+                        """,
+                        QuestData.class);
         assertEquals(List.of(), QuestCommand.skippableTalkIds(mixed));
-        var defaultOr = gson.fromJson("""
-                {"finishCondComb":"LOGIC_NONE","finishCond":[
-                {"type":"QUEST_CONTENT_COMPLETE_TALK","param":[7701208,0]},
-                {"type":"QUEST_CONTENT_COMPLETE_TALK","param":[7701213,0]}]}
-                """, QuestData.class);
+        var defaultOr =
+                gson.fromJson(
+                        """
+                        {"finishCondComb":"LOGIC_NONE","finishCond":[
+                        {"type":"QUEST_CONTENT_COMPLETE_TALK","param":[7701208,0]},
+                        {"type":"QUEST_CONTENT_COMPLETE_TALK","param":[7701213,0]}]}
+                        """,
+                        QuestData.class);
         assertEquals(List.of(), QuestCommand.skippableTalkIds(defaultOr));
-        var choice = gson.fromJson("""
-                {"finishCondComb":"LOGIC_OR","finishCond":[
-                {"type":"QUEST_CONTENT_GAME_TIME_TICK","param":[1,0],"param_str":"0,6"},
-                {"type":"QUEST_CONTENT_FINISH_DUNGEON","param":[1136,0]}]}
-                """, QuestData.class);
+        var choice =
+                gson.fromJson(
+                        """
+                        {"finishCondComb":"LOGIC_OR","finishCond":[
+                        {"type":"QUEST_CONTENT_GAME_TIME_TICK","param":[1,0],"param_str":"0,6"},
+                        {"type":"QUEST_CONTENT_FINISH_DUNGEON","param":[1136,0]}]}
+                        """,
+                        QuestData.class);
         assertNull(QuestCommand.targetGameTimeMinutesForTick(choice, 12));
         var finish = subQuest(1203909, QuestState.QUEST_STATE_FINISHED, choice);
         assertEquals(java.util.Set.of(), QuestCommand.requiredDungeonIds(finish.getQuestData()));
-        var enter = gson.fromJson("""
-                {"finishCondComb":"LOGIC_OR","finishCond":[
-                {"type":"QUEST_CONTENT_ENTER_DUNGEON","param":[1162,0]},
-                {"type":"QUEST_CONTENT_ENTER_DUNGEON","param":[8001,0]},
-                {"type":"QUEST_CONTENT_ENTER_ROOM","param":[1075,0]}]}
-                """, QuestData.class);
+        var enter =
+                gson.fromJson(
+                        """
+                        {"finishCondComb":"LOGIC_OR","finishCond":[
+                        {"type":"QUEST_CONTENT_ENTER_DUNGEON","param":[1162,0]},
+                        {"type":"QUEST_CONTENT_ENTER_DUNGEON","param":[8001,0]},
+                        {"type":"QUEST_CONTENT_ENTER_ROOM","param":[1075,0]}]}
+                        """,
+                        QuestData.class);
         var optional = subQuest(302225, QuestState.QUEST_STATE_UNSTARTED, enter);
         var parent = mainQuest(3022, optional);
         setField(parent, "isFinished", true);
@@ -645,26 +652,42 @@ public final class QuestCommandTest {
     }
 
     @Test
-    void batchEmitsBufferedProgressEvenWhenActionThrowsAndRejectsOverlappingSkip() throws Exception {
+    void batchEmitsBufferedProgressEvenWhenActionThrowsAndRejectsOverlappingSkip()
+            throws Exception {
         var sent = new ArrayList<BasePacket>();
-        var player = new Player() {
-            @Override public void sendPacket(BasePacket packet) { sent.add(packet); }
-        };
+        var player =
+                new Player() {
+                    @Override
+                    public void sendPacket(BasePacket packet) {
+                        sent.add(packet);
+                    }
+                };
         var manager = player.getQuestManager();
         var main = mainQuest(360);
         main.setAddedByCommand(true);
         var q = subQuest(36003, QuestState.QUEST_STATE_FINISHED);
         q.setMainQuest(main);
         var failure = new IllegalStateException("step failed");
-        assertEquals(failure, org.junit.jupiter.api.Assertions.assertThrows(IllegalStateException.class,
-                () -> manager.runWithDeferredQuestUpdates(() -> {
-                    manager.sendQuestUpdate(q);
-                    assertTrue(manager.runWithDeferredQuestUpdates(() -> {}));
-                    var other = java.util.concurrent.CompletableFuture.supplyAsync(
-                            () -> manager.runWithDeferredQuestUpdates(() -> org.junit.jupiter.api.Assertions.fail("overlap mutated state")));
-                    assertFalse(other.orTimeout(2, java.util.concurrent.TimeUnit.SECONDS).join());
-                    throw failure;
-                })));
+        assertEquals(
+                failure,
+                org.junit.jupiter.api.Assertions.assertThrows(
+                        IllegalStateException.class,
+                        () ->
+                                manager.runWithDeferredQuestUpdates(() -> {
+                                    manager.sendQuestUpdate(q);
+                                    assertTrue(manager.runWithDeferredQuestUpdates(() -> {}));
+                                    var other =
+                                            java.util.concurrent.CompletableFuture.supplyAsync(() ->
+                                                    manager.runWithDeferredQuestUpdates(() ->
+                                                            org.junit.jupiter.api.Assertions.fail(
+                                                                    "overlap mutated state")));
+                                    assertFalse(
+                                            other.orTimeout(
+                                                            2,
+                                                            java.util.concurrent.TimeUnit.SECONDS)
+                                                    .join());
+                                    throw failure;
+                                })));
         assertEquals(1, sent.size());
         var notify = QuestListUpdateNotify.parseFrom(sent.get(0).getData());
         assertEquals(36003, notify.getQuestList(0).getQuestId());
@@ -675,41 +698,59 @@ public final class QuestCommandTest {
     @Test
     void selectsOnlyTheConcreteActionsRequiredByThisStep() {
         var gson = new Gson();
-        var three = gson.fromJson("""
-                {finishCondComb:"LOGIC_AND",finishCond:[
-                {type:"QUEST_CONTENT_FINISH_DUNGEON",param:[1001]},{type:"QUEST_CONTENT_FINISH_DUNGEON",param:[1]},
-                {type:"QUEST_CONTENT_FINISH_DUNGEON",param:[1003]}]}
-                """, QuestData.class);
+        var three =
+                gson.fromJson(
+                        """
+                        {finishCondComb:"LOGIC_AND",finishCond:[
+                        {type:"QUEST_CONTENT_FINISH_DUNGEON",param:[1001]},{type:"QUEST_CONTENT_FINISH_DUNGEON",param:[1]},
+                        {type:"QUEST_CONTENT_FINISH_DUNGEON",param:[1003]}]}
+                        """,
+                        QuestData.class);
         assertEquals(List.of(1001, 1, 1003), List.copyOf(QuestCommand.requiredDungeonIds(three)));
-        var single = gson.fromJson("""
-                {finishCond:[{type:"QUEST_CONTENT_COMPLETE_ANY_TALK",param_str:"7065601"}]}
-                """, QuestData.class);
+        var single =
+                gson.fromJson(
+                        """
+                        {finishCond:[{type:"QUEST_CONTENT_COMPLETE_ANY_TALK",param_str:"7065601"}]}
+                        """,
+                        QuestData.class);
         assertEquals(List.of(7065601), QuestCommand.skippableTalkIds(single));
-        var mixed = gson.fromJson("""
-                {finishCond:[{type:"QUEST_CONTENT_COMPLETE_ANY_TALK",param_str:"7103312"},
-                {type:"QUEST_CONTENT_FINISH_PLOT",param:[7103401]}]}
-                """, QuestData.class);
+        var mixed =
+                gson.fromJson(
+                        """
+                        {finishCond:[{type:"QUEST_CONTENT_COMPLETE_ANY_TALK",param_str:"7103312"},
+                        {type:"QUEST_CONTENT_FINISH_PLOT",param:[7103401]}]}
+                        """,
+                        QuestData.class);
         assertEquals(List.of(), QuestCommand.skippableTalkIds(mixed));
     }
 
     @Test
     void exactWorldWaitUsesEarliestValidWindowIncludingWrappedAndAlternativeWindows() {
         var gson = new Gson();
-        var timeOr = gson.fromJson("""
-                {finishCond:[{type:"QUEST_CONTENT_GAME_TIME_TICK",param:[0],param_str:"16,24"},
-                {type:"QUEST_CONTENT_GAME_TIME_TICK",param:[1],param_str:"0,24"},
-                {type:"QUEST_CONTENT_GAME_TIME_TICK",param:[2],param_str:"0,24"}]}
-                """, QuestData.class);
-        assertEquals(16*60, QuestSkipTime.earliest(timeOr, 0, 12*60).orElseThrow());
-        assertEquals(17*60, QuestSkipTime.earliest(timeOr, 0, 17*60).orElseThrow());
-        var night = gson.fromJson("""
-                {finishCond:[{type:"QUEST_CONTENT_GAME_TIME_TICK",param:[1],param_str:"18,6"}]}
-                """, QuestData.class);
-        assertEquals(1440+18*60, QuestSkipTime.earliest(night, 0, 1440+60).orElseThrow());
-        var dawn = gson.fromJson("""
-                {finishCond:[{type:"QUEST_CONTENT_GAME_TIME_TICK",param:[1],param_str:"6,12"}]}
-                """, QuestData.class);
-        assertEquals(1440+6*60, QuestSkipTime.earliest(dawn, 0, 18*60).orElseThrow());
+        var timeOr =
+                gson.fromJson(
+                        """
+                        {finishCond:[{type:"QUEST_CONTENT_GAME_TIME_TICK",param:[0],param_str:"16,24"},
+                        {type:"QUEST_CONTENT_GAME_TIME_TICK",param:[1],param_str:"0,24"},
+                        {type:"QUEST_CONTENT_GAME_TIME_TICK",param:[2],param_str:"0,24"}]}
+                        """,
+                        QuestData.class);
+        assertEquals(16 * 60, QuestSkipTime.earliest(timeOr, 0, 12 * 60).orElseThrow());
+        assertEquals(17 * 60, QuestSkipTime.earliest(timeOr, 0, 17 * 60).orElseThrow());
+        var night =
+                gson.fromJson(
+                        """
+                        {finishCond:[{type:"QUEST_CONTENT_GAME_TIME_TICK",param:[1],param_str:"18,6"}]}
+                        """,
+                        QuestData.class);
+        assertEquals(1440 + 18 * 60, QuestSkipTime.earliest(night, 0, 1440 + 60).orElseThrow());
+        var dawn =
+                gson.fromJson(
+                        """
+                        {finishCond:[{type:"QUEST_CONTENT_GAME_TIME_TICK",param:[1],param_str:"6,12"}]}
+                        """,
+                        QuestData.class);
+        assertEquals(1440 + 6 * 60, QuestSkipTime.earliest(dawn, 0, 18 * 60).orElseThrow());
     }
 
     private static QuestData hiddenData() {

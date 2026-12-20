@@ -123,7 +123,11 @@ final class DungeonSettlementTest {
             assertTrue(manager.isFinishedSuccessfully());
             assertEquals(List.of(COMPLETED), settlements);
             assertEquals(List.of(1), scripts.results);
-            assertEquals(1L, player.events.types().stream().filter(t -> t == QUEST_CONTENT_FINISH_DUNGEON).count());
+            assertEquals(
+                    1L,
+                    player.events.types().stream()
+                            .filter(t -> t == QUEST_CONTENT_FINISH_DUNGEON)
+                            .count());
             assertEquals(1, player.saves);
         } finally {
             if (previous == null) GameData.getDungeonDataMap().remove(DUNGEON);
@@ -135,9 +139,20 @@ final class DungeonSettlementTest {
         private final QuestEventRecorder events = new QuestEventRecorder(this);
 
         int saves;
-        @Override public boolean isOnline() { return true; }
-        @Override public void save() { saves++; }
-        @Override public void sendPacket(emu.grasscutter.net.packet.BasePacket ignored) {}
+
+        @Override
+        public boolean isOnline() {
+            return true;
+        }
+
+        @Override
+        public void save() {
+            saves++;
+        }
+
+        @Override
+        public void sendPacket(emu.grasscutter.net.packet.BasePacket ignored) {}
+
         private RecordingPlayer() {
             setUid(991839);
             getPlayerProgress().setPlayer(this);

@@ -689,7 +689,9 @@ public class World implements Iterable<Player> {
 
     /** Returns the in-game world time in real milliseconds. */
     public long getWorldTime() {
-        synchronized (clockState) { return worldTimeLocked(); }
+        synchronized (clockState) {
+            return worldTimeLocked();
+        }
     }
 
     private long worldTimeLocked() {
@@ -756,7 +758,9 @@ public class World implements Iterable<Player> {
      * @param gameTime The time in game minutes.
      */
     public void changeTime(long gameTime) {
-        synchronized (clockState) { this.currentWorldTime = gameTime; }
+        synchronized (clockState) {
+            this.currentWorldTime = gameTime;
+        }
     }
 
     /**
@@ -777,7 +781,9 @@ public class World implements Iterable<Player> {
         publishClockTick();
     }
 
-    /** Quest skips keep the clock's lock and natural-tick timestamp; no transient unlock is visible. */
+    /**
+     * Quest skips keep the clock's lock and natural-tick timestamp; no transient unlock is visible.
+     */
     public void advanceQuestClock(java.util.function.LongUnaryOperator earliest) {
         synchronized (clockState) {
             long now = worldTimeLocked() / 1000;
@@ -807,8 +813,10 @@ public class World implements Iterable<Player> {
 
     private void publishClockTick() {
         getHost().save();
-        getPlayers().forEach(player ->
-                player.getQuestManager().queueEvent(QuestContent.QUEST_CONTENT_GAME_TIME_TICK));
+        getPlayers()
+                .forEach(player ->
+                        player.getQuestManager()
+                                .queueEvent(QuestContent.QUEST_CONTENT_GAME_TIME_TICK));
     }
 
     /** Notifies all players of the current world time. */
@@ -827,8 +835,11 @@ public class World implements Iterable<Player> {
             if (timeLocked != locked) {
                 worldTimeLocked();
                 lastUpdateTime = System.currentTimeMillis();
-                Grasscutter.getLogger().info("Game time for uid {} is now {}.",
-                        getHost().getUid(), locked ? "locked" : "unlocked");
+                Grasscutter.getLogger()
+                        .info(
+                                "Game time for uid {} is now {}.",
+                                getHost().getUid(),
+                                locked ? "locked" : "unlocked");
             }
             timeLocked = locked;
         }
