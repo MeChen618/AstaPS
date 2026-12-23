@@ -59,7 +59,7 @@ public final class ShopGoodsBuilder {
         }
 
         // Mora, Primogems and Genesis Crystals as cost items: the currency fields are not placed in
-        // 7.1, cost_item_list is (idea from LunaGC_7.1.0).
+        // 7.1+, cost_item_list is used in AstaPS.
         addCurrencyCost(goods, 202, info.getScoin());
         addCurrencyCost(goods, 201, info.getHcoin());
         addCurrencyCost(goods, 203, info.getMcoin());
