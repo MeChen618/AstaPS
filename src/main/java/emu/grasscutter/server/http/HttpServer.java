@@ -189,7 +189,7 @@ public final class HttpServer {
                     ctx -> {
                         ctx.status(200);
                         ctx.contentType(ContentType.APPLICATION_JSON);
-                        ctx.result("{\"retcode\":0,\"message\":\"OK\",\"data\":{}}");
+                        ctx.result("{\"code\":0,\"retcode\":0,\"message\":\"OK\",\"data\":{}}");
                     });
         }
     }

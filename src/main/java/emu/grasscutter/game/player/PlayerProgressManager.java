@@ -23,7 +23,7 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
      ******************************************************************************************************************
      *****************************************************************************************************************/
 
-    // Previously blacklisted OPEN_STATE_LIMIT_REGION_GLOBAL (48). Remote LunaGC forces it ON when
+    // Previously blacklisted OPEN_STATE_LIMIT_REGION_GLOBAL (48). AstaPS forces it ON when
     // questing is disabled; keeping it blacklisted prevented default unlock and contributed to
     // region gating. Empty set = match remote unlock behaviour.
     public static final Set<Integer> BLACKLIST_OPEN_STATES = Set.of();
@@ -43,7 +43,7 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
 
     /**
      * OPEN_STATE_LIMIT_REGION_GLOBAL waits on unreleased test quest 99902, so the server owns it,
-     * as LunaGC does; without it the 7.0 world region never opens past the starter boundary.
+     * as AstaPS does; without it the 7.0 world region never opens past the starter boundary.
      */
     static final int OPEN_STATE_LIMIT_REGION_GLOBAL = 48;
 
