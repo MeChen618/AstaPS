@@ -299,13 +299,23 @@ public final class Grasscutter {
      * Methods for the configuration system component.
      */
 
+    static ConfigContainer createDefaultConfig(String mongoHost) {
+        var defaults = new ConfigContainer();
+        if (mongoHost != null && !mongoHost.isBlank()) {
+            String uri = "mongodb://" + mongoHost + ":27017";
+            defaults.databaseInfo.server.connectionUri = uri;
+            defaults.databaseInfo.game.connectionUri = uri;
+        }
+        return defaults;
+    }
+
     /** Attempts to load the configuration from a file. */
     public static void loadConfig() {
         // Check if config.json exists. If not, we generate a new config.
         if (!configFile.exists()) {
             getLogger()
                     .info("config.json could not be found. Generating a default configuration ...");
-            config = new ConfigContainer();
+            config = createDefaultConfig(System.getenv("ASTAPS_DEFAULT_MONGO_HOST"));
             Grasscutter.saveConfig(config);
             return;
         }
