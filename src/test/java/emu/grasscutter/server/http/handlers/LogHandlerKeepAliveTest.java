@@ -112,6 +112,31 @@ final class LogHandlerKeepAliveTest {
                 LogHandler.decodeDebugSnippet(gzOut.toByteArray(), null));
     }
 
+    @Test
+    @DisplayName("Telemetry upload burst detection triggers a rate-limited warning sample")
+    void uploadBurstDetectionTriggersAndRateLimits() {
+        LogHandler.resetBurstCountersForTest();
+        try {
+            long t0 = 1_000_000_000L;
+            for (int i = 0; i < 9; i++) {
+                assertEquals(0L, LogHandler.recordUploadAndCheckBurst(t0 + i * 1_000_000L));
+            }
+            // 10th upload within 5s trips the burst warning threshold
+            assertEquals(10L, LogHandler.recordUploadAndCheckBurst(t0 + 10_000_000L));
+            // Immediate subsequent uploads inside the 30s cooldown are suppressed
+            assertEquals(0L, LogHandler.recordUploadAndCheckBurst(t0 + 20_000_000L));
+            assertEquals(0L, LogHandler.recordUploadAndCheckBurst(t0 + 5_000_000_000L));
+            // After the 30s cooldown, a new burst triggers again
+            long t2 = t0 + 35_000_000_000L;
+            for (int i = 0; i < 9; i++) {
+                assertEquals(0L, LogHandler.recordUploadAndCheckBurst(t2 + i * 1_000_000L));
+            }
+            assertEquals(10L, LogHandler.recordUploadAndCheckBurst(t2 + 10_000_000L));
+        } finally {
+            LogHandler.resetBurstCountersForTest();
+        }
+    }
+
     private static HttpResponse readHttpResponse(InputStream in) throws IOException {
         String statusLine = readLine(in);
         assertNotNull(statusLine, "Connection closed prematurely by server");
