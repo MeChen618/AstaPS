@@ -108,11 +108,38 @@ final class CombatBatchAndAiSyncTest {
         assertEquals(1, sent.getInvokeListCount());
     }
 
+    @Test
+    @DisplayName("InvokeHandler skips FORWARD_TO_ALL_EXCEPT_CUR packet creation in single-player")
+    void invokeHandlerSkipsForwardExceptCurInSinglePlayer() throws Exception {
+        var f = createFixture();
+        f.scene.playerCount = 1;
+        var entry =
+                CombatInvokeEntry.newBuilder()
+                        .setArgumentType(
+                                CombatTypeArgument.CombatTypeArgument_COMBAT_FACE_TO_DIR)
+                        .setForwardType(ForwardType.ForwardType_FORWARD_TO_ALL_EXCEPT_CUR)
+                        .setCombatData(ByteString.copyFrom(new byte[] {9}))
+                        .build();
+        f.player.getCombatInvokeHandler().addEntry(entry.getForwardType(), entry);
+        f.player.getCombatInvokeHandler().update(f.player);
+
+        assertEquals(0, f.scene.packets.size());
+        assertEquals(0, f.scene.otherPackets.size());
+
+        // In multiplayer, FORWARD_TO_ALL_EXCEPT_CUR is forwarded to others
+        f.scene.playerCount = 2;
+        f.player.getCombatInvokeHandler().addEntry(entry.getForwardType(), entry);
+        f.player.getCombatInvokeHandler().update(f.player);
+        assertEquals(1, f.scene.otherPackets.size());
+    }
+
     private static Fixture createFixture() throws Exception {
         var f = new Fixture();
         f.player = allocate(TestPlayer.class);
         f.scene = allocate(TestScene.class);
         f.scene.packets = new ArrayList<>();
+        f.scene.otherPackets = new ArrayList<>();
+        f.scene.playerCount = 1;
         f.world = allocate(World.class);
         f.player.scene = f.scene;
         f.player.world = f.world;
@@ -168,14 +195,26 @@ final class CombatBatchAndAiSyncTest {
 
     private static final class TestScene extends Scene {
         List<BasePacket> packets;
+        List<BasePacket> otherPackets;
+        int playerCount;
 
         TestScene() {
             super(null, null);
         }
 
         @Override
+        public int getPlayerCount() {
+            return playerCount;
+        }
+
+        @Override
         public void broadcastPacket(BasePacket packet) {
             packets.add(packet);
+        }
+
+        @Override
+        public void broadcastPacketToOthers(Player excludedPlayer, BasePacket packet) {
+            otherPackets.add(packet);
         }
     }
 

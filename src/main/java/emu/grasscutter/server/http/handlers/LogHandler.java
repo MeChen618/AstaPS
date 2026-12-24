@@ -32,9 +32,15 @@ public final class LogHandler implements Router {
     private static final int MAX_DEBUG_CAPTURE_BYTES = 8 * 1024;
     private static final int MAX_DEBUG_SNIPPET_CHARS = 512;
     private static final long DEBUG_LOG_INTERVAL_NANOS = TimeUnit.SECONDS.toNanos(10);
+    private static final long BURST_WINDOW_NANOS = TimeUnit.SECONDS.toNanos(5);
+    private static final int BURST_THRESHOLD = 10;
+    private static final long BURST_WARN_INTERVAL_NANOS = TimeUnit.SECONDS.toNanos(30);
 
     private static final AtomicLong lastDebugLogNanos = new AtomicLong(0L);
     private static final AtomicLong suppressedDebugLogs = new AtomicLong(0L);
+    private static final AtomicLong burstWindowStartNanos = new AtomicLong(0L);
+    private static final AtomicLong burstWindowCount = new AtomicLong(0L);
+    private static final AtomicLong lastBurstWarnNanos = new AtomicLong(0L);
 
     /**
      * Drains any unread HTTP request body into a small reusable buffer up to {@link
@@ -79,6 +85,33 @@ public final class LogHandler implements Router {
                 && (logger.isDebugEnabled() || DISPATCH_INFO.logRequests == ServerDebugMode.ALL);
     }
 
+    static long recordUploadAndCheckBurst(long nowNanos) {
+        long start = burstWindowStartNanos.get();
+        if (start == 0L || nowNanos - start >= BURST_WINDOW_NANOS) {
+            if (burstWindowStartNanos.compareAndSet(start, nowNanos)) {
+                burstWindowCount.set(1L);
+                return 0L;
+            }
+        }
+        long count = burstWindowCount.incrementAndGet();
+        if (count < BURST_THRESHOLD) {
+            return 0L;
+        }
+        long prevWarn = lastBurstWarnNanos.get();
+        if (prevWarn == 0L || nowNanos - prevWarn >= BURST_WARN_INTERVAL_NANOS) {
+            if (lastBurstWarnNanos.compareAndSet(prevWarn, nowNanos)) {
+                return count;
+            }
+        }
+        return 0L;
+    }
+
+    static void resetBurstCountersForTest() {
+        burstWindowStartNanos.set(0L);
+        burstWindowCount.set(0L);
+        lastBurstWarnNanos.set(0L);
+    }
+
     static String decodeDebugSnippet(byte[] raw, String contentEncoding) {
         if (raw == null || raw.length == 0) {
             return "";
@@ -114,14 +147,14 @@ public final class LogHandler implements Router {
     }
 
     private static void log(Context ctx) {
-        boolean captureSample = false;
-        long now = 0L;
+        long now = System.nanoTime();
+        long burstCount = recordUploadAndCheckBurst(now);
+        boolean captureDebugSample = false;
         if (shouldLogDiagnosticSample()) {
-            now = System.nanoTime();
             long prev = lastDebugLogNanos.get();
             if (prev == 0L || now - prev >= DEBUG_LOG_INTERVAL_NANOS) {
                 if (lastDebugLogNanos.compareAndSet(prev, now)) {
-                    captureSample = true;
+                    captureDebugSample = true;
                 } else {
                     suppressedDebugLogs.incrementAndGet();
                 }
@@ -130,20 +163,32 @@ public final class LogHandler implements Router {
             }
         }
 
-        ByteArrayOutputStream sample = captureSample ? new ByteArrayOutputStream(512) : null;
+        boolean captureAny = captureDebugSample || burstCount > 0L;
+        ByteArrayOutputStream sample = captureAny ? new ByteArrayOutputStream(512) : null;
         long drainedBytes = drainRequestBody(ctx, sample);
 
-        if (captureSample && sample != null) {
-            long skipped = suppressedDebugLogs.getAndSet(0L);
+        if (captureAny && sample != null) {
             String snippet = decodeDebugSnippet(sample.toByteArray(), ctx.header("Content-Encoding"));
-            Grasscutter.getLogger()
-                    .debug(
-                            "[ClientLog] {} {} bytes={} suppressed={} sample={}",
-                            ctx.method(),
-                            ctx.path(),
-                            drainedBytes,
-                            skipped,
-                            snippet);
+            if (burstCount > 0L && Grasscutter.getLogger() != null) {
+                Grasscutter.getLogger()
+                        .warn(
+                                "[ClientLog] Telemetry upload burst ({} reqs/5s): {} {} bytes={} sample={}",
+                                burstCount,
+                                ctx.method(),
+                                ctx.path(),
+                                drainedBytes,
+                                snippet);
+            } else if (captureDebugSample && Grasscutter.getLogger() != null) {
+                long skipped = suppressedDebugLogs.getAndSet(0L);
+                Grasscutter.getLogger()
+                        .debug(
+                                "[ClientLog] {} {} bytes={} suppressed={} sample={}",
+                                ctx.method(),
+                                ctx.path(),
+                                drainedBytes,
+                                skipped,
+                                snippet);
+            }
         }
 
         ctx.status(200).contentType(ContentType.APPLICATION_JSON).result(OK_RESPONSE);
