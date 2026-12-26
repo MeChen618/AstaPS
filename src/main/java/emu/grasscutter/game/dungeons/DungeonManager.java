@@ -66,6 +66,7 @@ public final class DungeonManager {
     private volatile int startSceneTime = -1;
     private boolean started;
     private final Map<Integer, Integer> loadedEntryTokens = new HashMap<>();
+    private final Map<Integer, Integer> usedRevives = new java.util.concurrent.ConcurrentHashMap<>();
     @Setter @Getter private boolean towerDungeon = false;
 
     DungeonTrialTeam trialTeam = null;
@@ -553,7 +554,59 @@ public final class DungeonManager {
         this.loadedEntryTokens.clear();
         this.postEntryTokens.clear();
         this.activeDungeonWayPoints.clear();
+        this.usedRevives.clear();
         this.endReason.set(null);
+    }
+
+    static int remainingReviveCount(int maxCount, int usedCount) {
+        return Math.max(0, Math.max(0, maxCount) - Math.max(0, usedCount));
+    }
+
+    public int getReviveMaxCount() {
+        return Math.max(0, dungeonData.getReviveMaxCount());
+    }
+
+    public int getRemainingReviveCount(int uid) {
+        return remainingReviveCount(getReviveMaxCount(), usedRevives.getOrDefault(uid, 0));
+    }
+
+    public synchronized boolean tryConsumeRevive(int uid) {
+        int used = usedRevives.getOrDefault(uid, 0);
+        if (remainingReviveCount(getReviveMaxCount(), used) <= 0) {
+            return false;
+        }
+        usedRevives.put(uid, used + 1);
+        return true;
+    }
+
+    public int getFailWaitTimeSeconds() {
+        return dungeonData.getFailSettleCountdownTime() > 0
+                ? dungeonData.getFailSettleCountdownTime()
+                : 10;
+    }
+
+    public void sendPlayerDieNotify(
+            Player player,
+            emu.grasscutter.net.proto.PlayerDieTypeOuterClass.PlayerDieType dieType,
+            int killerEntityId) {
+        var killer = scene.getEntityById(killerEntityId);
+        boolean isGadget = killer instanceof emu.grasscutter.game.entity.EntityGadget;
+        int killerDefId = 0;
+        if (killer instanceof emu.grasscutter.game.entity.EntityMonster monster
+                && monster.getMonsterData() != null) {
+            killerDefId = monster.getMonsterData().getId();
+        } else if (killer instanceof emu.grasscutter.game.entity.EntityGadget gadget) {
+            killerDefId = gadget.getGadgetId();
+        }
+        player.sendPacket(
+                new PacketDungeonPlayerDieNotify(
+                        dieType,
+                        killerEntityId,
+                        killerDefId,
+                        dungeonData.getId(),
+                        getFailWaitTimeSeconds(),
+                        getRemainingReviveCount(player.getUid()),
+                        isGadget));
     }
 
     public void cleanUpScene() {

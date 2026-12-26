@@ -1027,8 +1027,13 @@ public class Scene {
     }
 
     public boolean respawnPlayer(Player player) {
+        return respawnPlayer(player, true);
+    }
 
-        player.getTeamManager().applyVoidDamage();
+    public boolean respawnPlayer(Player player, boolean applyVoidDamage) {
+        if (applyVoidDamage) {
+            player.getTeamManager().applyVoidDamage();
+        }
 
         var targetPos = getRespawnLocation(player);
         var targetRot = getRespawnRotation(player);
