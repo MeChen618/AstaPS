@@ -17,7 +17,7 @@
 | 项目 | 说明 |
 | --- | --- |
 | Java | 编译需要 **JDK 21**，运行需要 **Java 21**（使用了虚拟线程等 Java 21 API）。 |
-| MongoDB | 推荐使用 **MongoDB 7.0.x（LTS）** Community Server（与 `docker-compose.yaml` 的 `mongo:7.0` 一致并兼容 Windows 10/11；MongoDB 8.x+ 已停止支持 Windows 10），必须在启动服务端前运行。 |
+| MongoDB | 推荐使用 **MongoDB 7.0.x（LTS）** Community Server（与 `docker-compose.yaml` 的 `mongo:7.0` 一致；官方支持列表面向 Windows 11 / Windows Server 2019+，社区实测可在 Windows 10 22H2 上正常运行，而 8.x 等更高版本在 Windows 10 上可能无法启动），必须在启动服务端前运行。 |
 | 游戏客户端 | 原神 **国际服 OS 7.3.0**（`GenshinImpact.exe`，配合本仓库自带补丁 [patch/Astrolabe.dll](patch/Astrolabe.dll)）或 **国服 CN 7.3.0**（`YuanShen.exe`，服务端已原生适配国服接口；国服与国际服双版本补丁均内置于 [AstaLauncher](https://github.com/MeChen618/AstaLauncher)）。 |
 | 资源文件 | 将 [AstaPS-Resource](https://github.com/MeChen618/AstaPS-Resource/tree/228a5c3f22bf61702f419a5665508c7d24fae92d) 解压到 `resources/` 目录（在 7.2 基础上更新了 7.3 运行时数据）。 |
 
