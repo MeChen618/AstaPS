@@ -65,6 +65,10 @@ public final class TeamManager extends BasePlayerDataManager {
     @Transient @Getter private volatile int questTeamLockParentQuestId;
     @Transient @Getter private volatile boolean mirrorAvatarTeamActive;
     @Transient @Getter private volatile List<Integer> questLockedAvatarIds = List.of();
+    @Transient private Map<Integer, PendingQuestTeamLock> pendingQuestTeamLocks;
+
+    private record PendingQuestTeamLock(
+            int parentQuestId, List<Integer> trialAvatarIds, boolean keepOwned, boolean mirror) {}
 
     public TeamManager() {
         this.mpTeam = new TeamInfo();
@@ -75,6 +79,7 @@ public final class TeamManager extends BasePlayerDataManager {
         this.teamAbilityEmbryos = new HashSet<>();
         this.trialAvatars = new HashMap<>();
         this.trialAvatarTeam = new TeamInfo();
+        this.pendingQuestTeamLocks = new LinkedHashMap<>();
     }
 
     public TeamManager(Player player) {
@@ -889,12 +894,16 @@ public final class TeamManager extends BasePlayerDataManager {
         if (this.getPlayer().isInMultiplayer()) {
             return;
         }
-        if (this.teamLockedByQuest) {
+
+        TeamInfo teamInfo = this.getTeams().get(teamId);
+        if (this.teamLockedByQuest
+                && (teamInfo == null
+                        || teamInfo.getAvatars().isEmpty()
+                        || !this.satisfiesRequiredQuestAvatarsTransition(teamInfo.getAvatars()))) {
             this.getPlayer().sendPacket(new PacketChooseCurAvatarTeamRsp(this.getCurrentTeamId()));
             return;
         }
 
-        TeamInfo teamInfo = this.getTeams().get(teamId);
         if (teamInfo == null || teamInfo.getAvatars().size() == 0) {
             return;
         }
@@ -1533,6 +1542,7 @@ public final class TeamManager extends BasePlayerDataManager {
 
     public void removeQuestTrialAvatars(int parentQuestId) {
         if (parentQuestId <= 0) return;
+        this.cancelPendingQuestTeamLock(parentQuestId);
         this.removeTrialAvatar(
                 this.getTrialAvatars().values().stream()
                         .filter(avatar ->
@@ -1583,13 +1593,37 @@ public final class TeamManager extends BasePlayerDataManager {
     }
 
     public synchronized void unlockAvatarTeamForQuest(int parentQuestId) {
+        this.cancelPendingQuestTeamLock(parentQuestId);
         if (!this.isLockOwnedByQuest(parentQuestId)) return;
         this.unlockAvatarTeam();
     }
 
+    public synchronized boolean hasPendingQuestTeamLock(int parentQuestId) {
+        return this.pendingQuestTeamLocks != null
+                && this.pendingQuestTeamLocks.containsKey(parentQuestId);
+    }
+
+    private synchronized void cancelPendingQuestTeamLock(int parentQuestId) {
+        if (this.pendingQuestTeamLocks == null || this.pendingQuestTeamLocks.isEmpty()) return;
+        if (parentQuestId <= 0) {
+            this.pendingQuestTeamLocks.clear();
+        } else {
+            this.pendingQuestTeamLocks.remove(parentQuestId);
+        }
+    }
+
     private boolean canApplyTeamEditWhileLocked(int teamId, List<Integer> candidateAvatarIds) {
-        if (this.mirrorAvatarTeamActive || this.questLockedAvatarIds.isEmpty()) return false;
-        if (teamId != this.getCurrentTeamId()) return false;
+        return teamId == this.getCurrentTeamId()
+                && this.satisfiesRequiredQuestAvatarsTransition(candidateAvatarIds);
+    }
+
+    private boolean satisfiesRequiredQuestAvatarsTransition(List<Integer> candidateAvatarIds) {
+        if (this.mirrorAvatarTeamActive
+                || this.questLockedAvatarIds.isEmpty()
+                || candidateAvatarIds == null
+                || candidateAvatarIds.isEmpty()) {
+            return false;
+        }
         var player = this.getPlayer();
         if (player == null || player.getAvatars() == null) return false;
 
@@ -1605,8 +1639,8 @@ public final class TeamManager extends BasePlayerDataManager {
         return !currentSatisfies && candidateAvatarIds.containsAll(requiredOwned);
     }
 
-    public synchronized boolean lockMirrorAvatarTeam(
-            int parentQuestId, List<Integer> trialAvatarIds) {
+    public synchronized boolean grantQuestTrialAvatarsAndLockTeam(
+            int parentQuestId, List<Integer> trialAvatarIds, boolean keepOwned, boolean mirror) {
         var player = this.getPlayer();
         var validIds =
                 trialAvatarIds == null
@@ -1621,22 +1655,83 @@ public final class TeamManager extends BasePlayerDataManager {
                                 .toList();
         if (!validIds.isEmpty()) {
             if (player == null || !player.hasSentLoginPackets()) {
-                // Defer during pre-login quest replay so the player is never locked into a
-                // regular party without the quest's required mirror trial avatars.
-                return false;
+                // Defer during pre-login quest replay and apply once login packets complete.
+                if (this.pendingQuestTeamLocks == null) {
+                    this.pendingQuestTeamLocks = new LinkedHashMap<>();
+                }
+                this.pendingQuestTeamLocks.put(
+                        parentQuestId,
+                        new PendingQuestTeamLock(parentQuestId, validIds, keepOwned, mirror));
+                return true;
             }
-            this.addTrialAvatars(validIds, parentQuestId, false);
+            this.addTrialAvatars(validIds, parentQuestId, keepOwned);
             if (player.getSession() != null) {
                 player.sendPacket(new PacketAvatarTeamUpdateNotify(player));
             }
         }
 
-        this.mirrorAvatarTeamActive = true;
+        if (this.pendingQuestTeamLocks != null) {
+            this.pendingQuestTeamLocks.remove(parentQuestId);
+        }
+        this.mirrorAvatarTeamActive = mirror;
         this.lockAvatarTeam(parentQuestId, List.of());
         return true;
     }
 
+    public synchronized void flushPendingQuestTeamLocksAfterLogin() {
+        var player = this.getPlayer();
+        if (player == null
+                || !player.hasSentLoginPackets()
+                || this.pendingQuestTeamLocks == null
+                || this.pendingQuestTeamLocks.isEmpty()) {
+            return;
+        }
+
+        var pending = List.copyOf(this.pendingQuestTeamLocks.values());
+        this.pendingQuestTeamLocks.clear();
+        for (var entry : pending) {
+            if (!this.isParentQuestActiveForDeferredLock(entry.parentQuestId())) {
+                continue;
+            }
+            try {
+                this.grantQuestTrialAvatarsAndLockTeam(
+                        entry.parentQuestId(),
+                        entry.trialAvatarIds(),
+                        entry.keepOwned(),
+                        entry.mirror());
+            } catch (RuntimeException exception) {
+                Grasscutter.getLogger()
+                        .warn(
+                                "[quest-team] failed to flush deferred trial lock for parentQuest={}",
+                                entry.parentQuestId(),
+                                exception);
+            }
+        }
+    }
+
+    private boolean isParentQuestActiveForDeferredLock(int parentQuestId) {
+        if (parentQuestId <= 0) return true;
+        var player = this.getPlayer();
+        if (player == null) return false;
+        var forced = player.getForcedFinishedQuests();
+        if (forced != null && forced.contains(parentQuestId)) return false;
+        var qm = player.getQuestManager();
+        if (qm == null) return true;
+        var mainQuest = qm.getMainQuestById(parentQuestId);
+        return mainQuest != null
+                && !mainQuest.isFinished()
+                && mainQuest.getState()
+                        == emu.grasscutter.game.quest.enums.ParentQuestState
+                                .PARENT_QUEST_STATE_NONE;
+    }
+
+    public synchronized boolean lockMirrorAvatarTeam(
+            int parentQuestId, List<Integer> trialAvatarIds) {
+        return this.grantQuestTrialAvatarsAndLockTeam(parentQuestId, trialAvatarIds, false, true);
+    }
+
     public synchronized void unlockMirrorAvatarTeam(int parentQuestId) {
+        this.cancelPendingQuestTeamLock(parentQuestId);
         if (this.isLockOwnedByQuest(parentQuestId)) {
             this.unlockAvatarTeam();
         }

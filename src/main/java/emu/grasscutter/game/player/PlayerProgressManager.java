@@ -1590,7 +1590,10 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
         }
 
         var scene = player.getScene();
-        if (scene != null && (sceneId <= 0 || scene.getId() == sceneId)) {
+        var world = scene == null ? null : scene.getWorld();
+        if (scene != null
+                && (world == null || world.getHost() == null || world.getHost() == player)
+                && (sceneId <= 0 || scene.getId() == sceneId)) {
             var dynamicGroups = data.getLoadDynamicGroupList();
             if (dynamicGroups != null) {
                 for (int groupId : dynamicGroups) {
@@ -1615,5 +1618,37 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
                     .queueEvent(QuestContent.QUEST_CONTENT_SCENE_LEVEL_TAG_EQ, levelTagId);
         }
         return true;
+    }
+
+    /**
+     * Replays dynamic groups declared by active scene level tags when entering or re-creating a
+     * scene. Kept separate from {@link #changeSceneLevelTag(int)} so scene entry does not re-emit
+     * {@code EVENT_LEVEL_TAG_CHANGE}.
+     */
+    public int loadActiveLevelTagGroupsForScene(emu.grasscutter.game.world.Scene scene) {
+        if (scene == null) return 0;
+        var world = scene.getWorld();
+        if (world != null && world.getHost() != null && world.getHost() != player) {
+            return 0;
+        }
+        var active = player.getPlayerProgress().getActiveLevelTagIds();
+        if (active.isEmpty()) return 0;
+
+        int sceneId = scene.getId();
+        var loadedGroups = new HashSet<Integer>();
+        for (int tagId : active) {
+            var data = GameData.getLevelTagDataMap().get(tagId);
+            if (data == null) continue;
+            if (data.getSceneId() > 0 && data.getSceneId() != sceneId) continue;
+
+            var dynamicGroups = data.getLoadDynamicGroupList();
+            if (dynamicGroups == null) continue;
+            for (int groupId : dynamicGroups) {
+                if (groupId > 0 && loadedGroups.add(groupId)) {
+                    scene.loadDynamicGroup(groupId);
+                }
+            }
+        }
+        return loadedGroups.size();
     }
 }

@@ -97,6 +97,13 @@ public class HandlerEnterSceneDoneReq extends PacketHandler {
             dailyTaskManager.loadActiveGroups(player.getScene());
         }
 
+        // Level-tag transitions persist active tags across scenes and relogs, so replay their
+        // dynamic groups for the entered scene without re-emitting EVENT_LEVEL_TAG_CHANGE.
+        var progressManager = player.getProgressManager();
+        if (progressManager != null) {
+            progressManager.loadActiveLevelTagGroupsForScene(player.getScene());
+        }
+
         // Reset timer for sending player locations
         player.resetSendPlayerLocTime();
 

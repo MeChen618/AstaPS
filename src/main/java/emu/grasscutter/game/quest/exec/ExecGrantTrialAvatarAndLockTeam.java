@@ -6,7 +6,6 @@ import emu.grasscutter.game.quest.GameQuest;
 import emu.grasscutter.game.quest.QuestValueExec;
 import emu.grasscutter.game.quest.enums.QuestExec;
 import emu.grasscutter.game.quest.handlers.QuestExecHandler;
-import emu.grasscutter.server.packet.send.PacketAvatarTeamUpdateNotify;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -59,27 +58,11 @@ public final class ExecGrantTrialAvatarAndLockTeam extends QuestExecHandler {
         }
 
         try {
-            var validIds =
-                    trialIds.stream()
-                            .filter(id -> !team.getTrialAvatarParam(id).isEmpty())
-                            .distinct()
-                            .toList();
-            if (!validIds.isEmpty()) {
-                if (!player.hasSentLoginPackets()) {
-                    // Defer during pre-login quest replay so the player is not locked without
-                    // their required trial avatars.
-                    return false;
-                }
-                boolean keepOwned =
-                        type == QuestExec.QUEST_EXEC_GRANT_TRIAL_AVATAR_AND_LOCK_TEAM
-                                || type == QuestExec.QUEST_EXEC_GRANT_TRIAL_AVATAR_AND_LOCK_TEAM_V2;
-                team.addTrialAvatars(validIds, quest.getMainQuestId(), keepOwned);
-                if (player.getSession() != null) {
-                    player.sendPacket(new PacketAvatarTeamUpdateNotify(player));
-                }
-            }
-            team.lockAvatarTeam(quest.getMainQuestId(), List.of());
-            return true;
+            boolean keepOwned =
+                    type == QuestExec.QUEST_EXEC_GRANT_TRIAL_AVATAR_AND_LOCK_TEAM
+                            || type == QuestExec.QUEST_EXEC_GRANT_TRIAL_AVATAR_AND_LOCK_TEAM_V2;
+            return team.grantQuestTrialAvatarsAndLockTeam(
+                    quest.getMainQuestId(), trialIds, keepOwned, false);
         } catch (RuntimeException exception) {
             Grasscutter.getLogger()
                     .warn(
