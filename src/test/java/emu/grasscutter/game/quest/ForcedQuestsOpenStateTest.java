@@ -12,7 +12,9 @@ import emu.grasscutter.game.quest.enums.QuestState;
 import emu.grasscutter.net.packet.BasePacket;
 import emu.grasscutter.net.packet.PacketOpcodes;
 import emu.grasscutter.net.proto.FinishedParentQuestUpdateNotifyOuterClass.FinishedParentQuestUpdateNotify;
+import emu.grasscutter.net.proto.QuestListNotifyOuterClass.QuestListNotify;
 import emu.grasscutter.server.packet.send.PacketFinishedParentQuestUpdateNotify;
+import emu.grasscutter.server.packet.send.PacketQuestListNotify;
 import emu.grasscutter.utils.JsonUtils;
 import java.util.*;
 import org.junit.jupiter.api.DisplayName;
@@ -47,6 +49,94 @@ final class ForcedQuestsOpenStateTest {
         } finally {
             if (prev == null) GameData.getMainQuestDataMap().remove(mainId);
             else GameData.getMainQuestDataMap().put(mainId, prev);
+        }
+    }
+
+    @Test
+    @DisplayName(
+            "Relog QuestListNotify excludes unfinished sub-quests of forced-finished parent quests")
+    void relogPacketsExcludeUnfinishedForcedSubQuests() throws Exception {
+        int forcedMainId = 303;
+        int forcedSubId = 30302;
+        int activeMainId = 999125;
+        int activeSubId = 99912501;
+
+        var forcedMainData =
+                JsonUtils.decode(
+                        """
+                        {"id":303,"subQuests":[{"subId":30302}]}
+                        """,
+                        MainQuestData.class);
+        var forcedSubData =
+                JsonUtils.decode(
+                        """
+                        {"subId":30302,"mainId":303,"finishCond":[],"failCond":[]}
+                        """,
+                        QuestData.class);
+        var activeSubData =
+                JsonUtils.decode(
+                        """
+                        {"subId":99912501,"mainId":999125,"finishCond":[],"failCond":[]}
+                        """,
+                        QuestData.class);
+
+        var prevMain = GameData.getMainQuestDataMap().put(forcedMainId, forcedMainData);
+        var prevForcedSub = GameData.getQuestDataMap().put(forcedSubId, forcedSubData);
+        var prevActiveSub = GameData.getQuestDataMap().put(activeSubId, activeSubData);
+        try {
+            var player =
+                    new Player() {
+                        @Override
+                        public void save() {}
+
+                        @Override
+                        public void sendPacket(BasePacket packet) {}
+                    };
+            var questManager = new QuestManager(player);
+            var qmField = Player.class.getDeclaredField("questManager");
+            qmField.setAccessible(true);
+            qmField.set(player, questManager);
+
+            // Seed an in-progress sub-quest for forcedMainId and another unrelated active quest.
+            var forcedMain = new GameMainQuest(player, forcedMainId);
+            var forcedSub = new GameQuest(forcedMain, forcedSubData);
+            forcedSub.setState(QuestState.QUEST_STATE_UNFINISHED);
+            forcedMain.getChildQuests().put(forcedSubId, forcedSub);
+            questManager.getMainQuests().put(forcedMainId, forcedMain);
+
+            var activeMain = new GameMainQuest(player, activeMainId);
+            var activeSub = new GameQuest(activeMain, activeSubData);
+            activeSub.setState(QuestState.QUEST_STATE_UNFINISHED);
+            activeMain.getChildQuests().put(activeSubId, activeSub);
+            questManager.getMainQuests().put(activeMainId, activeMain);
+
+            player.getForcedFinishedQuests().add(forcedMainId);
+
+            // Login QuestListNotify must not send unfinished 30302, while keeping active 99912501.
+            var questList =
+                    QuestListNotify.parseFrom(new PacketQuestListNotify(player).getData());
+            var sentSubIds =
+                    questList.getQuestListList().stream().map(q -> q.getQuestId()).toList();
+            assertFalse(sentSubIds.contains(forcedSubId));
+            // Server-side quest record stays untouched (no unintended rewards/side effects).
+            assertEquals(QuestState.QUEST_STATE_UNFINISHED, forcedSub.getState());
+
+            // Companion forced-finish update marks 30302 finished consistently.
+            var finishedUpdate =
+                    FinishedParentQuestUpdateNotify.parseFrom(
+                            new PacketFinishedParentQuestUpdateNotify(forcedMainId).getData());
+            assertEquals(1, finishedUpdate.getParentQuestListCount());
+            assertEquals(forcedSubId, finishedUpdate.getParentQuestList(0).getChildQuestList(0).getQuestId());
+            assertEquals(
+                    QuestState.QUEST_STATE_FINISHED.getValue(),
+                    finishedUpdate.getParentQuestList(0).getChildQuestList(0).getState());
+        } finally {
+            if (prevMain == null) GameData.getMainQuestDataMap().remove(forcedMainId);
+            else GameData.getMainQuestDataMap().put(forcedMainId, prevMain);
+            if (prevForcedSub == null) GameData.getQuestDataMap().remove(forcedSubId);
+            else GameData.getQuestDataMap().put(forcedSubId, prevForcedSub);
+            if (prevActiveSub == null) GameData.getQuestDataMap().remove(activeSubId);
+            else GameData.getQuestDataMap().put(activeSubId, prevActiveSub);
         }
     }
 

@@ -78,6 +78,13 @@ public class ShopSystem extends BaseGameSystem {
 
             if (GAME_OPTIONS.enableShopItems) {
                 mergeExcelShopGoods(getShopData(), GameData.getShopGoodsDataEntries());
+            } else {
+                Grasscutter.getLogger()
+                        .info(
+                                "Excel shop catalog merging is disabled because"
+                                        + " server.game.gameOptions.enableShopItems is false in"
+                                        + " config.json. Set it to true to enable Paimon's Bargains,"
+                                        + " Gift Shop, and Character Outfit catalogs.");
             }
         } catch (Exception e) {
             Grasscutter.getLogger().error("Unable to load shop data.", e);
