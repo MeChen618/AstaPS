@@ -100,13 +100,13 @@ give 202 --amount 3 @10001
 
 ## 参与贡献
 
-欢迎提交 Issue 与 Pull Request，如果你能修复问题，请帮帮我们！
+欢迎提交 Issue 与 Pull Request，构建、测试及提交规范见 [`CONTRIBUTING.md`](CONTRIBUTING.md)。
 
 ## 许可
 
 以 **GNU General Public License v3.0** 发布。见 [`LICENSE`](LICENSE)。
 
-`LICENSE-ClassGraph.txt` 不是本项目的许可。ClassGraph 是一个 MIT 许可的依赖，其编译后的类随 `grasscutter-7.3.0.jar` 一同分发，MIT 只要求其声明随附其中。
+构建生成的 `grasscutter-7.3.0.jar` 中打包的第三方运行依赖均在归档内保留其各自的许可声明。
 
 ## 致谢
 
