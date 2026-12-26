@@ -98,11 +98,10 @@ public class HandlerEnterSceneDoneReq extends PacketHandler {
         }
 
         // Level-tag transitions persist active tags across scenes and relogs, so replay their
-        // dynamic groups for the entered scene without re-emitting EVENT_LEVEL_TAG_CHANGE.
-        var progressManager = player.getProgressManager();
-        if (progressManager != null) {
-            progressManager.loadActiveLevelTagGroupsForScene(player.getScene());
-        }
+        // dynamic groups for the entered scene (using the world host's progress in co-op) without
+        // re-emitting EVENT_LEVEL_TAG_CHANGE.
+        emu.grasscutter.game.player.PlayerProgressManager.loadActiveLevelTagGroupsForEnteredScene(
+                player, player.getScene());
 
         // Reset timer for sending player locations
         player.resetSendPlayerLocTime();

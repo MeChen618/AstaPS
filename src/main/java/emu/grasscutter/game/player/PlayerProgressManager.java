@@ -1621,9 +1621,28 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
     }
 
     /**
+     * Replays active scene level-tag dynamic groups for the entered scene using the world host's
+     * progress when in co-op, so guests arriving in a scene before the host still see the host's
+     * active level-tag groups without injecting their own.
+     */
+    public static int loadActiveLevelTagGroupsForEnteredScene(
+            Player enteringPlayer, emu.grasscutter.game.world.Scene scene) {
+        if (scene == null) return 0;
+        var world = scene.getWorld();
+        var sceneOwner =
+                world != null && world.getHost() != null ? world.getHost() : enteringPlayer;
+        if (sceneOwner == null) return 0;
+        var progressManager = sceneOwner.getProgressManager();
+        return progressManager == null
+                ? 0
+                : progressManager.loadActiveLevelTagGroupsForScene(scene);
+    }
+
+    /**
      * Replays dynamic groups declared by active scene level tags when entering or re-creating a
      * scene. Kept separate from {@link #changeSceneLevelTag(int)} so scene entry does not re-emit
-     * {@code EVENT_LEVEL_TAG_CHANGE}.
+     * {@code EVENT_LEVEL_TAG_CHANGE}, and skips groups already loaded in {@code scene} so
+     * same-scene teleports do not re-emit {@code EVENT_GROUP_LOAD}.
      */
     public int loadActiveLevelTagGroupsForScene(emu.grasscutter.game.world.Scene scene) {
         if (scene == null) return 0;
@@ -1635,7 +1654,16 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
         if (active.isEmpty()) return 0;
 
         int sceneId = scene.getId();
-        var loadedGroups = new HashSet<Integer>();
+        var alreadyLoaded = new HashSet<Integer>();
+        var existingGroups = scene.getLoadedGroups();
+        if (existingGroups != null) {
+            for (var group : existingGroups) {
+                if (group != null && group.id > 0) {
+                    alreadyLoaded.add(group.id);
+                }
+            }
+        }
+        int replayed = 0;
         for (int tagId : active) {
             var data = GameData.getLevelTagDataMap().get(tagId);
             if (data == null) continue;
@@ -1644,11 +1672,12 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
             var dynamicGroups = data.getLoadDynamicGroupList();
             if (dynamicGroups == null) continue;
             for (int groupId : dynamicGroups) {
-                if (groupId > 0 && loadedGroups.add(groupId)) {
+                if (groupId > 0 && alreadyLoaded.add(groupId)) {
                     scene.loadDynamicGroup(groupId);
+                    replayed++;
                 }
             }
         }
-        return loadedGroups.size();
+        return replayed;
     }
 }

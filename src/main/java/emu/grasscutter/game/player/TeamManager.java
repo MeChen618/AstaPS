@@ -699,11 +699,18 @@ public final class TeamManager extends BasePlayerDataManager {
     }
 
     public void trialAvatarTeamPostUpdate(int newCharacterIndex) {
-        this.setCurrentCharacterIndex(Math.min(newCharacterIndex, this.getActiveTeam().size() - 1));
+        if (this.getActiveTeam().isEmpty()) return;
+        this.setCurrentCharacterIndex(
+                Math.max(0, Math.min(newCharacterIndex, this.getActiveTeam().size() - 1)));
 
         this.updateTeamProperties();
-        if (this.getPlayer().getScene() != null)
-            this.getPlayer().getScene().addEntity(this.getCurrentAvatarEntity());
+        var scene = this.getPlayer().getScene();
+        var current = this.getCurrentAvatarEntity();
+        if (scene != null
+                && current != null
+                && this.getPlayer().getSceneLoadState() == Player.SceneLoadState.LOADED) {
+            scene.addEntity(current);
+        }
     }
 
     public void addAvatarToTrialTeam(Avatar trialAvatar) {

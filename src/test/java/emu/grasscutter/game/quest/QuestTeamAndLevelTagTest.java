@@ -117,8 +117,13 @@ final class QuestTeamAndLevelTagTest {
 
     @Test
     @DisplayName(
-            "Entering or relogging into a scene replays dynamic groups for its active level tags")
+            "Entering or relogging into a scene replays missing level-tag groups using the world host")
     void loadActiveLevelTagGroupsForSceneReplaysOnlyMatchingSceneGroups() {
+        registerLevelTag(
+                TAG_INITIAL,
+                """
+                {"ID":999001,"sceneId":5,"addSceneTagIdList":[],"loadDynamicGroupList":[199009999]}
+                """);
         registerLevelTag(
                 TAG_SWITCHED,
                 """
@@ -142,21 +147,43 @@ final class QuestTeamAndLevelTagTest {
         assertEquals(2, count5);
         assertEquals(List.of(199004046, 199004047), loadedScene5);
 
+        // Same-scene teleport reuses the Scene instance and must not reload already-loaded groups.
+        assertEquals(0, player.getProgressManager().loadActiveLevelTagGroupsForScene(scene5));
+        assertEquals(List.of(199004046, 199004047), loadedScene5);
+
         var loadedScene3 = new ArrayList<Integer>();
         var scene3 = stubScene(3, loadedScene3);
         int count3 = player.getProgressManager().loadActiveLevelTagGroupsForScene(scene3);
         assertEquals(1, count3);
         assertEquals(List.of(133001001), loadedScene3);
 
-        // Co-op guests must not inject their own active level-tag groups into a host's world.
-        var host = quietPlayer();
+        // Co-op: guest has TAG_INITIAL on scene 5, host has TAG_SWITCHED on scene 5.
+        // Guest's own manager refuses to mutate the host's scene, while scene-entry helper loads
+        // only the host's active level-tag groups when the guest arrives first.
+        var guest = quietPlayer();
+        var guestQuest = stubQuest(guest, 40065, 4006509);
+        assertTrue(exec.execute(guestQuest, null, String.valueOf(TAG_INITIAL)));
+
         var hostWorld =
                 new emu.grasscutter.game.world.World(
-                        emu.grasscutter.game.systems.TestPlayers.server(), host);
+                        emu.grasscutter.game.systems.TestPlayers.server(), player);
         var hostLoaded = new ArrayList<Integer>();
         var hostScene5 = stubScene(hostWorld, 5, hostLoaded);
-        assertEquals(0, player.getProgressManager().loadActiveLevelTagGroupsForScene(hostScene5));
+        assertEquals(0, guest.getProgressManager().loadActiveLevelTagGroupsForScene(hostScene5));
         assertTrue(hostLoaded.isEmpty());
+
+        assertEquals(
+                2,
+                emu.grasscutter.game.player.PlayerProgressManager
+                        .loadActiveLevelTagGroupsForEnteredScene(guest, hostScene5));
+        assertEquals(List.of(199004046, 199004047), hostLoaded);
+
+        // When the host enters that same scene later, the already-loaded groups are skipped.
+        assertEquals(
+                0,
+                emu.grasscutter.game.player.PlayerProgressManager
+                        .loadActiveLevelTagGroupsForEnteredScene(player, hostScene5));
+        assertEquals(List.of(199004046, 199004047), hostLoaded);
     }
 
     @Test
@@ -232,9 +259,19 @@ final class QuestTeamAndLevelTagTest {
 
     @Test
     @DisplayName(
-            "Mirror and trial-lock handlers defer during pre-login replay and flush after login")
+            "Mirror and trial-lock handlers defer during pre-login replay and flush cleanly across login and spawn")
     void mirrorAndGrantTrialLockHandlersParseAndToggleState() throws Exception {
-        var player = quietPlayer();
+        var sent = new ArrayList<BasePacket>();
+        var player =
+                new Player() {
+                    @Override
+                    public void save() {}
+
+                    @Override
+                    public void sendPacket(BasePacket packet) {
+                        sent.add(packet);
+                    }
+                };
         player.setMainCharacterId(10000007); // Lumine -> branch 1
         var prevAvatars = registerTestAvatars(10000007, 10000057);
         int testTrialId = 99932;
@@ -289,17 +326,43 @@ final class QuestTeamAndLevelTagTest {
             assertTrue(unlockMirror.execute(quest, null));
             assertFalse(team.hasPendingQuestTeamLock(15036));
 
-            // Re-queue via ExecGrantTrialAvatarAndLockTeam, then simulate login packet completion.
+            // Re-queue via ExecGrantTrialAvatarAndLockTeam, then simulate login packet completion
+            // while the client has not finished EnterSceneDone yet (SceneLoadState.NONE).
             assertTrue(grantLock.execute(quest, null, String.valueOf(testTrialId)));
             assertFalse(team.isTeamLockedByQuest());
             assertTrue(team.hasPendingQuestTeamLock(15036));
 
+            sent.clear();
+            player.setSceneLoadState(Player.SceneLoadState.NONE);
             setField(player, "hasSentLoginPackets", true);
             team.flushPendingQuestTeamLocksAfterLogin();
             assertFalse(team.hasPendingQuestTeamLock(15036));
             assertTrue(team.isTeamLockedByQuest());
             assertTrue(team.isUsingTrialTeam());
             assertTrue(team.getTrialAvatars().containsKey(10000057));
+
+            // Trial team is ready for SceneInitFinish, but entity must NOT be prematurely added to
+            // the scene before EnterSceneDone; spawnPlayer must emit SceneEntityAppearNotify.
+            var trialEntity = team.getCurrentAvatarEntity();
+            assertNotNull(trialEntity);
+            assertEquals(10000057, trialEntity.getAvatar().getAvatarId());
+            assertFalse(player.getScene().isInScene(trialEntity));
+            assertFalse(
+                    sent.stream()
+                            .anyMatch(
+                                    p ->
+                                            p.getOpcode()
+                                                    == PacketOpcodes.SceneEntityAppearNotify));
+
+            player.setSceneLoadState(Player.SceneLoadState.LOADED);
+            player.getScene().spawnPlayer(player);
+            assertTrue(player.getScene().isInScene(trialEntity));
+            assertTrue(
+                    sent.stream()
+                            .anyMatch(
+                                    p ->
+                                            p.getOpcode()
+                                                    == PacketOpcodes.SceneEntityAppearNotify));
 
             // Unlock and verify finished quests are skipped on post-login flush.
             team.unlockMirrorAvatarTeam(15036);
@@ -546,24 +609,18 @@ final class QuestTeamAndLevelTagTest {
             @Override
             public int loadDynamicGroup(int groupId) {
                 loadedGroups.add(groupId);
+                var group = new emu.grasscutter.scripts.data.SceneGroup();
+                group.id = groupId;
+                this.getLoadedGroups().add(group);
                 return 1;
             }
 
             @Override
-            public synchronized void addEntity(emu.grasscutter.game.entity.GameEntity entity) {}
-
-            @Override
-            public void removeEntity(
-                    emu.grasscutter.game.entity.GameEntity entity,
-                    emu.grasscutter.net.proto.VisionTypeOuterClass.VisionType visionType) {}
-
-            @Override
-            public void replaceEntity(
-                    emu.grasscutter.game.entity.EntityAvatar oldEntity,
-                    emu.grasscutter.game.entity.EntityAvatar newEntity) {}
-
-            @Override
-            public void broadcastPacket(BasePacket packet) {}
+            public void broadcastPacket(BasePacket packet) {
+                if (world != null) {
+                    world.broadcastPacket(packet);
+                }
+            }
         };
     }
 }
