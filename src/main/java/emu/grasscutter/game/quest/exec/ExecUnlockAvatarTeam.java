@@ -16,7 +16,7 @@ public final class ExecUnlockAvatarTeam extends QuestExecHandler {
             GameQuest quest, QuestData.QuestExecParam condition, String... paramStr) {
         var team = quest.getOwner().getTeamManager();
         if (team == null) return false;
-        team.unlockAvatarTeam();
+        team.unlockAvatarTeamForQuest(quest.getMainQuestId());
         return true;
     }
 }

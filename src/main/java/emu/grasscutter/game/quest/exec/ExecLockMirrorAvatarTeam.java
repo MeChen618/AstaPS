@@ -47,7 +47,6 @@ public final class ExecLockMirrorAvatarTeam extends QuestExecHandler {
 
         String spec = paramStr != null && paramStr.length > 0 ? paramStr[0] : "";
         var trialIds = parseMirrorTrialIds(spec, player.getMainCharacterId());
-        team.lockMirrorAvatarTeam(quest.getMainQuestId(), trialIds);
-        return true;
+        return team.lockMirrorAvatarTeam(quest.getMainQuestId(), trialIds);
     }
 }

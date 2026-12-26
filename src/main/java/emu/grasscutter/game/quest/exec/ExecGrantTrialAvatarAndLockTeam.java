@@ -64,7 +64,12 @@ public final class ExecGrantTrialAvatarAndLockTeam extends QuestExecHandler {
                             .filter(id -> !team.getTrialAvatarParam(id).isEmpty())
                             .distinct()
                             .toList();
-            if (!validIds.isEmpty() && player.hasSentLoginPackets()) {
+            if (!validIds.isEmpty()) {
+                if (!player.hasSentLoginPackets()) {
+                    // Defer during pre-login quest replay so the player is not locked without
+                    // their required trial avatars.
+                    return false;
+                }
                 boolean keepOwned =
                         type == QuestExec.QUEST_EXEC_GRANT_TRIAL_AVATAR_AND_LOCK_TEAM
                                 || type == QuestExec.QUEST_EXEC_GRANT_TRIAL_AVATAR_AND_LOCK_TEAM_V2;

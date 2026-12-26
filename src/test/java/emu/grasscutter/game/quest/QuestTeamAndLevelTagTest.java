@@ -182,9 +182,36 @@ final class QuestTeamAndLevelTagTest {
         assertTrue(team.isTeamLockedByQuest());
         assertTrue(team.isMirrorAvatarTeamActive());
 
+        // An unlock triggered by a different parent quest must not release quest 15036's lock.
+        var otherQuest = stubQuest(player, 99999, 9999901);
+        assertTrue(unlockMirror.execute(otherQuest, null));
+        assertTrue(new ExecUnlockAvatarTeam().execute(otherQuest, null));
+        assertTrue(team.isTeamLockedByQuest());
+        assertTrue(team.isMirrorAvatarTeamActive());
+
+        // Unlocking from the owning quest clears both lock and mirror state.
         assertTrue(unlockMirror.execute(quest, null));
         assertFalse(team.isTeamLockedByQuest());
         assertFalse(team.isMirrorAvatarTeamActive());
+
+        // Pre-login replay with a registered trial avatar must defer instead of locking without the trial character.
+        int testTrialId = 99932;
+        var prevTrial =
+                GameData.getTrialAvatarDataMap()
+                        .put(
+                                testTrialId,
+                                JsonUtils.decode(
+                                        "{\"trialAvatarId\":99932,\"trialAvatarParamList\":[10000057,35]}",
+                                        emu.grasscutter.data.excels.trial.TrialAvatarData.class));
+        try {
+            assertFalse(lockMirror.execute(quest, null, String.valueOf(testTrialId), "1", "3"));
+            assertFalse(team.isTeamLockedByQuest());
+            assertFalse(grantLock.execute(quest, null, String.valueOf(testTrialId)));
+            assertFalse(team.isTeamLockedByQuest());
+        } finally {
+            if (prevTrial == null) GameData.getTrialAvatarDataMap().remove(testTrialId);
+            else GameData.getTrialAvatarDataMap().put(testTrialId, prevTrial);
+        }
 
         var batchV2Param =
                 JsonUtils.decode(
