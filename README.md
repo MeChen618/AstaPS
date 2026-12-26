@@ -100,13 +100,13 @@ Fresh configs enable quests by default. On an existing installation whose quest 
 
 ## Contributing
 
-Bug reports and pull requests are welcome. If you can fix a bug, please open a PR!
+Bug reports and pull requests are welcome. See [`CONTRIBUTING.md`](CONTRIBUTING.md) for build/test instructions and pull request guidelines.
 
 ## Licence
 
 Released under the **GNU General Public License v3.0**. See [`LICENSE`](LICENSE).
 
-`LICENSE-ClassGraph.txt` is not this project's licence. ClassGraph is an MIT-licensed dependency whose compiled classes ship inside `grasscutter-7.3.0.jar`, and MIT asks only that its notice remain with the distribution.
+Third-party runtime dependencies bundled in the built `grasscutter-7.3.0.jar` retain their respective licence notices inside the archive.
 
 ## Credits
 
