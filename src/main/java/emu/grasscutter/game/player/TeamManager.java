@@ -61,6 +61,10 @@ public final class TeamManager extends BasePlayerDataManager {
     @Transient @Getter @Setter private Map<Integer, Avatar> trialAvatars;
 
     @Transient @Getter @Setter private int previousIndex = -1;
+    @Transient @Getter private volatile boolean teamLockedByQuest;
+    @Transient @Getter private volatile int questTeamLockParentQuestId;
+    @Transient @Getter private volatile boolean mirrorAvatarTeamActive;
+    @Transient @Getter private volatile List<Integer> questLockedAvatarIds = List.of();
 
     public TeamManager() {
         this.mpTeam = new TeamInfo();
@@ -583,7 +587,8 @@ public final class TeamManager extends BasePlayerDataManager {
         TeamInfo teamInfo = this.getTeams().get(teamId);
 
         // Always unblock client UI with SetUpAvatarTeamRsp, even on failure / empty team.
-        if (list == null
+        if (this.teamLockedByQuest
+                || list == null
                 || list.isEmpty()
                 || list.size() > this.getMaxTeamSize()
                 || this.getPlayer().isInMultiplayer()
@@ -875,6 +880,10 @@ public final class TeamManager extends BasePlayerDataManager {
     public synchronized void setCurrentTeam(int teamId) {
 
         if (this.getPlayer().isInMultiplayer()) {
+            return;
+        }
+        if (this.teamLockedByQuest) {
+            this.getPlayer().sendPacket(new PacketChooseCurAvatarTeamRsp(this.getCurrentTeamId()));
             return;
         }
 
@@ -1543,5 +1552,74 @@ public final class TeamManager extends BasePlayerDataManager {
         this.removeTrialAvatarTeam(equippedIds);
         this.getPlayer().sendPacket(new PacketAvatarTeamUpdateNotify(this.getPlayer()));
         this.getPlayer().save();
+    }
+
+    public synchronized void lockAvatarTeam(int parentQuestId, List<Integer> requiredAvatarIds) {
+        this.teamLockedByQuest = true;
+        this.questTeamLockParentQuestId = parentQuestId;
+        this.questLockedAvatarIds =
+                requiredAvatarIds == null ? List.of() : List.copyOf(requiredAvatarIds);
+    }
+
+    public synchronized void unlockAvatarTeam() {
+        this.teamLockedByQuest = false;
+        this.questTeamLockParentQuestId = 0;
+        this.questLockedAvatarIds = List.of();
+    }
+
+    public synchronized void unlockAvatarTeamForQuest(int parentQuestId) {
+        if (!this.teamLockedByQuest) return;
+        if (parentQuestId <= 0
+                || this.questTeamLockParentQuestId == 0
+                || this.questTeamLockParentQuestId == parentQuestId) {
+            this.mirrorAvatarTeamActive = false;
+            this.unlockAvatarTeam();
+        }
+    }
+
+    public synchronized void lockMirrorAvatarTeam(
+            int parentQuestId, List<Integer> trialAvatarIds) {
+        this.mirrorAvatarTeamActive = true;
+        this.lockAvatarTeam(parentQuestId, List.of());
+
+        if (trialAvatarIds == null || trialAvatarIds.isEmpty()) return;
+        var player = this.getPlayer();
+        if (player == null || !player.hasSentLoginPackets()) return;
+
+        var validIds =
+                trialAvatarIds.stream()
+                        .filter(id -> id != null && id > 0 && !getTrialAvatarParam(id).isEmpty())
+                        .distinct()
+                        .toList();
+        if (validIds.isEmpty()) return;
+
+        this.addTrialAvatars(validIds, parentQuestId, false);
+        if (player.getSession() != null) {
+            player.sendPacket(new PacketAvatarTeamUpdateNotify(player));
+        }
+    }
+
+    public synchronized void unlockMirrorAvatarTeam(int parentQuestId) {
+        this.mirrorAvatarTeamActive = false;
+        this.unlockAvatarTeam();
+
+        if (!this.isUsingTrialTeam()) return;
+        if (parentQuestId > 0) {
+            this.removeQuestTrialAvatars(parentQuestId);
+        }
+        if (this.isUsingTrialTeam() && parentQuestId <= 0) {
+            var questTrialIds =
+                    this.getTrialAvatars().values().stream()
+                            .filter(
+                                    avatar ->
+                                            avatar.getGrantReason()
+                                                    == GrantReason.GRANT_REASON_BY_QUEST
+                                                            .getNumber())
+                            .map(Avatar::getTrialAvatarId)
+                            .toList();
+            if (!questTrialIds.isEmpty()) {
+                this.removeTrialAvatar(questTrialIds);
+            }
+        }
     }
 }
