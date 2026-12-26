@@ -60,8 +60,8 @@ public final class DungeonManager {
 
     private final Set<Integer> activeDungeonWayPoints = new HashSet<>();
     private final CompletableFuture<Void> domainPreparation = new CompletableFuture<>();
-    private final java.util.concurrent.atomic.AtomicReference<BaseDungeonResult.DungeonEndReason> endReason =
-            new java.util.concurrent.atomic.AtomicReference<>();
+    private final java.util.concurrent.atomic.AtomicReference<BaseDungeonResult.DungeonEndReason>
+            endReason = new java.util.concurrent.atomic.AtomicReference<>();
     private volatile int newestWayPoint = 0;
     private volatile int startSceneTime = -1;
     private boolean started;
@@ -416,7 +416,8 @@ public final class DungeonManager {
     private final Map<Integer, Integer> postEntryTokens = new HashMap<>();
 
     public synchronized void notePostEntry(Player player, int token) {
-        if (player.getScene() == scene && scene.getDungeonManager() == this
+        if (player.getScene() == scene
+                && scene.getDungeonManager() == this
                 && player.getEnterSceneToken() == token
                 && Objects.equals(loadedEntryTokens.get(player.getUid()), token)) {
             postEntryTokens.put(player.getUid(), token);
@@ -426,13 +427,21 @@ public final class DungeonManager {
 
     public synchronized boolean awaitQuestSkipEntry(Player player, int token) {
         long limit = System.nanoTime() + java.util.concurrent.TimeUnit.SECONDS.toNanos(45);
-        while (System.nanoTime() < limit && !isEnded() && player.isOnline()
-                && player.getScene() == scene && scene.getDungeonManager() == this
+        while (System.nanoTime() < limit
+                && !isEnded()
+                && player.isOnline()
+                && player.getScene() == scene
+                && scene.getDungeonManager() == this
                 && player.getEnterSceneToken() == token) {
             if (Objects.equals(postEntryTokens.get(player.getUid()), token)
-                    && (!DomainDungeonHelper.isDomainScene(scene) || isDomainPrepared())) return true;
-            try { wait(150L); }
-            catch (InterruptedException e) { Thread.currentThread().interrupt(); return false; }
+                    && (!DomainDungeonHelper.isDomainScene(scene) || isDomainPrepared()))
+                return true;
+            try {
+                wait(150L);
+            } catch (InterruptedException e) {
+                Thread.currentThread().interrupt();
+                return false;
+            }
         }
         return false;
     }

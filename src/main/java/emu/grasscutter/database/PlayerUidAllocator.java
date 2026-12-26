@@ -15,9 +15,7 @@ public final class PlayerUidAllocator {
                             DatabaseManager.getGameDatastore()
                                     .find(
                                             Player.class,
-                                            new FindOptions()
-                                                    .sort(Sort.descending("_id"))
-                                                    .limit(1))
+                                            new FindOptions().sort(Sort.descending("_id")).limit(1))
                                     .iterator()
                                     .tryNext();
                     return highest == null ? 0 : highest.getUid();

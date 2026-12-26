@@ -982,7 +982,8 @@ public class BlossomManager {
     }
 
     /**
-     * How many rewards a normal-resin claim takes (1 for 20 resin, 2 for 40). An absent count is one claim.
+     * How many rewards a normal-resin claim takes (1 for 20 resin, 2 for 40). An absent count is
+     * one claim.
      */
     static int normalClaimCount(GadgetInteractReqOuterClass.GadgetInteractReq req) {
         int count = req.getResinCostCount();

@@ -20,7 +20,8 @@ public final class HandlerMoveTeamReq extends PacketHandler {
         int source = request.getSourceTeamId();
         int target = request.getTargetTeamId();
         if (!player.getTeamManager().moveTeam(source, target)) {
-            session.send(new PacketMoveTeamRsp(source, target, Retcode.RET_BACKUP_TEAM_ID_NOT_VALID));
+            session.send(
+                    new PacketMoveTeamRsp(source, target, Retcode.RET_BACKUP_TEAM_ID_NOT_VALID));
             return;
         }
 

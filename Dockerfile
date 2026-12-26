@@ -2,7 +2,7 @@
 
 ARG GRADLE_IMAGE=gradle:9.8.1-jdk21
 ARG NODE_IMAGE=node:22-bookworm-slim
-ARG JRE_IMAGE=eclipse-temurin:21-jre
+ARG JRE_IMAGE=azul/zulu-openjdk:21-jre
 
 FROM ${GRADLE_IMAGE} AS gradle-base
 USER root

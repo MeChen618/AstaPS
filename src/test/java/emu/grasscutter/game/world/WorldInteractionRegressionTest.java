@@ -324,8 +324,7 @@ final class WorldInteractionRegressionTest {
         handler.handle(session, new byte[0], req.build().toByteArray());
         assertEquals(PacketOpcodes.DungeonEntryToBeExploreNotify, session.last.getOpcode());
 
-        handler.handle(
-                session, new byte[0], req.setPointId(777).build().toByteArray());
+        handler.handle(session, new byte[0], req.setPointId(777).build().toByteArray());
         assertNotEquals(
                 0,
                 GetDungeonEntryExploreConditionRsp.parseFrom(session.last.getData()).getRetcode());

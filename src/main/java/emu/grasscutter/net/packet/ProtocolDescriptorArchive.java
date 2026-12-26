@@ -49,7 +49,8 @@ final class ProtocolDescriptorArchive {
                 dependencies.add(dependency);
             }
             var descriptor =
-                    FileDescriptor.buildFrom(definition, dependencies.toArray(FileDescriptor[]::new));
+                    FileDescriptor.buildFrom(
+                            definition, dependencies.toArray(FileDescriptor[]::new));
             Archive.RESOLVED.put(name, descriptor);
             return descriptor;
         } finally {
@@ -58,20 +59,23 @@ final class ProtocolDescriptorArchive {
     }
 
     private static Map<String, FileDescriptorProto> readDefinitions() {
-        try (var input = ProtocolDescriptorArchive.class.getResourceAsStream(
-                "/protocol/diagnostic-descriptors.pb")) {
+        try (var input =
+                ProtocolDescriptorArchive.class.getResourceAsStream(
+                        "/protocol/diagnostic-descriptors.pb")) {
             if (input == null) {
                 throw new IllegalStateException("The protocol descriptor archive is missing.");
             }
             var definitions = new HashMap<String, FileDescriptorProto>();
             for (var file : FileDescriptorSet.parseFrom(input).getFileList()) {
                 if (definitions.put(file.getName(), file) != null) {
-                    throw new IllegalStateException("Duplicate archived protocol " + file.getName());
+                    throw new IllegalStateException(
+                            "Duplicate archived protocol " + file.getName());
                 }
             }
             return Map.copyOf(definitions);
         } catch (IOException exception) {
-            throw new IllegalStateException("Cannot read the protocol descriptor archive.", exception);
+            throw new IllegalStateException(
+                    "Cannot read the protocol descriptor archive.", exception);
         }
     }
 }

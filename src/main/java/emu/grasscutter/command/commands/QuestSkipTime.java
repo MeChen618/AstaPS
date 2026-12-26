@@ -5,7 +5,9 @@ import emu.grasscutter.game.quest.content.ContentGameTimeTick;
 import emu.grasscutter.game.quest.enums.*;
 import java.util.*;
 
-/** Earliest minute satisfying the authored clock expression, with non-clock alternatives available. */
+/**
+ * Earliest minute satisfying the authored clock expression, with non-clock alternatives available.
+ */
 final class QuestSkipTime {
     private record Window(int from, int to, int days) {}
 
@@ -14,9 +16,10 @@ final class QuestSkipTime {
         var conditions = quest.getFinishCond();
         var logic = Objects.requireNonNullElse(quest.getFinishCondComb(), LogicType.LOGIC_NONE);
         if (logic == LogicType.LOGIC_NOT) return OptionalLong.of(now);
-        if (conditions.size() < 2 && (logic == LogicType.LOGIC_A_AND_B_AND_ETCOR
-                || logic == LogicType.LOGIC_A_OR_B_OR_ETCAND || logic == LogicType.LOGIC_A_AND_B_OR_ETCAND))
-            return OptionalLong.empty();
+        if (conditions.size() < 2
+                && (logic == LogicType.LOGIC_A_AND_B_AND_ETCOR
+                        || logic == LogicType.LOGIC_A_OR_B_OR_ETCAND
+                        || logic == LogicType.LOGIC_A_AND_B_OR_ETCAND)) return OptionalLong.empty();
         var windows = new Window[conditions.size()];
         var days = new TreeSet<Long>();
         long today = now / 1440;
@@ -30,7 +33,8 @@ final class QuestSkipTime {
             any = true;
             try {
                 var range = c.getParamStr().split(",");
-                int from = Integer.parseInt(range[0].trim()), to = Integer.parseInt(range[1].trim());
+                int from = Integer.parseInt(range[0].trim()),
+                        to = Integer.parseInt(range[1].trim());
                 int wait = c.getParam()[0];
                 if (range.length != 2 || from < 0 || from > 23 || to < 0 || to > 24 || wait < 0)
                     throw new IllegalArgumentException();
@@ -45,11 +49,12 @@ final class QuestSkipTime {
             }
         }
         if (!any || matches(windows, logic, startDay, now)) return OptionalLong.of(now);
-        for (long day : days) for (int hour : hours) {
-            long candidate = day * 1440 + hour * 60L;
-            if (candidate > now && matches(windows, logic, startDay, candidate))
-                return OptionalLong.of(candidate);
-        }
+        for (long day : days)
+            for (int hour : hours) {
+                long candidate = day * 1440 + hour * 60L;
+                if (candidate > now && matches(windows, logic, startDay, candidate))
+                    return OptionalLong.of(candidate);
+            }
         return OptionalLong.empty();
     }
 
@@ -58,8 +63,17 @@ final class QuestSkipTime {
         int hour = (int) (minute % 1440 / 60);
         for (int i = 0; i < windows.length; i++) {
             var w = windows[i];
-            state[i] = w == null || (w.from >= 0 &&
-                    ContentGameTimeTick.matches(w.from, w.to, w.days, minute / 1440 - startDay, hour)) ? 1 : 0;
+            state[i] =
+                    w == null
+                                    || (w.from >= 0
+                                            && ContentGameTimeTick.matches(
+                                                    w.from,
+                                                    w.to,
+                                                    w.days,
+                                                    minute / 1440 - startDay,
+                                                    hour))
+                            ? 1
+                            : 0;
         }
         return LogicType.calculate(logic, state);
     }

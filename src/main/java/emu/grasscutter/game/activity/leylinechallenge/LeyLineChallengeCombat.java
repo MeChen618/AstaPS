@@ -16,8 +16,8 @@ import emu.grasscutter.game.world.Position;
 import emu.grasscutter.game.world.Scene;
 import emu.grasscutter.game.world.data.TeleportProperties;
 import emu.grasscutter.net.packet.BasePacket;
-import emu.grasscutter.net.proto.SceneGalleryInfoOuterClass.SceneGalleryInfo;
 import emu.grasscutter.net.proto.EnterTypeOuterClass.EnterType;
+import emu.grasscutter.net.proto.SceneGalleryInfoOuterClass.SceneGalleryInfo;
 import emu.grasscutter.scripts.data.SceneGroup;
 import emu.grasscutter.server.event.player.PlayerTeleportEvent.TeleportType;
 import emu.grasscutter.server.packet.send.PacketChallengeDataNotify;
@@ -27,9 +27,8 @@ import java.util.List;
 import java.util.concurrent.ConcurrentHashMap;
 
 /**
- * Stygian Onslaught (幽境危战) combat coordinator: preparation phase, three independent boss
- * rounds (in any unfinished order), native Gallery / Stage / Settle notifications, retry, and
- * termination.
+ * Stygian Onslaught (幽境危战) combat coordinator: preparation phase, three independent boss rounds (in
+ * any unfinished order), native Gallery / Stage / Settle notifications, retry, and termination.
  */
 public final class LeyLineChallengeCombat {
     private static final int GROUP = 5269001;
@@ -47,8 +46,10 @@ public final class LeyLineChallengeCombat {
         final Position origin;
         final String transaction;
         final StygianRounds rounds = new StygianRounds();
-        final List<List<Integer>> savedTeams = new ArrayList<>(List.of(List.of(), List.of(), List.of()));
-        final StygianNativeState.RoundRecord[] completedRecords = new StygianNativeState.RoundRecord[3];
+        final List<List<Integer>> savedTeams =
+                new ArrayList<>(List.of(List.of(), List.of(), List.of()));
+        final StygianNativeState.RoundRecord[] completedRecords =
+                new StygianNativeState.RoundRecord[3];
         EntityGadget blossom;
         DungeonChallenge challenge;
         boolean prepared;
@@ -82,13 +83,17 @@ public final class LeyLineChallengeCombat {
         }
 
         int timeLimit() {
-            return LeyLineChallengeData.timeLimitSeconds(difficulty, LeyLineChallengeData.level(level));
+            return LeyLineChallengeData.timeLimitSeconds(
+                    difficulty, LeyLineChallengeData.level(level));
         }
 
         SceneGalleryInfo currentGalleryInfo() {
             boolean battle = rounds.phase() == StygianRounds.Phase.BATTLE;
             int id = StygianGalleryPackets.gallery(scene.getId(), battle);
-            int stage = battle ? StygianGalleryPackets.STAGE_START : StygianGalleryPackets.STAGE_PRESTART;
+            int stage =
+                    battle
+                            ? StygianGalleryPackets.STAGE_START
+                            : StygianGalleryPackets.STAGE_PRESTART;
             int start = battle ? battleSceneBeginSeconds : (int) (stageBeginMillis / 1000);
             int end = battle ? battleSceneBeginSeconds + timeLimit() : 0;
             return StygianGalleryPackets.info(
@@ -118,8 +123,7 @@ public final class LeyLineChallengeCombat {
                                     0, false, roundNum, owner.getUid(), activeAvatars));
                 } else {
                     records.add(
-                            new StygianNativeState.RoundRecord(
-                                    0, false, roundNum, 0, List.of()));
+                            new StygianNativeState.RoundRecord(0, false, roundNum, 0, List.of()));
                 }
             }
             return records;
@@ -129,7 +133,10 @@ public final class LeyLineChallengeCombat {
             boolean battle = rounds.phase() == StygianRounds.Phase.BATTLE;
             int id = StygianGalleryPackets.gallery(scene.getId(), battle);
             activeGallery = id;
-            int stage = battle ? StygianGalleryPackets.STAGE_START : StygianGalleryPackets.STAGE_PRESTART;
+            int stage =
+                    battle
+                            ? StygianGalleryPackets.STAGE_START
+                            : StygianGalleryPackets.STAGE_PRESTART;
             int start = battle ? battleSceneBeginSeconds : (int) (stageBeginMillis / 1000);
             int end = battle ? battleSceneBeginSeconds + timeLimit() : 0;
 
@@ -168,11 +175,10 @@ public final class LeyLineChallengeCombat {
             blossom.setConfigId(1000 + rounds.round());
             var worktop = new GadgetWorktop(blossom);
             worktop.addWorktopOptions(new int[] {7});
-            worktop.setOnSelectWorktopOptionEvent(
-                    (g, option) -> {
-                        if (option == 7) begin();
-                        return false;
-                    });
+            worktop.setOnSelectWorktopOptionEvent((g, option) -> {
+                if (option == 7) begin();
+                return false;
+            });
             blossom.replaceContent(worktop);
             scene.addEntity(blossom);
             Grasscutter.getLogger()
@@ -191,9 +197,8 @@ public final class LeyLineChallengeCombat {
             var levelData = LeyLineChallengeData.level(level);
             int roundNum = rounds.round();
             int index = roundNum - 1;
-            if (levelData == null
-                    || index < 0
-                    || index >= levelData.levelConfigIds().size()) return;
+            if (levelData == null || index < 0 || index >= levelData.levelConfigIds().size())
+                return;
             int levelConfigId = levelData.levelConfigIds().get(index);
             var bossConfig = LeyLineChallengeData.bossConfig(levelConfigId);
             int monsterId =
@@ -221,7 +226,8 @@ public final class LeyLineChallengeCombat {
             stageBeginMillis = System.currentTimeMillis();
             battleSceneBeginSeconds = scene.getSceneTimeSeconds();
 
-            // Stop prepare gallery, announce BATTLE stage & gallery, then remove worktop and spawn boss.
+            // Stop prepare gallery, announce BATTLE stage & gallery, then remove worktop and spawn
+            // boss.
             scene.broadcastPacket(
                     StygianGalleryPackets.stop(
                             StygianGalleryPackets.gallery(scene.getId(), false),
@@ -321,9 +327,7 @@ public final class LeyLineChallengeCombat {
             if (rounds.isRoundCleared(request.round())) return 14278;
 
             List<Integer> chosen =
-                    request.hasTeam()
-                            ? request.avatars()
-                            : savedTeams.get(request.round() - 1);
+                    request.hasTeam() ? request.avatars() : savedTeams.get(request.round() - 1);
             if (chosen == null || chosen.isEmpty()) {
                 chosen = currentAvatarIds();
             }
@@ -401,12 +405,10 @@ public final class LeyLineChallengeCombat {
         boolean loaded() {
             var members = prepared ? scene.getPlayers() : scene.getWorld().getPlayers();
             return members.stream()
-                    .allMatch(
-                            p ->
-                                    p.isOnline()
-                                            && p.getScene() == scene
-                                            && p.getSceneLoadState()
-                                                    == Player.SceneLoadState.LOADED);
+                    .allMatch(p ->
+                            p.isOnline()
+                                    && p.getScene() == scene
+                                    && p.getSceneLoadState() == Player.SceneLoadState.LOADED);
         }
 
         synchronized void defeated(WorldChallenge c, EntityMonster monster) {
@@ -438,7 +440,8 @@ public final class LeyLineChallengeCombat {
                         && !scene.getDungeonManager().isFinishedSuccessfully()) {
                     scene.getDungeonManager().finishDungeon();
                 }
-                Grasscutter.getLogger().info("Stygian three rounds complete uid={}", owner.getUid());
+                Grasscutter.getLogger()
+                        .info("Stygian three rounds complete uid={}", owner.getUid());
             } else {
                 // Finish this round's HUD without settling the whole dungeon yet.
                 c.finishSuccessQuiet();
@@ -466,8 +469,7 @@ public final class LeyLineChallengeCombat {
         void tick() {
             synchronized (this) {
                 if (RUNS.get(scene) != this) return;
-                if (scene.getPlayers().isEmpty()
-                        || rounds.phase() == StygianRounds.Phase.EXITED) {
+                if (scene.getPlayers().isEmpty() || rounds.phase() == StygianRounds.Phase.EXITED) {
                     cancel();
                     return;
                 }
@@ -579,7 +581,8 @@ public final class LeyLineChallengeCombat {
                 run.scene.getDungeonManager().unsetTrialTeam(member);
             }
             member.getTeamManager().cleanTemporaryTeam();
-            int previous = member.getPrevSceneForDungeon() > 0 ? member.getPrevSceneForDungeon() : 3;
+            int previous =
+                    member.getPrevSceneForDungeon() > 0 ? member.getPrevSceneForDungeon() : 3;
             Position position = member.getPrevPosForDungeon();
             if (position == null) position = new Position(GameConstants.START_POSITION);
             boolean moved =

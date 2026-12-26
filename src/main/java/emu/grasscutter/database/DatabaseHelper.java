@@ -683,9 +683,9 @@ public final class DatabaseHelper {
     /**
      * Commits the account before the caller hands out anything derived from it.
      *
-     * <p>Credentials (tokens and session keys) are generated in memory and then used to authenticate
-     * the very next request, so the queued form can hand the client a value that is not in the
-     * database yet.
+     * <p>Credentials (tokens and session keys) are generated in memory and then used to
+     * authenticate the very next request, so the queued form can hand the client a value that is
+     * not in the database yet.
      */
     public static void saveAccountSync(Account account) {
         runSynchronousDatabaseWrite(() -> DatabaseManager.getAccountDatastore().save(account));

@@ -1,11 +1,13 @@
-import java.security.MessageDigest
 import groovy.json.JsonSlurper
+import org.gradle.api.tasks.wrapper.Wrapper
 
 /*
  * `gradlew upgrade` refreshes the build tooling in one pass:
  *
- *   1. The Gradle wrapper, to the newest stable release (what
- *      `gradlew wrapper --gradle-version=latest` would write), pinned by SHA-256.
+ *   1. The Gradle wrapper, to the newest stable release through Gradle's built-in
+ *      wrapper task (`gradlew :wrapper --gradle-version latest`). Run the task a
+ *      second time after the new Gradle is in use to refresh gradlew and the
+ *      wrapper JAR, as the official instructions note.
  *   2. Every `id '<plugin>' version '<v>'` in this build's Gradle scripts, to the
  *      newest stable release published on the Gradle Plugin Portal.
  *   3. Every `group:artifact:version` dependency, to the newest stable release on
@@ -29,16 +31,17 @@ import groovy.json.JsonSlurper
  * version is not a published release: repair to the stable release is mandatory.
  */
 
-def httpGetBytes = { String url, asJson = false ->
+def offline = gradle.startParameter.offline
+
+def httpGetBytes = { String url ->
+    if (offline) {
+        return null
+    }
     try {
         def connection = new URL(url).openConnection()
         connection.connectTimeout = 15000
         connection.readTimeout = 30000
         connection.setRequestProperty('User-Agent', 'astaps-upgrade')
-        if (asJson) {
-            // GitHub's contents API serves the raw file body only for this media type.
-            connection.setRequestProperty('Accept', 'application/vnd.github.raw')
-        }
         if (connection.responseCode != 200) {
             return null
         }
@@ -88,18 +91,6 @@ def newest = { List<String> versions ->
     }
 }
 
-def digestOf = { File target ->
-    def digest = MessageDigest.getInstance('SHA-256')
-    target.withInputStream { stream ->
-        def buffer = new byte[64 * 1024]
-        int read
-        while ((read = stream.read(buffer)) != -1) {
-            digest.update(buffer, 0, read)
-        }
-    }
-    return digest.digest().encodeHex().toString()
-}
-
 def applied = '\u001b[32mapplied\u001b[0m'
 def downgraded = '\u001b[33mdowngraded\u001b[0m'
 def unchanged = '\u001b[90msame\u001b[0m'
@@ -126,6 +117,34 @@ def rewriteAll = { Collection<File> files, java.util.regex.Pattern pattern, Clos
     return changed
 }
 
+tasks.named('wrapper') {
+    gradleVersion = 'latest'
+    distributionType = Wrapper.DistributionType.BIN
+
+    doFirst {
+        // The wrapper task does not fetch checksums itself. Defer the same feed
+        // lookup that resolves 'latest' until wrapper execution, never task discovery.
+        if (offline) {
+            throw new GradleException('Cannot query the latest Gradle release while --offline is enabled.')
+        }
+        def releaseBytes = httpGetBytes('https://services.gradle.org/versions/current')
+        if (releaseBytes == null) {
+            throw new GradleException('Cannot query the latest Gradle release from services.gradle.org.')
+        }
+        try {
+            def release = new JsonSlurper().parseText(new String(releaseBytes, 'UTF-8'))
+            if (release?.checksum == null) {
+                throw new GradleException('The latest Gradle release response did not contain a checksum.')
+            }
+            distributionSha256Sum = release.checksum
+        } catch (GradleException ignored) {
+            throw ignored
+        } catch (Exception exception) {
+            throw new GradleException('Cannot parse the latest Gradle release response.', exception)
+        }
+    }
+}
+
 tasks.register('upgrade') {
     group = 'build setup'
     description = 'Upgrade the Gradle wrapper, Gradle plugins and dependencies to their latest releases.'
@@ -135,11 +154,15 @@ tasks.register('upgrade') {
     outputs.upToDateWhen { false }
 
     // Resolved now: the configuration cache forbids reading `project` at execution time.
+    def runningVersion = gradle.gradleVersion
     def only = project.hasProperty('only')
             ? project.property('only').toString().split(',')*.trim()
             : null
     def skipped = ['wrapper', 'plugins', 'dependencies'].findAll { project.hasProperty("skip${it.capitalize()}") }
     def wanted = { String stage -> (only == null || only.contains(stage)) && !skipped.contains(stage) }
+    if (wanted('wrapper')) {
+        dependsOn tasks.named('wrapper')
+    }
     def allowMajor = project.hasProperty('allowMajor')
             ? project.property('allowMajor').toString().split(',')*.trim().toSet()
             : [] as Set
@@ -175,76 +198,11 @@ tasks.register('upgrade') {
             log.lifecycle('Gradle wrapper')
 
             def propertiesFile = new File(root, 'gradle/wrapper/gradle-wrapper.properties')
-            def currentText = propertiesFile.getText('UTF-8')
-            def currentVersion = (currentText =~ /(?m)^distributionUrl=.*\/gradle-([0-9][^\/]*)-bin\.zip$/)
+            def configured = (propertiesFile.getText('UTF-8') =~
+                    /(?m)^distributionUrl=.*\/gradle-([^\/]+)-bin\.zip$/)
                     .with { it.find() ? it.group(1) : null }
-
-            def releaseText = httpGet('https://services.gradle.org/versions/current')
-            def release = releaseText == null ? null : new JsonSlurper().parseText(releaseText)
-            if (release == null || !release.final) {
-                report(log, 'gradle', currentVersion, '?', unavailable)
-            } else if (currentVersion != null && compareVersions(currentVersion, release.version) >= 0) {
-                report(log, 'gradle', currentVersion, release.version, unchanged)
-            } else {
-                def updated = """distributionBase=GRADLE_USER_HOME
-distributionPath=wrapper/dists
-distributionUrl=https\\://services.gradle.org/distributions/gradle-${release.version}-bin.zip
-distributionSha256Sum=${release.checksum}
-networkTimeout=10000
-validateDistributionUrl=true
-zipStoreBase=GRADLE_USER_HOME
-zipStorePath=wrapper/dists
-org.gradle.kotlin.dsl.provider.kotlin-version=${release.wrapperKotlinVersion ?: '2.4.10'}
-"""
-                if (updated != currentText) {
-                    propertiesFile.setText(updated, 'UTF-8')
-                }
-
-                // Refresh the scripts and wrapper JAR in place. Shelling out to
-                // `gradlew wrapper` here would wait on a daemon busy with this build,
-                // so the files come from the release tag instead.
-                def tag = "v${release.version}"
-                def fetched = { String path ->
-                    def urls = [
-                            "https://raw.githubusercontent.com/gradle/gradle/${tag}/${path}",
-                            "https://api.github.com/repos/gradle/gradle/contents/${path}?ref=${tag}",
-                    ]
-                    // findResult stops at the first hit; `return` inside each() would
-                    // only leave that iteration and the closure would fall through to null.
-                    def bytes = urls.findResult { url -> httpGetBytes(url, url.contains('api.github.com')) }
-                    // Only the shell script is text. Decoding the JAR the same way replaces
-                    // every non-UTF-8 byte with U+FFFD and leaves an unreadable archive that
-                    // gradlew then rejects as "Invalid or corrupt jarfile".
-                    if (bytes != null && path == 'gradlew') {
-                        // The shell script must stay LF even where core.autocrlf is on.
-                        return new String(bytes, 'UTF-8').replace('\r\n', '\n').getBytes('UTF-8')
-                    }
-                    return bytes
-                }
-
-                ['gradlew', 'gradlew.bat', 'gradle/wrapper/gradle-wrapper.jar'].each { path ->
-                    def bytes = fetched(path)
-                    if (bytes == null) {
-                        log.warn("  could not fetch ${path}; it still belongs to Gradle ${currentVersion}")
-                        return
-                    }
-                    new File(root, path).bytes = bytes
-                }
-                new File(root, 'gradlew').setExecutable(true)
-
-                def expectedJar = httpGet("https://services.gradle.org/distributions/" +
-                        "gradle-${release.version}-wrapper.jar.sha256")
-                def jar = new File(root, 'gradle/wrapper/gradle-wrapper.jar')
-                if (expectedJar != null && digestOf(jar) != expectedJar.trim()) {
-                    // A mismatch means the wrapper is unrunnable; leaving it in place turns
-                    // the next gradlew call into "Invalid or corrupt jarfile".
-                    throw new GradleException(
-                            "gradle-wrapper.jar does not match the published ${release.version} checksum; " +
-                                    'restore it with `git checkout -- gradle/wrapper/gradle-wrapper.jar`')
-                }
-
-                report(log, 'gradle', currentVersion, release.version, applied)
-            }
+            report(log, 'gradle', runningVersion, configured ?: '?',
+                    runningVersion == configured ? unchanged : applied)
         }
 
         // ------------------------------------------------------------- 2. plugins

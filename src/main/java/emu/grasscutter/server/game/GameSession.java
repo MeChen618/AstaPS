@@ -292,7 +292,8 @@ public class GameSession implements GameSessionManager.KcpChannel {
                 int opcode = packet.readUnsignedShort();
                 int headerLength = packet.readUnsignedShort();
                 int payloadLength = packet.readInt();
-                if (payloadLength < 0 || payloadLength > packet.readableBytes() - headerLength - 2) {
+                if (payloadLength < 0
+                        || payloadLength > packet.readableBytes() - headerLength - 2) {
                     return;
                 }
                 byte[] header = new byte[headerLength];

@@ -512,8 +512,8 @@ public class ConfigContainer {
          * fight, and the choice of Traveler - instead of silently making one Lumine.
          *
          * <p>Enabled by default for accounts without avatars. Existing accounts keep their chosen
-         * Traveler. Zero CmdId overrides use the current protocol IDs; setting enabled to
-         * false retains automatic Traveler creation.
+         * Traveler. Zero CmdId overrides use the current protocol IDs; setting enabled to false
+         * retains automatic Traveler creation.
          */
         public static class NewAccountIntro {
             public boolean enabled = true;

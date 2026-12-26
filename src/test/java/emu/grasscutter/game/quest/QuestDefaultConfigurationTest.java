@@ -50,9 +50,7 @@ final class QuestDefaultConfigurationTest {
         for (String name : new String[] {"questing", "questOptions"}) {
             var config =
                     JsonUtils.decode(
-                            "{server:{game:{gameOptions:{"
-                                    + name
-                                    + ":{enabled:false}}}}}",
+                            "{server:{game:{gameOptions:{" + name + ":{enabled:false}}}}}",
                             ConfigContainer.class);
             assertFalse(config.server.game.gameOptions.questing.enabled);
             assertFalse(config.server.game.gameOptions.questing.triggerAllOnLogin);

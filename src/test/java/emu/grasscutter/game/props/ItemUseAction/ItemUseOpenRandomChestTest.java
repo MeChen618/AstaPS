@@ -65,19 +65,22 @@ class ItemUseOpenRandomChestTest {
             assertEquals("107009:1,118002:1", table.get("23001000").getAsString());
             assertEquals("107009:1,118004:1", table.get("23001001").getAsString());
             assertEquals("107009:1,118006:1", table.get("23001002").getAsString());
-            assertEquals("201:1000,140009:1,210099:1,373314:1", table.get("23010108").getAsString());
+            assertEquals(
+                    "201:1000,140009:1,210099:1,373314:1", table.get("23010108").getAsString());
         }
     }
 
     @Test
     void missingGliderStopsTheWholeBundleBeforeDelivery() {
         var items = GameData.getItemDataMap();
-        var card = new Gson().fromJson(
-                """
-                {"id":140009,"itemType":"ITEM_MATERIAL","materialType":"MATERIAL_FLYCLOAK",
-                 "useOnGain":true,"itemUse":[{"useOp":"ITEM_USE_GAIN_FLYCLOAK","useParam":["140009"]}]}
-                """,
-                ItemData.class);
+        var card =
+                new Gson()
+                        .fromJson(
+                                """
+                                {"id":140009,"itemType":"ITEM_MATERIAL","materialType":"MATERIAL_FLYCLOAK",
+                                 "useOnGain":true,"itemUse":[{"useOp":"ITEM_USE_GAIN_FLYCLOAK","useParam":["140009"]}]}
+                                """,
+                                ItemData.class);
         card.onLoad();
         var previousCard = items.put(140009, card);
         var previousGlider = GameData.getAvatarFlycloakDataMap().remove(140009);
@@ -92,7 +95,8 @@ class ItemUseOpenRandomChestTest {
         } finally {
             if (previousCard == null) items.remove(140009);
             else items.put(140009, previousCard);
-            if (previousGlider != null) GameData.getAvatarFlycloakDataMap().put(140009, previousGlider);
+            if (previousGlider != null)
+                GameData.getAvatarFlycloakDataMap().put(140009, previousGlider);
         }
     }
 

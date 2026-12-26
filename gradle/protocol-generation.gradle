@@ -116,24 +116,22 @@ allprojects { currentProject ->
         sourceSets.main.runtimeClasspath += protocolSources.output
         sourceSets.test.compileClasspath += protocolSources.output
         sourceSets.test.runtimeClasspath += protocolSources.output
+        protocolSources.compileClasspath += protocolTools.output
 
         currentProject.tasks.named(protocolSources.compileJavaTaskName, JavaCompile) {
             // Only matters when both run in one build: compile what generation just wrote.
             mustRunAfter 'generateProtocolJava'
             options.encoding = 'UTF-8'
             options.release.set(21)
-            // Generated accessors do not need local-variable or line-number debug tables.
-            // Keep the complete protocol API while reducing the executable JAR size.
-            options.debug = false
             options.fork = true
-            options.forkOptions.memoryMaximumSize =
-                    currentProject.providers.gradleProperty('compilerHeap').orElse('6g').get()
+            options.forkOptions.memoryMaximumSize = '6g'
             options.compilerArgs.addAll(['-Xlint:all', '-Werror'])
         }
 
         // Keep generated classes and sources in the same public artifacts as before.
         currentProject.tasks.named('jar') {
             from(protocolSources.output)
+            from(protocolTools.output)
         }
         currentProject.tasks.named('sourcesJar') {
             from(protocolSources.allSource)

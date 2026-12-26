@@ -59,7 +59,6 @@ public final class DomainStatueClaimHelper {
     }
 
     public static void logInteract(int uid, GadgetInteractReq req, ClaimMode mode) {
-        Grasscutter.getLogger()
-                .debug("StatueClaim uid={} mode={} request={}", uid, mode, req);
+        Grasscutter.getLogger().debug("StatueClaim uid={} mode={} request={}", uid, mode, req);
     }
 }

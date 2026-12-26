@@ -36,14 +36,12 @@ import emu.grasscutter.game.world.Scene;
 import emu.grasscutter.game.world.World;
 import emu.grasscutter.server.packet.send.PacketAvatarPropNotify;
 import emu.grasscutter.server.packet.send.PacketSceneEntityAppearNotify;
-
-import picocli.CommandLine;
-import picocli.CommandLine.Option;
-import picocli.CommandLine.Parameters;
-
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Locale;
+import picocli.CommandLine;
+import picocli.CommandLine.Option;
+import picocli.CommandLine.Parameters;
 
 @Command(
         label = "give",
@@ -510,7 +508,9 @@ public final class GiveCommand implements CommandHandler {
 
     private static long addItemsChunked(Player player, List<GameItem> items) {
         long rejected = 0;
-        var reasons = new java.util.EnumMap<InventoryAddResult.Status, Long>(InventoryAddResult.Status.class);
+        var reasons =
+                new java.util.EnumMap<InventoryAddResult.Status, Long>(
+                        InventoryAddResult.Status.class);
         var examples = new java.util.LinkedHashSet<Integer>();
         for (int i = 0; i < items.size(); i += 100) {
             var result =
@@ -529,9 +529,13 @@ public final class GiveCommand implements CommandHandler {
             }
         }
         if (rejected > 0) {
-            Grasscutter.getLogger().warn(
-                    "Bulk grant uid={} rejected={} reasons={} exampleItemIds={}",
-                    player.getUid(), rejected, reasons, examples);
+            Grasscutter.getLogger()
+                    .warn(
+                            "Bulk grant uid={} rejected={} reasons={} exampleItemIds={}",
+                            player.getUid(),
+                            rejected,
+                            reasons,
+                            examples);
         }
         return rejected;
     }
@@ -572,8 +576,16 @@ public final class GiveCommand implements CommandHandler {
         var beyond = BeyondItemCatalog.data();
         var separate = new java.util.HashSet<>(beyond.ordinaryMaterials());
         separate.addAll(beyond.currencies());
-        long rejected = addItemsChunked(player, allInventoryItems(
-                player, param.amount, param.lvl, param.lvlGiven, param.refinement, separate));
+        long rejected =
+                addItemsChunked(
+                        player,
+                        allInventoryItems(
+                                player,
+                                param.amount,
+                                param.lvl,
+                                param.lvlGiven,
+                                param.refinement,
+                                separate));
         if (!beyond.items().isEmpty()) {
             rejected += BeyondInventorySystem.grantAll(player, param.amount).rejected();
         }
@@ -582,11 +594,16 @@ public final class GiveCommand implements CommandHandler {
 
     /** Enumerate resource definitions instead of legacy ID ranges and blacklists. */
     static List<GameItem> allInventoryItems(
-            Player player, int amount, int level, boolean levelGiven, int refinement,
+            Player player,
+            int amount,
+            int level,
+            boolean levelGiven,
+            int refinement,
             java.util.Set<Integer> separatelyGranted) {
         var items = new ArrayList<GameItem>();
         for (var data : new java.util.TreeMap<>(GameData.getItemDataMap()).values()) {
-            if (data.getId() <= 0 || data.getItemType() == null
+            if (data.getId() <= 0
+                    || data.getItemType() == null
                     || separatelyGranted.contains(data.getId())) continue;
             var type = data.getItemType();
             if (type == ItemType.ITEM_NONE || type == ItemType.ITEM_DISPLAY) continue;
@@ -597,7 +614,8 @@ public final class GiveCommand implements CommandHandler {
                     && data.getItemUseActions().stream()
                             .filter(action -> action instanceof ItemUseGainAvatar)
                             .map(action -> (ItemUseGainAvatar) action)
-                            .anyMatch(action -> player.getAvatars().hasAvatar(action.getI()))) continue;
+                            .anyMatch(action -> player.getAvatars().hasAvatar(action.getI())))
+                continue;
 
             if (type == ItemType.ITEM_TPS_WEAPON) {
                 if (TpsWeaponSystem.findOwnedWeapon(player, data.getId()) == null) {
@@ -607,8 +625,10 @@ public final class GiveCommand implements CommandHandler {
             }
             if (type == ItemType.ITEM_WEAPON || type == ItemType.ITEM_RELIQUARY) {
                 // Retain the bulk weapon rule: at most five separate copies of each equipment.
-                int itemLevel = type == ItemType.ITEM_RELIQUARY
-                        ? (levelGiven ? Math.min(20, level) + 1 : 1) : level;
+                int itemLevel =
+                        type == ItemType.ITEM_RELIQUARY
+                                ? (levelGiven ? Math.min(20, level) + 1 : 1)
+                                : level;
                 if (type == ItemType.ITEM_RELIQUARY && data.getMaxLevel() > 0) {
                     itemLevel = Math.min(itemLevel, data.getMaxLevel());
                 }

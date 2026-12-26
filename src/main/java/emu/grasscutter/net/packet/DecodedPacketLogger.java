@@ -68,8 +68,9 @@ public final class DecodedPacketLogger {
                 // Preserve the wire bytes if this payload cannot be decoded as its named message.
             }
         } else {
-            var descriptor = ProtoFieldNumberOverrides.findMessageDescriptor(
-                    PacketOpcodesUtils.getOpcodeName(opcode));
+            var descriptor =
+                    ProtoFieldNumberOverrides.findMessageDescriptor(
+                            PacketOpcodesUtils.getOpcodeName(opcode));
             if (descriptor != null) {
                 try {
                     formatted = DynamicMessage.parseFrom(descriptor, decodedPayload).toString();

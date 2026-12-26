@@ -337,8 +337,11 @@ public class GameMainQuest {
             }
             selected = next;
         }
-        return selected == null || (commit ? updateRewardIndex(String.valueOf(selected))
-                : ((!isFinished && state != ParentQuestState.PARENT_QUEST_STATE_FINISHED) || selected == rewardIndex));
+        return selected == null
+                || (commit
+                        ? updateRewardIndex(String.valueOf(selected))
+                        : ((!isFinished && state != ParentQuestState.PARENT_QUEST_STATE_FINISHED)
+                                || selected == rewardIndex));
     }
 
     public synchronized boolean tryGrantCompletionReward() {
@@ -876,7 +879,8 @@ public class GameMainQuest {
 
         if (withChildQuests) {
             for (var quest : this.getChildQuests().values()) {
-                if (quest.getState() != QuestState.QUEST_STATE_UNSTARTED && !quest.isRetiredWithParent()) {
+                if (quest.getState() != QuestState.QUEST_STATE_UNSTARTED
+                        && !quest.isRetiredWithParent()) {
                     var childQuest =
                             ChildQuest.newBuilder()
                                     .setQuestId(quest.getSubQuestId())

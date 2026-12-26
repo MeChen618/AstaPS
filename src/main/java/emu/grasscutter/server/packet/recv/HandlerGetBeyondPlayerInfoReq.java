@@ -2,9 +2,9 @@ package emu.grasscutter.server.packet.recv;
 
 import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.GetBeyondPlayerInfoReq._GetBeyondPlayerInfoReq;
-import emu.grasscutter.server.packet.send.PacketGetBeyondPlayerInfoRsp;
 import emu.grasscutter.net.proto.PacketHeadOuterClass.PacketHead;
 import emu.grasscutter.server.game.GameSession;
+import emu.grasscutter.server.packet.send.PacketGetBeyondPlayerInfoRsp;
 
 @Opcodes(PacketOpcodes._GetBeyondPlayerInfoReq)
 public final class HandlerGetBeyondPlayerInfoReq extends PacketHandler {

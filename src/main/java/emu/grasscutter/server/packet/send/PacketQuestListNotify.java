@@ -21,7 +21,8 @@ public class PacketQuestListNotify extends BasePacket {
         player.getQuestManager()
                 .forEachQuest(quest -> {
                     var state = quest.getState();
-                    if (state == QuestState.QUEST_STATE_UNSTARTED || quest.isRetiredWithParent()) return;
+                    if (state == QuestState.QUEST_STATE_UNSTARTED || quest.isRetiredWithParent())
+                        return;
                     // Statue activation (main quest 303) must remain visible even with questing
                     // off.
                     if (!questingEnabled

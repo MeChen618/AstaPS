@@ -163,10 +163,9 @@ public final class StygianMatchmaking {
                         }
                     } else if (r.stage == StygianMatchQueue.Stage.LOADING
                             && r.members.stream()
-                                    .allMatch(
-                                            uid ->
-                                                    server.getPlayerByUid(uid).getSceneLoadState()
-                                                            == SceneLoadState.LOADED)) {
+                                    .allMatch(uid ->
+                                            server.getPlayerByUid(uid).getSceneLoadState()
+                                                    == SceneLoadState.LOADED)) {
                         enterMatched(r);
                     }
                 } catch (Exception error) {

@@ -55,8 +55,10 @@ final class Protocol73RegistryTest {
             // Keep the complete CmdId/name registry for diagnostics, including packets
             // the server does not implement. Only retained schemas have generated classes.
             if (!expected.containsKey(name)) continue;
-            assertTrue(MessageLite.class.isAssignableFrom(
-                    PacketOpcodesUtils.loadProtocolClass(name, true)), name);
+            assertTrue(
+                    MessageLite.class.isAssignableFrom(
+                            PacketOpcodesUtils.loadProtocolClass(name, true)),
+                    name);
             bound.put(name, id);
         }
         assertEquals(expected, bound);
@@ -68,7 +70,8 @@ final class Protocol73RegistryTest {
         for (var type : Grasscutter.reflector.getSubTypesOf(PacketHandler.class)) {
             var route = type.getAnnotation(Opcodes.class);
             if (route == null || route.disabled() || route.value() <= 0) continue;
-            assertNotEquals("UNKNOWN", PacketOpcodesUtils.getOpcodeName(route.value()), type.getName());
+            assertNotEquals(
+                    "UNKNOWN", PacketOpcodesUtils.getOpcodeName(route.value()), type.getName());
             assertNull(handlers.put(route.value(), type), type.getName());
         }
         assertTrue(handlers.containsKey(PacketOpcodes.PlayerLoginReq));
