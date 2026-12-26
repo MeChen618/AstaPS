@@ -862,7 +862,10 @@ public class GameMainQuest {
 
     private void clearTrialAvatars() {
         var team = this.getOwner().getTeamManager();
-        if (team != null) team.removeQuestTrialAvatars(this.parentQuestId);
+        if (team != null) {
+            team.removeQuestTrialAvatars(this.parentQuestId);
+            team.unlockAvatarTeamForQuest(this.parentQuestId);
+        }
     }
 
     public ParentQuest toProto(boolean withChildQuests) {

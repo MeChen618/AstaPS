@@ -2117,6 +2117,9 @@ public class Player implements PlayerHook, FieldFetch {
         session.send(new PacketPlayerLevelRewardUpdateNotify(rewardedLevels));
 
         this.hasSentLoginPackets = true;
+        if (this.teamManager != null) {
+            this.teamManager.flushPendingQuestTeamLocksAfterLogin();
+        }
 
         session.setState(SessionState.ACTIVE);
 
