@@ -206,11 +206,13 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
         if (value != previousValue) {
             this.player.getOpenStates().put(openState, value);
 
-            this.player
-                    .getQuestManager()
-                    .queueEvent(QuestCond.QUEST_COND_OPEN_STATE_EQUAL, openState, value);
+            if (this.player.getQuestManager() != null) {
+                this.player
+                        .getQuestManager()
+                        .queueEvent(QuestCond.QUEST_COND_OPEN_STATE_EQUAL, openState, value);
+            }
 
-            if (sendNotify) {
+            if (sendNotify && player.getSession() != null) {
                 player.getSession().send(new PacketOpenStateChangeNotify(openState, value));
             }
             if (openState == 53 && sendNotify) notifyBlossom(3);
@@ -225,14 +227,33 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
      * Condition checking for setting open states.
      **********/
     private boolean isQuestFinished(int questId) {
+        if (this.player.getQuestManager() == null) return false;
         var quest = this.player.getQuestManager().getQuestById(questId);
         return quest != null && quest.getState() == QuestState.QUEST_STATE_FINISHED;
     }
 
+    private boolean isParentQuestForcedFinished(int mainQuestId) {
+        var forced = this.player.getForcedFinishedQuests();
+        return forced != null && forced.contains(mainQuestId);
+    }
+
+    private boolean isSubQuestForcedFinished(int questId) {
+        var forced = this.player.getForcedFinishedQuests();
+        if (forced == null || forced.isEmpty()) return false;
+        var data = GameData.getQuestDataMap().get(questId);
+        if (data != null) {
+            return forced.contains(data.getMainId());
+        }
+        return questId >= 100 && forced.contains(questId / 100);
+    }
+
     private boolean isOpenStateQuestFinished(int questId) {
-        if (this.isQuestFinished(questId)) return true;
+        if (this.isQuestFinished(questId) || this.isSubQuestForcedFinished(questId)) return true;
         int sibling = HIDDEN_QUEST_SIBLINGS.getOrDefault(questId, 0);
-        if (sibling != 0 && this.isQuestFinished(sibling)) return true;
+        if (sibling != 0
+                && (this.isQuestFinished(sibling) || this.isSubQuestForcedFinished(sibling))) {
+            return true;
+        }
         if (questId != 35001 || !this.isQuestFinished(30904)) return false;
 
         // 隐藏任务可能没接到，但解锁所需的丽莎对话已存档。
@@ -260,8 +281,14 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
                 case OPEN_STATE_COND_PARENT_QUEST -> {
                     // check main quest id for quest finished met requirements
                     // TODO not sure if its having or finished quest
+                    if (this.isParentQuestForcedFinished(condition.getParam())) {
+                        break;
+                    }
+                    var questManager = this.player.getQuestManager();
                     var mainQuest =
-                            this.player.getQuestManager().getMainQuestById(condition.getParam());
+                            questManager == null
+                                    ? null
+                                    : questManager.getMainQuestById(condition.getParam());
                     if (mainQuest == null
                             || mainQuest.getState()
                                     != ParentQuestState.PARENT_QUEST_STATE_FINISHED) {
