@@ -7,7 +7,7 @@
 > 这是一个研究与保存性质的项目，与 HoYoverse / miHoYo 没有任何从属、背书或关联，亦不作商业用途。
 
 > [!TIP]
-> **Windows 一键启动器**：**[AstaLauncher](https://github.com/MeChen618/AstaLauncher)**（`https://github.com/MeChen618/AstaLauncher`）—— 支持一键拉取 AstaPS 服务端，自动配置便携版 Java 21、MongoDB 与 7.3.0 资源包，并内置**国服（CN）与国际服（OS）7.3.0** 补丁及退出自动无损还原。
+> **Windows 一键启动器**：**[AstaLauncher](https://github.com/MeChen618/AstaLauncher)**（`https://github.com/MeChen618/AstaLauncher`）—— 支持一键拉取 AstaPS 服务端，自动配置便携版 Java 21、MongoDB 7.0 LTS 与 7.3.0 资源包，并内置**国服（CN）与国际服（OS）7.3.0** 补丁及退出自动无损还原。
 
 > [!WARNING]
 > 7.3.0 适配仍在测试中。[协议更新说明](docs/protocol-generation-7.3.md)列出了覆盖范围、待确认的映射和重新生成 Java 源码的方法。
@@ -17,7 +17,7 @@
 | 项目 | 说明 |
 | --- | --- |
 | Java | 编译需要 **JDK 21**，运行需要 **Java 21**（使用了虚拟线程等 Java 21 API）。 |
-| MongoDB | Community Server，必须在启动服务端前运行。 |
+| MongoDB | 推荐使用 **MongoDB 7.0.x（LTS）** Community Server（与 `docker-compose.yaml` 的 `mongo:7.0` 一致并兼容 Windows 10/11；MongoDB 8.x+ 已停止支持 Windows 10），必须在启动服务端前运行。 |
 | 游戏客户端 | 原神 **国际服 OS 7.3.0**（`GenshinImpact.exe`，配合本仓库自带补丁 [patch/Astrolabe.dll](patch/Astrolabe.dll)）或 **国服 CN 7.3.0**（`YuanShen.exe`，服务端已原生适配国服接口；国服与国际服双版本补丁均内置于 [AstaLauncher](https://github.com/MeChen618/AstaLauncher)）。 |
 | 资源文件 | 将 [AstaPS-Resource](https://github.com/MeChen618/AstaPS-Resource/tree/228a5c3f22bf61702f419a5665508c7d24fae92d) 解压到 `resources/` 目录（在 7.2 基础上更新了 7.3 运行时数据）。 |
 

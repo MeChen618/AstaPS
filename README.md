@@ -7,7 +7,7 @@ A private server for Genshin Impact **7.3.0** (OS & CN clients), built on Grassc
 > This is a research and preservation project. It is not affiliated with, endorsed by, or connected to HoYoverse / miHoYo in any way, and it is not for commercial use.
 
 > [!TIP]
-> **One-Click Windows Launcher**: **[AstaLauncher](https://github.com/MeChen618/AstaLauncher)** (`https://github.com/MeChen618/AstaLauncher`) — automatically fetches AstaPS releases, sets up portable Java 21, MongoDB, and 7.3.0 resources, and includes built-in **CN & OS 7.3.0** client patches with automatic backup and restore.
+> **One-Click Windows Launcher**: **[AstaLauncher](https://github.com/MeChen618/AstaLauncher)** (`https://github.com/MeChen618/AstaLauncher`) — automatically fetches AstaPS releases, sets up portable Java 21, MongoDB 7.0 LTS, and 7.3.0 resources, and includes built-in **CN & OS 7.3.0** client patches with automatic backup and restore.
 
 > [!WARNING]
 > 7.3.0 support is currently in testing. See the [protocol import notes](docs/protocol-generation-7.3.md) for coverage, unverified mappings, and how to regenerate the Java sources.
@@ -17,7 +17,7 @@ A private server for Genshin Impact **7.3.0** (OS & CN clients), built on Grassc
 | Component   | Details |
 | ----------- | ------- |
 | Java        | **JDK 21** to build and **Java 21** to run (uses Java 21 APIs such as virtual threads). |
-| MongoDB     | Community Server, running before the server starts. |
+| MongoDB     | **MongoDB 7.0.x (LTS)** Community Server recommended (matches `docker-compose.yaml` `mongo:7.0` and maintains Windows 10/11 compatibility; MongoDB 8.x+ drops Windows 10 support). Must be running before the server starts. |
 | Game client | Genshin Impact **OS 7.3.0** (`GenshinImpact.exe`, with the bundled [patch/Astrolabe.dll](patch/Astrolabe.dll)) or **CN 7.3.0** (`YuanShen.exe`; CN endpoints are supported natively, and both CN/OS patches are bundled in [AstaLauncher](https://github.com/MeChen618/AstaLauncher)). |
 | Resources   | Extract [AstaPS-Resource](https://github.com/MeChen618/AstaPS-Resource/tree/228a5c3f22bf61702f419a5665508c7d24fae92d) into `resources/` (7.3 runtime update on the 7.2 baseline). |
 
