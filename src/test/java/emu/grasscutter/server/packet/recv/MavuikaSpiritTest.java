@@ -31,6 +31,7 @@ import emu.grasscutter.server.event.entity.EntityDamageEvent;
 import emu.grasscutter.utils.JsonUtils;
 import it.unimi.dsi.fastutil.ints.Int2FloatOpenHashMap;
 import java.util.ArrayDeque;
+import java.util.Collections;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
@@ -175,7 +176,33 @@ class MavuikaSpiritTest {
         assertEquals(1.5f, spirit());
     }
 
+    @Test
+    void missingAbilityStillUsesTheAnimationTag() throws Exception {
+        set(mavuika, GameEntity.class, "instancedAbilities", Collections.singletonList(null));
+        projectile(1, 42, "ATK01");
+        assertEquals(1.5f, spirit());
+    }
+
+    @Test
+    void explicitSkillTagTakesPrecedenceOverAnimation() throws Exception {
+        var data = JsonUtils.decode("""
+                {"modifiers":{},"onAbilityStart":[
+                    {"$type":"TriggerAttackEvent","attackEvent":{"attackInfo":{"attackTag":"Elemental_Art"}}}
+                ]}
+                """, AbilityData.class);
+        data.initialize();
+        var ability = allocate(Ability.class);
+        set(ability, Ability.class, "data", data);
+        set(mavuika, GameEntity.class, "instancedAbilities", List.of(ability));
+        projectile(1, data.localIdToAction.keySet().iterator().next(), "ATK01");
+        assertEquals(0f, spirit());
+    }
+
     private void projectile(int instanceId, int localId) {
+        projectile(instanceId, localId, "");
+    }
+
+    private void projectile(int instanceId, int localId, String animation) {
         var id = AbilityIdentifier.newBuilder()
                 .setInstancedAbilityId(instanceId)
                 .setAbilityCasterId(scene.source.getId())
@@ -183,6 +210,7 @@ class MavuikaSpiritTest {
         player.getAttackResults().add(
                 AttackResult.newBuilder()
                         .setAbilityIdentifier(id)
+                        .setAnimEventId(animation)
                         .setDamage(10f)
                         .setAttackerId(scene.source.getId())
                         .setDefenseId(monster.getId())

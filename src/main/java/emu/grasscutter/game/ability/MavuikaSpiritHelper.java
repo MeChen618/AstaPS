@@ -102,22 +102,25 @@ public final class MavuikaSpiritHelper {
     }
 
     // Projectile hits can carry a TriggerAttackEvent action instead of an animation name.
-    private static AttackEvent attackEvent(GameEntity source, EntityAvatar attacker, AttackResult hit) {
+    private static AttackEvent abilityEvent(
+            GameEntity source, EntityAvatar attacker, AttackResult hit) {
         var id = hit.getAbilityIdentifier();
         int instance = id.getInstancedAbilityId();
-        if (instance > 0 && id.getLocalId() != 0) {
-            GameEntity caster = id.getAbilityCasterId() == attacker.getId() ? attacker : source;
-            if (id.getAbilityCasterId() != 0 && id.getAbilityCasterId() != caster.getId()) return null;
-            var abilities = caster.getInstancedAbilities();
-            if (abilities == null || instance > abilities.size()) return null;
-            var ability = abilities.get(instance - 1);
-            if (ability == null || ability.getData() == null) return null;
-            var action = ability.getData().localIdToAction.get(id.getLocalId());
-            if (action != null && action.type == AbilityModifierAction.Type.TriggerAttackEvent) {
-                return action.attackEvent;
-            }
-        }
+        if (instance <= 0 || id.getLocalId() == 0) return null;
 
+        GameEntity caster = id.getAbilityCasterId() == attacker.getId() ? attacker : source;
+        if (id.getAbilityCasterId() != 0 && id.getAbilityCasterId() != caster.getId()) return null;
+        var abilities = caster.getInstancedAbilities();
+        if (abilities == null || instance > abilities.size()) return null;
+        var ability = abilities.get(instance - 1);
+        if (ability == null || ability.getData() == null) return null;
+        var action = ability.getData().localIdToAction.get(id.getLocalId());
+        return action != null && action.type == AbilityModifierAction.Type.TriggerAttackEvent
+                ? action.attackEvent
+                : null;
+    }
+
+    private static AttackEvent animationEvent(EntityAvatar attacker, AttackResult hit) {
         var avatar = attacker.getAvatar();
         if (hit.getAnimEventId().isEmpty() || avatar == null || avatar.getAvatarData() == null) {
             return null;
@@ -129,11 +132,15 @@ public final class MavuikaSpiritHelper {
         return combat.getAnimEvents().get(hit.getAnimEventId());
     }
 
+    private static String attackTag(AttackEvent event) {
+        return event == null || event.attackInfo() == null ? null : event.attackInfo().attackTag();
+    }
+
     // Avatar_Mavuika_SpecialEnergy_HitCheck accepts these six tags, including motorcycle hits.
     private static boolean isNormalAttack(GameEntity source, EntityAvatar attacker, AttackResult hit) {
-        var event = attackEvent(source, attacker, hit);
-        if (event == null || event.attackInfo() == null) return false;
-        String tag = event.attackInfo().attackTag();
+        // AbilityManager preserves empty slots. Fall back only when the action lacks a tag.
+        String tag = attackTag(abilityEvent(source, attacker, hit));
+        if (tag == null || tag.isEmpty()) tag = attackTag(animationEvent(attacker, hit));
         if (tag == null) return false;
         return switch (tag) {
             case "NormalAttack_01", "NormalAttack_02", "NormalAttack_03",
