@@ -113,11 +113,14 @@ public final class DomainStatueDropService {
         int costCount = dungeonData.getStatueCostCount();
         WeeklyBossClaimState.Quote weeklyQuote = null;
         int weeklyBossId = 0;
+        String flowerTag = null;
         if (weeklyBoss) {
-            int flowerCost = nativeBossFlowerCost(dm, groupId);
-            if (flowerCost > 0) {
+            var flower = nativeBossFlower(dm, groupId);
+            if (flower == null) return false;
+            flowerTag = flower.tag();
+            if (flower.cost() > 0) {
                 costId = 106;
-                costCount = flowerCost;
+                costCount = flower.cost();
             }
             if (!validWeeklyBossPayment(mode, costId, costCount)) {
                 Grasscutter.getLogger()
@@ -155,7 +158,7 @@ public final class DomainStatueDropService {
         int rollTimes = Math.max(1, rewardRollTimes);
         List<GameItem> rewards;
         try {
-            rewards = buildRewards(player, dm, dungeonData, preview, hasPreview, rollTimes);
+            rewards = buildRewards(player, dm, dungeonData, preview, hasPreview, rollTimes, flowerTag);
         } catch (RuntimeException e) {
             Grasscutter.getLogger()
                     .warn(
@@ -349,23 +352,23 @@ public final class DomainStatueDropService {
         return true;
     }
 
-    /**
-     * Weekly Boss DungeonExcel rows omit their resin cost. If the claiming native boss flower has a
-     * 30/60 cost, use exactly that field instead of the daily-Domain 20-resin fallback.
-     */
-    private static int nativeBossFlowerCost(DungeonManager dm, int groupId) {
-        if (groupId <= 0 || dm.getScene() == null) return 0;
-        int cost = 0;
+    record BossFlower(int cost, String tag) {}
+
+    /** Read cost and source together. Contradictory flowers in the same group cannot be charged. */
+    static BossFlower nativeBossFlower(DungeonManager dm, int groupId) {
+        BossFlower flower = null;
+        if (groupId <= 0 || dm.getScene() == null) return new BossFlower(0, null);
         for (var entity : dm.getScene().getEntities().values()) {
             if (!(entity instanceof emu.grasscutter.game.entity.EntityGadget gadget)
                     || gadget.getGroupId() != groupId) continue;
             var meta = gadget.getMetaGadget();
             if (meta == null || meta.boss_chest == null) continue;
-            int candidate = meta.boss_chest.resin;
-            if (cost != 0 && cost != candidate) return 0; // contradictory source
-            cost = candidate;
+            String tag = meta.drop_tag == null || meta.drop_tag.isBlank() ? null : meta.drop_tag;
+            var candidate = new BossFlower(meta.boss_chest.resin, tag);
+            if (flower != null && !flower.equals(candidate)) return null;
+            flower = candidate;
         }
-        return cost;
+        return flower == null ? new BossFlower(0, null) : flower;
     }
 
     static boolean validWeeklyBossPayment(ClaimMode mode, int costId, int count) {
@@ -408,13 +411,14 @@ public final class DomainStatueDropService {
             DungeonData dungeonData,
             RewardPreviewData preview,
             boolean hasPreview,
-            int rollTimes) {
+            int rollTimes,
+            String flowerTag) {
         int dungeonId = dungeonData.getId();
         int nativeRoot = dungeonData.getStatueDrop();
         if (dungeonData.getType() == DungeonType.DUNGEON_BOSS
                 && dungeonData.getSubType() == DungeonSubType.DUNGEON_SUB_BOSS
                 && nativeRoot <= 0) {
-            int weeklyRoot = resolveWeeklyBossRoot(player, dungeonData, preview);
+            int weeklyRoot = resolveWeeklyBossRoot(player, dungeonData, flowerTag);
             return weeklyRoot > 0 ? rollStatueDropTable(player, weeklyRoot, rollTimes) : null;
         }
         var proxy =
@@ -541,35 +545,21 @@ public final class DomainStatueDropService {
      * leave the claim uncharged.
      */
     private static int resolveWeeklyBossRoot(
-            Player player, DungeonData dungeonData, RewardPreviewData preview) {
-        if (preview == null) return 0;
-        var roots =
-                player.getServer()
-                        .getDropSystem()
-                        .weeklyBossRewardRoots(dungeonData.getShowLevel());
+            Player player, DungeonData dungeonData, String flowerTag) {
         var graph = GameData.getDropTableDataMap();
-        var candidateLeaves = new java.util.HashMap<Integer, java.util.Set<Integer>>();
-        for (int root : roots.values()) {
-            candidateLeaves.put(
-                    root,
-                    DomainDropSafety.nativeLeafIds(
-                            root,
-                            id -> {
-                                var table = graph.get(id);
-                                if (table == null) return null;
-                                if (table.getDropVec() == null) return List.of();
-                                return table.getDropVec().stream()
-                                        .filter(entry ->
-                                                entry != null
-                                                        && entry.getId() > 0
-                                                        && entry.getWeight() > 0)
-                                        .map(emu.grasscutter.data.common.DropItemData::getId)
-                                        .toList();
-                            }));
-        }
-        int root =
-                WeeklyBossDropResolver.matchRoot(
-                        roots, candidateLeaves, preview.getAdvertisedItemIds());
+        int root = WeeklyBossDropResolver.resolveRoot(
+                dungeonData,
+                flowerTag,
+                player.getServer().getDropSystem()::weeklyBossRewardRoots,
+                candidate -> DomainDropSafety.nativeLeafIds(candidate, id -> {
+                    var table = graph.get(id);
+                    if (table == null) return null;
+                    if (table.getDropVec() == null) return List.of();
+                    return table.getDropVec().stream()
+                            .filter(entry -> entry != null && entry.getId() > 0 && entry.getWeight() > 0)
+                            .map(emu.grasscutter.data.common.DropItemData::getId)
+                            .toList();
+                }));
         if (root <= 0) {
             Grasscutter.getLogger()
                     .warn(
