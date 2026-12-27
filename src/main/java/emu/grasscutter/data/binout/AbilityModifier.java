@@ -6,6 +6,7 @@ import com.google.gson.annotations.SerializedName;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonToken;
 import com.google.gson.stream.JsonWriter;
+import emu.grasscutter.data.binout.config.fields.ConfigCombat.AttackEvent;
 import emu.grasscutter.data.common.DynamicFloat;
 import emu.grasscutter.game.props.ElementType;
 import emu.grasscutter.utils.JsonAdapters;
@@ -321,6 +322,8 @@ public class AbilityModifier implements Serializable {
 
         @SerializedName("$type")
         public Type type;
+
+        public AttackEvent attackEvent;
 
         public String target;
 

@@ -6,9 +6,11 @@ import static org.junit.jupiter.api.Assertions.*;
 import emu.grasscutter.Grasscutter;
 import emu.grasscutter.ServerResourceFixture;
 import emu.grasscutter.data.GameData;
+import emu.grasscutter.data.binout.AbilityData;
 import emu.grasscutter.data.binout.config.ConfigEntityAvatar;
 import emu.grasscutter.data.excels.avatar.AvatarData;
 import emu.grasscutter.data.excels.avatar.AvatarSkillDepotData;
+import emu.grasscutter.game.ability.Ability;
 import emu.grasscutter.game.ability.MavuikaSpiritHelper;
 import emu.grasscutter.game.ability.XilonenC6HealHelper;
 import emu.grasscutter.game.avatar.Avatar;
@@ -21,6 +23,7 @@ import emu.grasscutter.game.player.TeamManager;
 import emu.grasscutter.game.props.ElementType;
 import emu.grasscutter.game.world.Scene;
 import emu.grasscutter.net.packet.BasePacket;
+import emu.grasscutter.net.proto.AbilityIdentifierOuterClass.AbilityIdentifier;
 import emu.grasscutter.net.proto.AttackResultOuterClass.AttackResult;
 import emu.grasscutter.plugin.PluginManager;
 import emu.grasscutter.server.event.EventHandler;
@@ -147,6 +150,44 @@ class MavuikaSpiritTest {
         scene.source = avatar(10000103);
         hit("ATK01");
         assertEquals(1.5f, spirit());
+    }
+
+    @Test
+    void projectileNeedsTheMatchingNormalAttackAction() throws Exception {
+        scene.source = avatar(10000048);
+        GameData.getAvatarConfigData().remove(CONFIG);
+        var data = JsonUtils.decode("""
+                {"modifiers":{},"onAbilityStart":[
+                    {"$type":"TriggerAttackEvent","attackEvent":{"attackInfo":{"attackTag":"NormalAttack_01"}}},
+                    {"$type":"TriggerAttackEvent","attackEvent":{"attackInfo":{"attackTag":"Elemental_Art"}}}
+                ]}
+                """, AbilityData.class);
+        data.initialize();
+        var ids = data.localIdToAction.keySet().stream().sorted().toList();
+        assertEquals(2, ids.size());
+        var ability = allocate(Ability.class);
+        set(ability, Ability.class, "data", data);
+        set(scene.source, GameEntity.class, "instancedAbilities", List.of(ability));
+        projectile(2, ids.get(0));
+        projectile(1, ids.get(1));
+        assertEquals(0f, spirit());
+        projectile(1, ids.get(0));
+        assertEquals(1.5f, spirit());
+    }
+
+    private void projectile(int instanceId, int localId) {
+        var id = AbilityIdentifier.newBuilder()
+                .setInstancedAbilityId(instanceId)
+                .setAbilityCasterId(scene.source.getId())
+                .setLocalId(localId);
+        player.getAttackResults().add(
+                AttackResult.newBuilder()
+                        .setAbilityIdentifier(id)
+                        .setDamage(10f)
+                        .setAttackerId(scene.source.getId())
+                        .setDefenseId(monster.getId())
+                        .build());
+        HandlerCombatInvocationsNotify.applyQueuedAttacks(player);
     }
 
     @Test

@@ -2,6 +2,8 @@ package emu.grasscutter.game.ability;
 
 import emu.grasscutter.Grasscutter;
 import emu.grasscutter.data.GameData;
+import emu.grasscutter.data.binout.AbilityModifier.AbilityModifierAction;
+import emu.grasscutter.data.binout.config.fields.ConfigCombat.AttackEvent;
 import emu.grasscutter.data.excels.avatar.AvatarTalentData;
 import emu.grasscutter.game.avatar.Avatar;
 import emu.grasscutter.game.entity.EntityAvatar;
@@ -76,7 +78,6 @@ public final class MavuikaSpiritHelper {
                 || source == null
                 || hit.getAttackerId() != source.getId()
                 || hit.getDefenseId() != target.getId()
-                || hit.getAnimEventId().isEmpty()
                 || !(resolveAttacker(source) instanceof EntityAvatar entityAvatar)) {
             return;
         }
@@ -87,7 +88,7 @@ public final class MavuikaSpiritHelper {
         EntityAvatar mavuika = findMavuikaEntity(player);
         if (mavuika == null
                 || readGlobal(target, "_ANIMAL_ENTITY_TYPE") != 0f
-                || !isNormalAttack(entityAvatar.getAvatar(), hit.getAnimEventId())) {
+                || !isNormalAttack(source, entityAvatar, hit)) {
             return;
         }
         int uid = player.getUid();
@@ -100,14 +101,37 @@ public final class MavuikaSpiritHelper {
         gainSpirit(mavuika, NA_GAIN);
     }
 
-    // Avatar_Mavuika_SpecialEnergy_HitCheck accepts these six tags, including motorcycle hits.
-    private static boolean isNormalAttack(Avatar avatar, String eventId) {
-        if (avatar == null || avatar.getAvatarData() == null) return false;
+    // Projectile hits can carry a TriggerAttackEvent action instead of an animation name.
+    private static AttackEvent attackEvent(GameEntity source, EntityAvatar attacker, AttackResult hit) {
+        var id = hit.getAbilityIdentifier();
+        int instance = id.getInstancedAbilityId();
+        if (instance > 0 && id.getLocalId() != 0) {
+            GameEntity caster = id.getAbilityCasterId() == attacker.getId() ? attacker : source;
+            if (id.getAbilityCasterId() != 0 && id.getAbilityCasterId() != caster.getId()) return null;
+            var abilities = caster.getInstancedAbilities();
+            if (abilities == null || instance > abilities.size()) return null;
+            var ability = abilities.get(instance - 1);
+            if (ability == null || ability.getData() == null) return null;
+            var action = ability.getData().localIdToAction.get(id.getLocalId());
+            if (action != null && action.type == AbilityModifierAction.Type.TriggerAttackEvent) {
+                return action.attackEvent;
+            }
+        }
+
+        var avatar = attacker.getAvatar();
+        if (hit.getAnimEventId().isEmpty() || avatar == null || avatar.getAvatarData() == null) {
+            return null;
+        }
         String name = avatar.getAvatarData().getName();
         var config = GameData.getAvatarConfigData().get("ConfigAvatar_" + name);
         var combat = config == null ? null : config.getCombat();
-        if (combat == null || combat.getAnimEvents() == null) return false;
-        var event = combat.getAnimEvents().get(eventId);
+        if (combat == null || combat.getAnimEvents() == null) return null;
+        return combat.getAnimEvents().get(hit.getAnimEventId());
+    }
+
+    // Avatar_Mavuika_SpecialEnergy_HitCheck accepts these six tags, including motorcycle hits.
+    private static boolean isNormalAttack(GameEntity source, EntityAvatar attacker, AttackResult hit) {
+        var event = attackEvent(source, attacker, hit);
         if (event == null || event.attackInfo() == null) return false;
         String tag = event.attackInfo().attackTag();
         if (tag == null) return false;
