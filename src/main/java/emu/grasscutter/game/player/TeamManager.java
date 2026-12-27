@@ -85,11 +85,26 @@ public final class TeamManager extends BasePlayerDataManager {
     public TeamManager(Player player) {
         this();
         this.setPlayer(player);
+        restoreTeams();
+    }
 
-        this.teams = new LinkedHashMap<>();
-        this.currentTeamIndex = 1;
+    @PostLoad
+    private void restoreTeams() {
+        if (teams == null) teams = new LinkedHashMap<>();
+        // Prefer a populated saved party if the selected slot is missing. Inserting empty
+        // defaults first would hide a missing selection and strand an existing custom party.
+        if (teams.get(currentTeamIndex) == null) {
+            currentTeamIndex = teams.entrySet().stream()
+                    .filter(entry -> entry.getKey() > 0 && entry.getValue() != null)
+                    .filter(entry -> !entry.getValue().getAvatars().isEmpty())
+                    .map(Map.Entry::getKey)
+                    .findFirst()
+                    .orElse(1);
+            currentCharacterIndex = 0;
+        }
+        teams.replaceAll((id, team) -> team == null ? new TeamInfo() : team);
         for (int i = 1; i <= GameConstants.DEFAULT_TEAMS; i++) {
-            this.teams.put(i, new TeamInfo());
+            teams.computeIfAbsent(i, ignored -> new TeamInfo());
         }
     }
 
