@@ -1,5 +1,6 @@
 package emu.grasscutter.data.binout.config.fields;
 
+import java.util.Map;
 import lombok.*;
 import lombok.experimental.FieldDefaults;
 
@@ -9,6 +10,13 @@ public class ConfigCombat {
     // There are more values that can be added that might be useful in the json
     ConfigCombatProperty property;
     ConfigCombatSummon summon;
+
+    // Animation names vary by avatar and stance. Only retain the tag needed to classify a hit.
+    Map<String, AnimEvent> animEvents;
+
+    public record AnimEvent(AttackInfo attackInfo) {}
+
+    public record AttackInfo(String attackTag) {}
 
     /**
      * How the model dies. Vehicles need it: it is the only place the length of their death is

@@ -12,6 +12,7 @@ import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.player.TeamManager;
 import emu.grasscutter.game.props.FightProperty;
 import emu.grasscutter.net.packet.BasePacket;
+import emu.grasscutter.net.proto.AttackResultOuterClass.AttackResult;
 import emu.grasscutter.server.packet.send.PacketAvatarFightPropNotify;
 import emu.grasscutter.server.packet.send.PacketEntityFightPropUpdateNotify;
 import emu.grasscutter.server.packet.send.PacketServerGlobalValueChangeNotify;
@@ -64,10 +65,19 @@ public final class MavuikaSpiritHelper {
 
     private MavuikaSpiritHelper() {}
 
+    /** Keep the original pre-event hook for Xilonen's independent C6 healing trigger. */
     public static void onAttackHit(GameEntity gameEntity) {
-        GameEntity attacker = resolveAttacker(gameEntity);
-        XilonenC6HealHelper.onAttackHit(attacker);
-        if (!(attacker instanceof EntityAvatar entityAvatar)) {
+        XilonenC6HealHelper.onAttackHit(resolveAttacker(gameEntity));
+    }
+
+    public static void onMonsterHit(GameEntity source, EntityMonster target, AttackResult hit) {
+        // Damage from skills and other effects can run inside the same combat invocation.
+        if (hit == null
+                || source == null
+                || hit.getAttackerId() != source.getId()
+                || hit.getDefenseId() != target.getId()
+                || hit.getAnimEventId().isEmpty()
+                || !(resolveAttacker(source) instanceof EntityAvatar entityAvatar)) {
             return;
         }
         Player player = entityAvatar.getPlayer();
@@ -75,7 +85,9 @@ public final class MavuikaSpiritHelper {
             return;
         }
         EntityAvatar mavuika = findMavuikaEntity(player);
-        if (mavuika == null) {
+        if (mavuika == null
+                || readGlobal(target, "_ANIMAL_ENTITY_TYPE") != 0f
+                || !isNormalAttack(entityAvatar.getAvatar(), hit.getAnimEventId())) {
             return;
         }
         int uid = player.getUid();
@@ -86,6 +98,24 @@ public final class MavuikaSpiritHelper {
         }
         lastNaGainMs.put(uid, now);
         gainSpirit(mavuika, NA_GAIN);
+    }
+
+    // Avatar_Mavuika_SpecialEnergy_HitCheck accepts these six tags, including motorcycle hits.
+    private static boolean isNormalAttack(Avatar avatar, String eventId) {
+        if (avatar == null || avatar.getAvatarData() == null) return false;
+        String name = avatar.getAvatarData().getName();
+        var config = GameData.getAvatarConfigData().get("ConfigAvatar_" + name);
+        var combat = config == null ? null : config.getCombat();
+        if (combat == null || combat.getAnimEvents() == null) return false;
+        var event = combat.getAnimEvents().get(eventId);
+        if (event == null || event.attackInfo() == null) return false;
+        String tag = event.attackInfo().attackTag();
+        if (tag == null) return false;
+        return switch (tag) {
+            case "NormalAttack_01", "NormalAttack_02", "NormalAttack_03",
+                    "NormalAttack_04", "NormalAttack_05", "NormalAttack_06" -> true;
+            default -> false;
+        };
     }
 
     public static void onNyxValueChanged(
