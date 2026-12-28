@@ -4,7 +4,10 @@ import com.google.protobuf.ByteString;
 import emu.grasscutter.Grasscutter;
 import emu.grasscutter.data.binout.AbilityModifier.AbilityModifierAction;
 import emu.grasscutter.game.ability.Ability;
+import emu.grasscutter.game.ability.AbilityTargetSelector;
 import emu.grasscutter.game.entity.EntityAvatar;
+import emu.grasscutter.game.entity.EntityClientGadget;
+import emu.grasscutter.game.entity.EntityGadget;
 import emu.grasscutter.game.entity.EntityBaseGadget;
 import emu.grasscutter.game.entity.GameEntity;
 import emu.grasscutter.net.proto.VisionTypeOuterClass.VisionType;
@@ -23,6 +26,30 @@ public final class ActionKillSelf extends AbilityActionHandler {
             return false;
         }
 
+        if (action.otherTargets == null) return apply(action, target);
+
+        // Explicit selection must never fall back to killing the caster. Limit destructive
+        // actions to directly owned children, even if the general selector finds player peers.
+        var selector = action.otherTargets;
+        if (!"SelectTargetsByChildren".equals(selector.get("$type"))
+                || !(selector.get("configID") instanceof Number id)
+                || id.intValue() <= 0 || id.doubleValue() != id.intValue()) return false;
+        var children = AbilityTargetSelector.select(selector, ability, target);
+        if (children == null) return false;
+        for (var child : children) {
+            if (child == target || child.getScene() != target.getScene()
+                    || target.getScene().getEntities().get(child.getId()) != child) continue;
+            if (child instanceof EntityGadget gadget && gadget.getOwner() == target
+                    || child instanceof EntityClientGadget client
+                            && (client.getOwnerEntityId() == target.getId()
+                                    || client.getOriginalOwnerEntityId() == target.getId())) {
+                apply(action, child);
+            }
+        }
+        return true;
+    }
+
+    private boolean apply(AbilityModifierAction action, GameEntity target) {
         if (target instanceof EntityAvatar) {
             return true;
         }
