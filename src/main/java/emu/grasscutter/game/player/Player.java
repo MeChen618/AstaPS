@@ -359,13 +359,7 @@ public class Player implements PlayerHook, FieldFetch {
         this.rotation = new Position(0, 307, 0);
         this.sceneId = 3;
         this.regionId = 1;
-        this.properties = new HashMap<>();
-        for (PlayerProperty prop : PlayerProperty.values()) {
-            if (prop.getId() < 10000) {
-                continue;
-            }
-            this.properties.put(prop.getId(), 0);
-        }
+        ensurePropertyDefaults();
 
         this.gachaInfo = new PlayerGachaInfo();
         this.nameCardList = new HashSet<>();
@@ -1753,11 +1747,25 @@ public class Player implements PlayerHook, FieldFetch {
         this.nextSendPlayerLocTime = System.currentTimeMillis() + 5000;
     }
 
+    // Morphia can replace the map initialized by the constructor with an older, partial map.
+    private void ensurePropertyDefaults() {
+        if (properties == null) properties = new HashMap<>();
+        for (PlayerProperty prop : PlayerProperty.values()) {
+            if (prop.getId() >= 10000) properties.putIfAbsent(prop.getId(), 0);
+        }
+    }
+
     @PostLoad
     private void onLoad() {
-        this.getCodex().setPlayer(this);
-        this.getProgressManager().setPlayer(this);
-        this.getTeamManager().setPlayer(this);
+        ensurePropertyDefaults();
+        if (teamManager == null) teamManager = new TeamManager(this);
+        else teamManager.setPlayer(this);
+        if (progressManager == null) progressManager = new PlayerProgressManager(this);
+        else progressManager.setPlayer(this);
+
+        // Attaching the codex can persist a legacy migration. Finish restoring the player first.
+        if (codex == null) codex = new PlayerCodex(this);
+        else codex.setPlayer(this);
     }
 
     public List<Integer> getTpsLoadout() {
