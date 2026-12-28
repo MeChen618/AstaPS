@@ -793,9 +793,15 @@ public class GameMainQuest {
             List<GameQuest> subQuestsWithCond =
                     getChildQuests().values().stream()
                             .filter(p -> shouldHandleFinishEvent(p, condType))
+                            // A parent closer can cancel other active siblings on this same event.
+                            .sorted(Comparator.comparing((GameQuest q) -> q.getQuestData().isFinishParent())
+                                    .thenComparingInt(q -> q.getQuestData().getOrder())
+                                    .thenComparingInt(GameQuest::getSubQuestId))
                             .toList();
 
             for (GameQuest subQuestWithCond : subQuestsWithCond) {
+                if (isFinished()) break;
+                if (subQuestWithCond.getState() != QuestState.QUEST_STATE_UNFINISHED) continue;
                 val finishCond = subQuestWithCond.getQuestData().getFinishCond();
                 boolean progressChanged =
                         updateContentProgress(
