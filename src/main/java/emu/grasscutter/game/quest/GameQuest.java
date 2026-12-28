@@ -371,9 +371,13 @@ public class GameQuest {
 
     // TODO
     public void fail() {
-        if (!this.getMainQuest().prepareRewardIndexActions(this.questData.getFailExec())) return;
-        this.state = QuestState.QUEST_STATE_FAILED;
-        this.finishTime = Utils.getCurrentSeconds();
+        synchronized (this) {
+            if (finishing || state == QuestState.QUEST_STATE_FINISHED
+                    || state == QuestState.QUEST_STATE_FAILED) return;
+            if (!getMainQuest().prepareRewardIndexActions(questData.getFailExec())) return;
+            state = QuestState.QUEST_STATE_FAILED;
+            finishTime = Utils.getCurrentSeconds();
+        }
         AmberFlightExamSupport.stopWithQuest(this);
 
         this.notifyQuestListUpdate();

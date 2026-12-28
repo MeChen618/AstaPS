@@ -23,9 +23,11 @@ import emu.grasscutter.game.props.SceneType;
 import emu.grasscutter.game.quest.enums.*;
 import emu.grasscutter.game.quest.exec.ExecSetQuestVar;
 import emu.grasscutter.game.quest.handlers.QuestExecHandler;
+import emu.grasscutter.game.systems.TestPlayers;
 import emu.grasscutter.game.world.TestWorld;
 import emu.grasscutter.net.packet.BasePacket;
 import emu.grasscutter.scripts.ScriptLoader;
+import emu.grasscutter.server.game.GameServer;
 import emu.grasscutter.server.game.GameSession;
 import it.unimi.dsi.fastutil.ints.Int2ObjectOpenHashMap;
 import java.lang.reflect.Field;
@@ -144,6 +146,34 @@ final class ParentQuestRewardTest {
         parent.finish();
         player.getQuestManager().retryPendingCompletionRewards();
         assertEquals(1, player.inventory.admissions);
+    }
+
+    @ParameterizedTest
+    @ValueSource(ints = {2003918, 2003920})
+    void sameEventSiblingSelectsRewardBeforeParentClosesAndReplayDoesNotPayAgain(int siblingId)
+            throws Exception {
+        var server = TestPlayers.server();
+        var field = GameServer.class.getDeclaredField("questSystem");
+        field.setAccessible(true);
+        field.set(server, new QuestSystem(server));
+        new GameSession(server).setPlayer(player);
+        attachSceneAndActivities();
+
+        String conditions = ",finishCond:[{type:'QUEST_CONTENT_COMPLETE_TALK',param:[123]}],"
+                + "failCond:[],gainItems:[]";
+        child().setConfig(gson.fromJson("{subId:" + SUB + ",mainId:" + MAIN
+                + conditions + ",finishParent:true}", QuestData.class));
+        var sibling = new GameQuest(parent, gson.fromJson("{subId:" + siblingId + ",mainId:" + MAIN
+                + conditions + ",finishExec:" + selector("1") + "}", QuestData.class));
+        sibling.setState(QuestState.QUEST_STATE_UNFINISHED);
+        parent.getChildQuests().put(sibling.getSubQuestId(), sibling);
+
+        parent.tryFinishSubQuests(QuestContent.QUEST_CONTENT_COMPLETE_TALK, "", 123);
+        parent.tryFinishSubQuests(QuestContent.QUEST_CONTENT_COMPLETE_TALK, "", 123);
+        assertTrue(parent.isFinished());
+        assertEquals(Map.of(ITEM, 2), player.inventory.grants);
+        assertEquals(QuestState.QUEST_STATE_FINISHED, sibling.getState());
+        assertEquals(1, parent.getRewardIndex());
     }
 
     @Test
