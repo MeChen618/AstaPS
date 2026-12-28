@@ -1,6 +1,6 @@
 # AstaPS
 
-English · [简体中文](README_zh-CN.md)
+English · [简体中文](README_zh-CN.md) · [Feature status](docs/features/README.md)
 
 A private server for Genshin Impact **7.3.0** (OS & CN clients), built on Grasscutter.
 

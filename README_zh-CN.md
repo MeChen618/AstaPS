@@ -1,6 +1,6 @@
 # AstaPS
 
-[English](README.md) · 简体中文
+[English](README.md) · 简体中文 · [功能状态](docs/features/README.md)
 
 一个基于 Grasscutter 的《原神》**7.3.0**（支持国际服 OS 与国服 CN 客户端）私人服务器。
 
