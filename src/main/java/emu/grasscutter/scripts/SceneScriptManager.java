@@ -1849,7 +1849,9 @@ public class SceneScriptManager {
         var groups = pendingCutsceneGroups.remove(cutsceneId);
         if (destroyed || groups == null) return;
         for (int groupId : groups) {
-            callEvent(new ScriptArgs(groupId, EventType.EVENT_CUTSCENE_END, cutsceneId));
+            // Authored listeners filter on the source before testing the ID and success flag.
+            callEvent(new ScriptArgs(groupId, EventType.EVENT_CUTSCENE_END, cutsceneId, 1)
+                    .setEventSource(cutsceneId));
         }
     }
 
