@@ -93,4 +93,34 @@ final class MissingQuestObjectiveTest {
             assertTrue(quest.getFinishCond().isEmpty());
         }
     }
+
+    @Test
+    void invalidOptionalParentCannotAbortTheChapterLoad() {
+        for (var parent : List.of("42.5", "4294967338", "null", "{}", "[]")) {
+            var row = gson.fromJson("{mainId:" + parent
+                    + ",subId:4208,order:2,finishCond:[" + TALK + "]}", SubQuestData.class);
+            var missing = excel("");
+            missing.applyFrom(row);
+            assertTrue(missing.getFinishCond().isEmpty(), parent);
+            var existing = excel(TALK);
+            var goal = existing.getFinishCond().getFirst();
+            existing.applyFrom(row);
+            assertSame(goal, existing.getFinishCond().getFirst());
+        }
+    }
+
+    @Test
+    void aNumericTypeMustBeAnExactEnumCode() {
+        for (var key : List.of("type", "_type")) {
+            for (var value : List.of("2.9", "4294967298", "null", "{}")) {
+                var quest = excel("");
+                quest.applyFrom(chapter("{" + key + ":" + value + ",param:[4207,0]}"));
+                assertTrue(quest.getFinishCond().isEmpty(), key + "=" + value);
+            }
+            var valid = excel("");
+            valid.applyFrom(chapter("{" + key + ":2,param:[4207,0]}"));
+            assertEquals(QuestContent.QUEST_CONTENT_COMPLETE_TALK,
+                    valid.getFinishCond().getFirst().getType());
+        }
+    }
 }

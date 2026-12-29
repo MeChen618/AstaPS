@@ -136,7 +136,9 @@ public class QuestData extends GameResource {
     // such steps into single-event completions or discard an alternate failure path.
     private void recoverMissingObjective(MainQuestData.SubQuestData row) {
         if (hadFinishRows || finishCond == null || !finishCond.isEmpty()
-                || mainId <= 0 || subId <= 0 || row.getMainId() != mainId
+                || mainId <= 0 || subId <= 0 || row.getMainId() == null
+                || !row.getMainId().isJsonPrimitive()
+                || !Integer.toString(mainId).equals(row.getMainId().getAsString())
                 || row.getSubId() != subId || row.getOrder() != order
                 || !singleRule(finishCondComb) || !singleRule(row.getFinishCondComb())) return;
         var failures = row.getFailCond();
@@ -150,6 +152,12 @@ public class QuestData extends GameResource {
             if (!raw.isJsonObject()) return;
             var fields = raw.getAsJsonObject();
             // Gson can coerce nulls to zero in primitive arrays or truncate numeric JSON.
+            for (String key : List.of("type", "_type")) {
+                if (!fields.has(key)) continue;
+                var type = fields.get(key);
+                if (!type.isJsonPrimitive()) return;
+                if (type.getAsJsonPrimitive().isNumber()) Integer.parseInt(type.getAsString());
+            }
             for (String key : List.of("param", "_param", "count", "_count")) {
                 if (!fields.has(key)) continue;
                 var value = fields.get(key);

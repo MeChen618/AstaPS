@@ -81,7 +81,7 @@ public class MainQuestData {
     @Data
     public static class SubQuestData {
         private int subId;
-        private int mainId;
+        private com.google.gson.JsonElement mainId;
         // Decode optional objectives only when the flattened definition is empty.
         private com.google.gson.JsonElement finishCond;
         private com.google.gson.JsonElement failCond;
