@@ -579,6 +579,21 @@ public class ScriptLib {
         return 0;
     }
 
+    /** Series queries use the world host's selection, even from another scene. */
+    public LuaTable GetCurrentLevelTagVec(int seriesId) {
+        var result = new LuaTable();
+        var manager = sceneScriptManager.getIfExists();
+        var scene = manager == null ? null : manager.getScene();
+        var world = scene == null ? null : scene.getWorld();
+        var host = world == null ? null : world.getHost();
+        if (host == null || host.getProgressManager() == null) return result;
+        int index = 1;
+        for (int id : host.getProgressManager().currentLevelTags(seriesId)) {
+            result.set(index++, LuaValue.valueOf(id));
+        }
+        return result;
+    }
+
     public int ChangeToTargetLevelTag(int var1) {
         logger.debug("[LUA] Call ChangeToTargetLevelTag with {}", var1);
         var scene = getSceneScriptManager().getScene();

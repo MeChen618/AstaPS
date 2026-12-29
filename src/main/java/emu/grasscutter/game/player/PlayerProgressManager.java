@@ -11,7 +11,10 @@ import emu.grasscutter.game.quest.enums.*;
 import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
 import emu.grasscutter.scripts.data.ScriptArgs;
 import emu.grasscutter.server.packet.send.*;
+import java.util.Collections;
 import java.util.HashSet;
+import java.util.LinkedHashSet;
+import java.util.List;
 import java.util.Set;
 import java.util.stream.Collectors;
 
@@ -1562,6 +1565,59 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
         return false;
     }
 
+    public List<Integer> currentLevelTags(int seriesId) {
+        var series = GameData.getLevelTagGroupDataMap().get(seriesId);
+        if (series == null || seriesId <= 0) return List.of();
+        var members = series.getAllLevelTagIds();
+        var selected = player.getPlayerProgress().getActiveLevelTagIds();
+        var result = new LinkedHashSet<Integer>();
+        boolean hasSelection = members.stream().anyMatch(selected::contains);
+        if (hasSelection && series.getLevelTagGroupList() != null) {
+            for (var row : series.getLevelTagGroupList()) {
+                if (row == null || row.getLevelTagIdList() == null) continue;
+                for (var id : row.getLevelTagIdList()) {
+                    if (id != null && selected.contains(id)) result.add(id);
+                }
+            }
+        }
+        if (series.getInitialLevelTagIdList() != null) {
+            for (var id : series.getInitialLevelTagIdList()) {
+                if (id != null && (!hasSelection || selected.contains(id))) result.add(id);
+            }
+        }
+        return result.stream().filter(id -> id > 0 && GameData.getLevelTagDataMap().containsKey(id))
+                .toList();
+    }
+
+    // Unregistering a group looks it up and can otherwise load an absent script just to remove it.
+    private void retireLevelTagGroups(emu.grasscutter.game.world.Scene scene, int previous) {
+        var oldTag = GameData.getLevelTagDataMap().get(previous);
+        if (oldTag == null || oldTag.getSceneId() != scene.getId()
+                || oldTag.getLoadDynamicGroupList() == null
+                || oldTag.getLoadDynamicGroupList().isEmpty()) return;
+
+        var retired = new HashSet<>(oldTag.getLoadDynamicGroupList());
+        for (var tag : GameData.getLevelTagDataMap().values()) {
+            if (tag != null && tag.getSceneId() == scene.getId() && tag.getLoadDynamicGroupList() != null
+                    && !Collections.disjoint(retired, tag.getLoadDynamicGroupList())
+                    && isLevelTagActive(tag.getId())) {
+                retired.removeAll(tag.getLoadDynamicGroupList());
+            }
+        }
+        if (player.getQuestManager() != null) {
+            for (var suite : player.getQuestManager().getSceneGroupSuite(scene.getId()))
+                retired.remove(suite.getGroup());
+        }
+        // Scene.unloadGroup would fail the current challenge as a side effect.
+        var challenge = scene.getChallenge();
+        if (challenge != null && challenge.getGroup() != null)
+            retired.remove(challenge.getGroup().id);
+        for (var group : List.copyOf(scene.getLoadedGroups())) {
+            if (group.id > 0 && group.dynamic_load && !group.dontUnload && retired.contains(group.id))
+                scene.unregisterDynamicGroup(group.id);
+        }
+    }
+
     public boolean changeSceneLevelTag(int levelTagId) {
         if (levelTagId <= 0) return false;
         var data = GameData.getLevelTagDataMap().get(levelTagId);
@@ -1570,11 +1626,13 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
         var active = player.getPlayerProgress().getActiveLevelTagIds();
         var groupMembers = new HashSet<Integer>();
         int previousTagId = 0;
+        int seriesId = 0;
         for (var group : GameData.getLevelTagGroupDataMap().values()) {
             if (group == null) continue;
             var members = group.getAllLevelTagIds();
             if (!members.contains(levelTagId)) continue;
             groupMembers.addAll(members);
+            seriesId = group.getId();
             for (int member : members) {
                 if (active.contains(member)) {
                     previousTagId = member;
@@ -1621,6 +1679,8 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
         if (scene != null
                 && (world == null || world.getHost() == null || world.getHost() == player)
                 && (sceneId <= 0 || scene.getId() == sceneId)) {
+            if (previousTagId > 0 && previousTagId != levelTagId)
+                retireLevelTagGroups(scene, previousTagId);
             var dynamicGroups = data.getLoadDynamicGroupList();
             if (dynamicGroups != null) {
                 for (int groupId : dynamicGroups) {
@@ -1636,7 +1696,7 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
                                 0,
                                 emu.grasscutter.scripts.constants.EventType.EVENT_LEVEL_TAG_CHANGE,
                                 levelTagId,
-                                previousTagId));
+                                previousTagId).setParam3(seriesId));
             }
         }
 
