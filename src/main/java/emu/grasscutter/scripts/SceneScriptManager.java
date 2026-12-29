@@ -519,7 +519,8 @@ public class SceneScriptManager {
 
     public synchronized void deregisterRegion(SceneRegion region) {
         this.regions.values().stream()
-                .filter(r -> r.getMetaRegion().equals(region))
+                .filter(r -> r.getGroupId() == region.getGroupId()
+                        && r.getMetaRegion().equals(region))
                 .findFirst()
                 .ifPresent(entityRegion -> this.regions.remove(entityRegion.getId()));
     }
@@ -1233,6 +1234,8 @@ public class SceneScriptManager {
                     switch (eventType) {
                         case EventType.EVENT_ENTER_REGION, EventType.EVENT_LEAVE_REGION ->
                                 this.getTriggersByEvent(eventType).stream()
+                                        .filter(t -> params.getGroupId() == 0
+                                                || t.getCurrentGroup().id == params.getGroupId())
                                         .filter(t ->
                                                 (t.getName().length() <= 12
                                                                 || t.getName()
@@ -1375,7 +1378,8 @@ public class SceneScriptManager {
                 // The region an event names is not always still loaded - get(0) on the empty result
                 // threw out of here, leaving the trigger ongoing and never deregistering it
                 this.regions.values().stream()
-                        .filter(p -> p.getConfigId() == params.param1)
+                        .filter(p -> p.getGroupId() == trigger.getCurrentGroup().id
+                                && p.getConfigId() == params.param1)
                         .findFirst()
                         .ifPresent(region -> {
                             var metaRegion = region.getMetaRegion();
