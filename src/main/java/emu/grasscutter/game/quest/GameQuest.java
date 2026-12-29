@@ -121,6 +121,7 @@ public class GameQuest {
         MondstadtStoryQuestSupport.enableDungeonEntry(this);
         AmberFlightExamSupport.ensure(this);
         RazorWolfQuestSupport.ensure(this);
+        WorldQuestGroups.onStart(this);
         if (this.mainQuestId == 1012 && this.subQuestId == 101210)
             LiyuePerfumeQuestSupport.sendFormulas(getOwner());
 
