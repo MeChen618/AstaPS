@@ -154,4 +154,35 @@ final class LevelTagLifecycleTest {
         assertTrue(removed.isEmpty());
         assertTrue(events.isEmpty());
     }
+
+    @Test
+    void aGuestsQuestSuiteKeepsItsGroupAlive() {
+        var guest = new TestWorld.TestPlayer();
+        guest.setUid(991099);
+        guest.setScene(scene);
+        scene.getPlayers().add(guest);
+        var quest = new GameMainQuest(guest, 991011);
+        quest.getQuestGroupSuites().add(QuestGroupSuite.of().scene(3).group(41).suite(1).build());
+        guest.getQuestManager().getMainQuests().put(991011, quest);
+        var group = SceneGroup.of(41);
+        group.dynamic_load = true;
+        scene.getLoadedGroups().add(group);
+        assertEquals(0, lib.ChangeToTargetLevelTag(991002));
+        assertTrue(removed.isEmpty());
+    }
+
+    @Test
+    void sceneIndependentTagsKeepSharedGroupsButOtherScenesDoNot() {
+        tag(991003, 0, "[41]");
+        tag(991004, 6, "[45]");
+        assertEquals(0, lib.ChangeToTargetLevelTag(991003));
+        assertEquals(0, lib.ChangeToTargetLevelTag(991004));
+        for (int id : List.of(41, 45)) {
+            var group = SceneGroup.of(id);
+            group.dynamic_load = true;
+            scene.getLoadedGroups().add(group);
+        }
+        assertEquals(0, lib.ChangeToTargetLevelTag(991002));
+        assertEquals(List.of(45), removed);
+    }
 }

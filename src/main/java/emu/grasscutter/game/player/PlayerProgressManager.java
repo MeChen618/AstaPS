@@ -1598,14 +1598,19 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
 
         var retired = new HashSet<>(oldTag.getLoadDynamicGroupList());
         for (var tag : GameData.getLevelTagDataMap().values()) {
-            if (tag != null && tag.getSceneId() == scene.getId() && tag.getLoadDynamicGroupList() != null
+            if (tag != null && (tag.getSceneId() <= 0 || tag.getSceneId() == scene.getId())
+                    && tag.getLoadDynamicGroupList() != null
                     && !Collections.disjoint(retired, tag.getLoadDynamicGroupList())
                     && isLevelTagActive(tag.getId())) {
                 retired.removeAll(tag.getLoadDynamicGroupList());
             }
         }
-        if (player.getQuestManager() != null) {
-            for (var suite : player.getQuestManager().getSceneGroupSuite(scene.getId()))
+        // EnterSceneDone loads each entrant's saved quest suites, including co-op guests.
+        var participants = new HashSet<>(scene.getPlayers());
+        participants.add(player);
+        for (var participant : participants) {
+            if (participant.getQuestManager() == null) continue;
+            for (var suite : participant.getQuestManager().getSceneGroupSuite(scene.getId()))
                 retired.remove(suite.getGroup());
         }
         // Scene.unloadGroup would fail the current challenge as a side effect.
