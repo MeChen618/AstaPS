@@ -319,6 +319,7 @@ def trace(rows, path, registered, selected=(), *, group_lists=False):
         if step in selected:
             details[step] = dict(main=row["mainId"], order=row.get("order"), requires=graph[step],
                                  table_state_zero=placeholder,
+                                 chapter_finish_rows=len(entries(native, "finishCond")),
                                  notifications=events, progress=signals)
 
     for step, row in by_id.items():
@@ -326,7 +327,7 @@ def trace(rows, path, registered, selected=(), *, group_lists=False):
         hidden = (native.get("showType") or row.get("showType")) == "QUEST_HIDDEN"
         if hidden and successors.get(step):
             check(step, "hidden_empty_gate", "finishCond",
-                  not entries(row, "finishCond") and not entries(native, "finishCond")
+                  not entries(row, "finishCond")
                   and not native.get("finishParent", row.get("finishParent")))
     # Cross-check both directions. Removing a notify action must remain visible
     # even though there is no longer an outgoing edge to inspect on the row.

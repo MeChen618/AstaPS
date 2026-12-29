@@ -34,6 +34,11 @@ as string keys in JSON. Avoid committing locally generated reports or resources.
 4. Group repeated findings by code. `first_by_order` selects one early review candidate per parent,
    not a guaranteed entry point. Verify the actual route, payload, reward and reconnect behavior.
 
+For hidden mandatory steps, the empty-gate check uses the flattened finish conditions.
+The runtime being audited does not import chapter objectives. The diagnostic field
+`chapter_finish_rows` shows possible recovery data separately. Forks that import them
+should verify the effective conditions before treating this signal as a regression.
+
 The scanner follows the table-first action fallback per phase. It considers named rows in
 `BinOutput/Quest/<mainId>.json` where the table contains no typed actions. It indexes registered
 Java annotations rather than running the server registry. It recognizes exported flat Lua

@@ -136,6 +136,19 @@ end
         self.assertTrue(result["steps"][2]["table_state_zero"])
         self.assertFalse(result["findings"])
 
+    def test_native_objective_alone_does_not_close_a_hidden_gate(self):
+        file = self.root / "BinOutput/Quest/42.json"
+        file.parent.mkdir(parents=True)
+        goal = dict(type=LUA, param_str="arrived")
+        file.write_text(json.dumps({"subQuests": [row(1, finishCond=[goal])]}))
+        gate = row(1, showType="QUEST_HIDDEN", finishCond=[goal])
+        child = row(2, acceptCond=[requires(1)])
+        before = self.scan(gate, child)
+        gate["finishCond"] = []
+        after = self.scan(gate, child)
+        self.assertEqual(compare(before, after)["lost"], [(1, "hidden_empty_gate", "finishCond")])
+        self.assertEqual(after["steps"][1]["chapter_finish_rows"], 1)
+
     def test_hidden_gate_and_downstream_trace(self):
         result = self.scan(row(1, showType="QUEST_HIDDEN", order=3),
                            row(2, acceptCond=[requires(1)], order=1),
