@@ -28,6 +28,7 @@ public class HandlerExecuteGroupTriggerReq extends PacketHandler {
             scene.getScriptManager()
                     .callEvent(
                             new ScriptArgs(groupId, EventType.EVENT_CLIENT_EXECUTE)
+                                    .setCallerUid(player.getUid())
                                     .setSourceEntityId(req.getSourceEntityId())
                                     .setTargetEntityId(req.getTargetEntityId())
                                     .setParam1(req.getParam1())

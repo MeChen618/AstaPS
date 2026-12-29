@@ -1451,7 +1451,10 @@ public class SceneScriptManager {
 
     public LuaValue safetyCall(String name, LuaValue func, LuaValue args, SceneGroup group) {
         try {
-            return func.call(ScriptLoader.getScriptLibLua(), args);
+            var event = (ScriptArgs) args.touserdata(ScriptArgs.class);
+            var context = new SceneCallContext(
+                    ScriptLoader.getScriptLibLua(), getScene(), group.id, event);
+            return func.call(context, args);
         } catch (RuntimeException error) {
             // LuaError, but also the odd crash inside luaj's own traceback builder, which used to
             // escape a method whose whole job is to contain script failures

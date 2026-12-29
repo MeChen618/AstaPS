@@ -4,6 +4,17 @@ import lombok.ToString;
 
 @ToString
 public class ScriptArgs {
+    private int callerUid;
+
+    public int getCallerUid() {
+        return callerUid;
+    }
+
+    public ScriptArgs setCallerUid(int callerUid) {
+        this.callerUid = callerUid;
+        return this;
+    }
+
     public int param1;
     public int param2;
     public int param3;
