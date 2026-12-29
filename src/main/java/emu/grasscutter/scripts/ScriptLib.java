@@ -427,10 +427,8 @@ public class ScriptLib {
         return 0;
     }
 
-    public int AssignPlayerShowTemplateReminder(int var1, LuaTable var2) {
-        logger.warn("[LUA] Call unimplemented AssignPlayerShowTemplateReminder {} {}", var1, var2);
-
-        return 0;
+    public int AssignPlayerShowTemplateReminder(int reminderId, LuaTable options) {
+        return SceneReminders.assign(sceneScriptManager.getIfExists(), reminderId, options);
     }
 
     public int AttachChildChallenge(
@@ -1514,10 +1512,8 @@ public class ScriptLib {
         return 0;
     }
 
-    public int RevokePlayerShowTemplateReminder(int var1, LuaValue var2) {
-        logger.warn("[LUA] Call unimplemented RevokePlayerShowTemplateReminder {} {}", var1, var2);
-
-        return 0;
+    public int RevokePlayerShowTemplateReminder(int reminderId, LuaValue options) {
+        return SceneReminders.revoke(sceneScriptManager.getIfExists(), reminderId, options);
     }
 
     public int ScenePlaySound(LuaTable soundInfo) {
@@ -2028,14 +2024,25 @@ public class ScriptLib {
         return 0;
     }
 
-    public int ShowReminderRadius(int var1, LuaTable var2, int var3) {
-        logger.warn(
-                "[LUA] Call unimplemented ShowReminderRadius with {} {} {}",
-                var1,
-                printTable(var2),
-                var3);
+    public int ShowReminderRadius(int reminderId, LuaTable center, int radius) {
+        return SceneReminders.radius(sceneScriptManager.getIfExists(), reminderId, center, radius);
+    }
 
-        return 0;
+    // Lua uses floating-point distances. Keep the original Java int overload for plugins.
+    public int ShowReminderRadius(int reminderId, LuaTable center, double radius) {
+        return SceneReminders.radius(sceneScriptManager.getIfExists(), reminderId, center, radius);
+    }
+
+    public int ShowReminderByUid(LuaValue uids, int reminderId) {
+        return SceneReminders.byUid(sceneScriptManager.getIfExists(), uids, reminderId);
+    }
+
+    public int ShowClientTutorial(int tutorialId, LuaValue uids) {
+        return SceneReminders.tutorial(sceneScriptManager.getIfExists(), tutorialId, uids);
+    }
+
+    public int ShowTemplateReminder(int reminderId, LuaValue parameters) {
+        return SceneReminders.show(sceneScriptManager.getIfExists(), reminderId, parameters);
     }
 
     public int StartFatherChallenge(int var1) {
