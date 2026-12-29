@@ -39,9 +39,10 @@ def audit(table, source, resources=None, steps=()):
         }
     result["limitation"] = "A registered handler may still lack an event source, state persistence, or client validation."
     if resources:
-        from quest_trace import trace
+        from quest_trace import supports_group_lists, trace
 
-        result["trace"] = trace(rows, resources, all_registered, steps)
+        result["trace"] = trace(rows, resources, all_registered, steps,
+                                group_lists=supports_group_lists(source))
     return result
 
 

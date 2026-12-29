@@ -54,7 +54,7 @@ LEXEME = re.compile(r"""--\[(=*)\[.*?\]\1\]|--[^\n]*|\[(=*)\[.*?\]\2\]|"(?:\\.|[
 TRIGGER = re.compile(r"\{([^{}]*?\bevent\s*=\s*EventType\.EVENT_([A-Z0-9_]+)\b[^{}]*)\}")
 FUNCTION = re.compile(r"(?m)^[ \t]*(?:local\s+)?function\s+(\w+)\s*\(")
 PROGRESS = re.compile(r"""\bScriptLib\s*\.\s*AddQuestProgress\s*\(\s*\w+\s*,\s*(['"])([^'"\\\r\n]+)\1\s*\)""")
-PROPERTIES = re.compile(r"""\b(name|action|source)\s*=\s*(['"])([^'"\\]*)\2""")
+PROPERTIES = re.compile(r"""\b(name|action|source)\s*=\s*(['"])([^'"\\]*)\2(?=\s*(?:[,;]|$))""")
 
 
 def suites(code, strings):
@@ -184,10 +184,21 @@ def dependencies(row, native):
     return sorted(result)
 
 
-def targets(params):
+def supports_group_lists(source):
+    """Conservatively recognize the executor that delegates to the list parser."""
+    path = source / "src/main/java/emu/grasscutter/game/quest/exec/ExecNotifyGroupLua.java"
+    if not path.is_file():
+        return False
+    code = re.sub(r"//[^\n]*|/\*.*?\*/", "", path.read_text(encoding="utf-8"), flags=re.S)
+    return bool(re.search(r"\bExecRegisterDynamicGroupOnly\s*\.\s*parseGroupIds\s*\(", code))
+
+
+def targets(params, group_lists=False):
     if len(params) < 2:
         return None
-    values = [str(params[0])] + [p.strip() for p in str(params[1]).split(",")]
+    groups = str(params[1])
+    parts = [p.strip() for p in groups.split(",")] if group_lists else [groups]
+    values = [str(params[0]), *parts]
     if not all(re.fullmatch(r"\+?[0-9]{1,10}", p) and 0 < int(p) <= 2147483647 for p in values):
         return None
     return int(values[0]), list(dict.fromkeys(map(int, values[1:])))
@@ -223,7 +234,7 @@ def cycles(graph):
             yield sorted(component)
 
 
-def trace(rows, path, registered, selected=()):
+def trace(rows, path, registered, selected=(), *, group_lists=False):
     groups, bins, listeners, emitters, digest = load_resources(path)
     by_id = {row["subId"]: row for row in rows}
     if len(by_id) != len(rows):
@@ -266,7 +277,7 @@ def trace(rows, path, registered, selected=()):
                 check(step, "unregistered_action", f"{slot}/{kind}", kind not in registered)
                 if kind != NOTIFY:
                     continue
-                parsed = targets(field(action, "param") or [])
+                parsed = targets(field(action, "param") or [], group_lists)
                 check(step, "invalid_notification", slot, not parsed)
                 if not parsed:
                     continue
@@ -358,6 +369,7 @@ def trace(rows, path, registered, selected=()):
         earliest.setdefault(by_id[step]["mainId"], step)
     return {
         "schema": 1,
+        "group_list_support": group_lists,
         "resource_sha256": digest,
         "stats": dict(stats, group_files=len(groups), bin_steps=len(bins),
                       flagged_steps=len(flagged), flagged_parents=len(earliest)),

@@ -42,6 +42,11 @@ Function association is approximate. Shared scripts, computed keys, runtime grou
 custom recovery code and client events may supply a link the scan cannot see.
 A listed emitter may never run. An empty gate can be intentional.
 
+The selected source tree controls notification parsing. Trace mode defaults to the original
+single-group integer parser. It accepts trimmed lists when ExecNotifyGroupLua delegates to
+ExecRegisterDynamicGroupOnly.parseGroupIds. Check `group_list_support` when comparing forks
+with custom parsers. A source expression such as `"1" .. suffix` is not indexed as a literal.
+
 ## Regression checks
 
 Each evidence key is `[subId, check, subject]`. `findings` contains review candidates and

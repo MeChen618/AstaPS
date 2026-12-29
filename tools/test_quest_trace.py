@@ -34,10 +34,25 @@ class TraceTest(unittest.TestCase):
     def scan(self, *rows):
         return trace(rows, self.root, {NOTIFY, LUA}, None)
 
+    def test_scalar_executor_loses_a_single_target_replaced_with_a_list(self):
+        before = self.scan(row(1, beginExec=[notify("41")]))
+        for value in ("41,42", " 41"):
+            after = self.scan(row(1, beginExec=[notify(value)]))
+            self.assertFalse(after["steps"][1]["notifications"])
+            self.assertIn((1, "invalid_notification", "beginExec"), compare(before, after)["lost"])
+
+    def test_expression_is_not_a_literal_source_or_a_wildcard(self):
+        step = row(1, beginExec=[notify("41")])
+        before = self.scan(step)
+        for value in ('"1" .. "2"', '"" .. other', '"1" .. suffix'):
+            self.file.write_text('t = {event=EventType.EVENT_QUEST_START,source=' + value + '}')
+            self.assertEqual(compare(before, self.scan(step))["lost"],
+                             [(1, "listener_not_seen", "beginExec/3/41")])
+
     def test_scalar_scene_and_list_of_groups(self):
-        self.assertEqual(targets(["3", "41, 42,41"]), (3, [41, 42]))
+        self.assertEqual(targets(["3", "41, 42,41"], group_lists=True), (3, [41, 42]))
         for params in ([], ["3"], ["3", "1,"], ["3", "1,0"], ["3", "2147483648"]):
-            self.assertIsNone(targets(params))
+            self.assertIsNone(targets(params, group_lists=True))
 
     def test_reverse_link_survives_removal_of_an_action(self):
         good = self.scan(row(1, beginExec=[notify("41")]))
@@ -47,7 +62,7 @@ class TraceTest(unittest.TestCase):
         self.assertEqual(compare(bad, good)["restored"], lost)
 
     def test_wrong_phase_and_missing_file_have_distinct_causes(self):
-        result = self.scan(row(1, finishExec=[notify("41,42")]))
+        result = self.scan(row(1, finishExec=[notify("41"), notify("42")]))
         self.assertEqual(result["counts"], {
             "group_file_not_seen": 1, "listener_not_seen": 1, "notification_not_seen": 1})
         self.assertEqual(result["stats"]["notification_targets"], 2)
@@ -156,6 +171,23 @@ end
             z.writestr("pack/ExcelBinOutput/QuestExcelConfigData.json", "[]")
             z.write(self.file, "pack/" + self.file.relative_to(self.root).as_posix())
         self.assertEqual(self.scan(row(1)), trace([row(1)], archive, {NOTIFY, LUA}, None))
+
+    def test_cli_checks_the_selected_source_tree(self):
+        table = self.root / "rows.json"
+        table.write_text(json.dumps([row(1, beginExec=[notify("41,42")])]))
+        path = self.root / "src/main/java/emu/grasscutter/game/quest/exec/ExecNotifyGroupLua.java"
+        path.parent.mkdir(parents=True)
+        cli = [sys.executable, str(Path(__file__).with_name("quest-coverage.py")), str(table),
+               "--source-root", str(self.root), "--trace-resources", str(self.root)]
+        call = "ExecRegisterDynamicGroupOnly.parseGroupIds(params[1]);"
+        path.write_text("// " + call + "\\nInteger.parseInt(params[1]);")
+        scalar = json.loads(subprocess.check_output(cli))["trace"]
+        self.assertFalse(scalar["group_list_support"])
+        self.assertEqual(scalar["counts"]["invalid_notification"], 1)
+        path.write_text("int[] groupIds = " + call)
+        batch = json.loads(subprocess.check_output(cli))["trace"]
+        self.assertTrue(batch["group_list_support"])
+        self.assertEqual(batch["stats"]["notification_targets"], 2)
 
     def test_cli_default_and_explicit_loss_gate(self):
         table = self.root / "rows.json"
