@@ -686,6 +686,11 @@ public class GameMainQuest {
                 getOwner().getQuestManager().checkQuestAlreadyFulfilled(quest);
             }
         }
+        // Serialize recovery with queued quest transitions. A stale login snapshot
+        // must not start a sibling in a newer instance of the same quest line.
+        if (QuestManager.isQuestingActive() && !isFinished()) {
+            QuestManager.eventExecutor.submit(() -> WorldQuestContinuations.onLogin(this));
+        }
     }
 
     public synchronized boolean rememberRegisteredGroup(QuestGroupSuite suite) {
