@@ -58,7 +58,9 @@ final class SceneCallContext extends LuaUserdata {
             // An avatar swap removes the old entity, but its owner may still be in the scene.
             for (var member : members) {
                 if (member.getScene() != scene || member.getTeamManager() == null) continue;
-                for (var avatar : member.getTeamManager().getActiveTeam()) {
+                // A synchronized list still has a fail-fast iterator during a party edit.
+                var roster = member.getTeamManager().getActiveTeam().toArray(EntityAvatar[]::new);
+                for (var avatar : roster) {
                     if (avatar != null && avatar.getId() == target) return member.getUid();
                 }
             }

@@ -186,4 +186,30 @@ final class SceneCallContextTest {
         var ctx = new SceneCallContext(ScriptLoader.getScriptLibLua(), scene, 0, captured.get());
         assertEquals(7002, ctx.get("uid").checkint());
     }
+
+    @Test
+    void aPartyEditDuringRegionLookupCannotInvalidateTheCallback() {
+        scene.getPlayers().add(guest);
+        var team = guest.getTeamManager().getActiveTeam();
+        var replace = new java.util.concurrent.atomic.AtomicBoolean();
+        var target = new EntityAvatar(scene, new Avatar());
+        team.add(new EntityAvatar(scene, new Avatar()) {
+            @Override public int getId() {
+                if (replace.compareAndSet(true, false)) {
+                    // Reproduce a roster change between two lookups without a timing race.
+                    team.clear();
+                    team.add(this);
+                    team.add(target);
+                }
+                return super.getId();
+            }
+        });
+        team.add(target);
+        replace.set(true);
+        var event = new ScriptArgs(88, EventType.EVENT_LEAVE_REGION)
+                .setTargetEntityId(target.getId());
+        var ctx = new SceneCallContext(ScriptLoader.getScriptLibLua(), scene, 88, event);
+        assertFalse(replace.get());
+        assertEquals(guest.getUid(), ctx.get("uid").checkint());
+    }
 }
