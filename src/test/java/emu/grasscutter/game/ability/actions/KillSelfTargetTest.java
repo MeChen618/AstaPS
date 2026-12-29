@@ -9,20 +9,25 @@ import emu.grasscutter.data.binout.AbilityData;
 import emu.grasscutter.data.binout.AbilityModifier.AbilityModifierAction;
 import emu.grasscutter.data.excels.GadgetData;
 import emu.grasscutter.game.ability.Ability;
+import emu.grasscutter.game.ability.AbilityManager;
 import emu.grasscutter.game.entity.EntityGadget;
 import emu.grasscutter.game.entity.GameEntity;
 import emu.grasscutter.game.props.SceneType;
 import emu.grasscutter.game.world.Position;
 import emu.grasscutter.game.world.TestWorld;
+import emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry;
 import emu.grasscutter.net.proto.VisionTypeOuterClass.VisionType;
 import emu.grasscutter.utils.JsonUtils;
 import java.util.*;
+import java.util.concurrent.CountDownLatch;
+import java.util.concurrent.TimeUnit;
 import org.junit.jupiter.api.*;
 import org.junit.jupiter.api.extension.ExtendWith;
 
 @ExtendWith(ServerResourceFixture.class)
 final class KillSelfTargetTest {
     private static final int ID = 7099001;
+    private final CountDownLatch death = new CountDownLatch(1);
     private final List<GameEntity> killed = new ArrayList<>();
     private final List<GameEntity> removed = new ArrayList<>();
     private final AbilityModifierAction action = new AbilityModifierAction();
@@ -37,6 +42,7 @@ final class KillSelfTargetTest {
             @Override public void killEntity(GameEntity target, int attackerId) {
                 killed.add(target);
                 getEntities().remove(target.getId());
+                death.countDown();
             }
             @Override public void removeEntity(GameEntity target, VisionType vision) {
                 removed.add(target);
@@ -172,6 +178,42 @@ final class KillSelfTargetTest {
         action.otherTargets = Map.of("$type", "SelectTargetsByChildren", "configID", ID, "topLimit", 1);
         invoke(caster);
         assertEquals(List.of(live), killed);
+    }
+
+    private void dispatch(int targetId) {
+        var player = scene.getWorld().getHost();
+        player.setScene(scene);
+        action.type = AbilityModifierAction.Type.KillSelf;
+        var data = new AbilityData();
+        data.abilityName = "CleanupDispatchTest";
+        var ability = new Ability(data, caster, null);
+        data.localIdToAction.put(7, action);
+        caster.getInstancedAbilities().add(ability);
+        var request = AbilityInvokeEntry.newBuilder().setEntityId(caster.getId());
+        request.getHeadBuilder().setInstancedAbilityId(caster.getInstancedAbilities().size())
+                .setLocalId(7).setTargetId(targetId);
+        new AbilityManager(player).handleServerInvoke(request.build());
+    }
+
+    @Test
+    void replayOfMissingTargetDoesNotBecomeOwnerCleanup() throws Exception {
+        var child = spawn(caster);
+        var sibling = spawn(caster);
+        dispatch(child.getId());
+        assertTrue(death.await(5, TimeUnit.SECONDS));
+        assertEquals(List.of(child), killed);
+        dispatch(child.getId());
+        // Dispatch writes this synchronously before queuing an action on a resolved target.
+        assertNull(caster.getDetailAbilityInfo());
+        assertSame(sibling, scene.getEntityById(sibling.getId()));
+    }
+
+    @Test
+    void zeroTargetStillSelectsFromOwner() throws Exception {
+        var child = spawn(caster);
+        dispatch(0);
+        assertTrue(death.await(5, TimeUnit.SECONDS));
+        assertEquals(List.of(child), killed);
     }
 
     @Test
