@@ -71,7 +71,13 @@ public class SceneScriptManager {
     /** Native ley-line Lua events for the same Group execute in emission order. */
     private final Map<Integer, CompletableFuture<Void>> sequencedGroupEvents = new HashMap<>();
 
-    private final Map<String, AtomicInteger> triggerInvocations;
+    private record TriggerKey(int groupId, String name) {
+        static TriggerKey of(SceneTrigger trigger) {
+            return new TriggerKey(trigger.getCurrentGroup().id, trigger.getName());
+        }
+    }
+
+    private final Map<TriggerKey, AtomicInteger> triggerInvocations;
     private final Map<Integer, EntityRegion> regions; // <EntityId-Region>
     private final Map<Integer, SceneGroup> sceneGroups;
     private final Map<Integer, SceneGroupInstance> sceneGroupsInstances;
@@ -140,14 +146,25 @@ public class SceneScriptManager {
     }
 
     public int getTriggerInvocationCount(String name) {
-        var count = triggerInvocations.get(name);
+        // Legacy callers have no group context. Never attribute an ambiguous count.
+        AtomicInteger match = null;
+        for (var entry : triggerInvocations.entrySet()) {
+            if (!entry.getKey().name().equals(name)) continue;
+            if (match != null) return 0;
+            match = entry.getValue();
+        }
+        return match == null ? 0 : match.get();
+    }
+
+    public int getTriggerInvocationCount(SceneTrigger trigger) {
+        var count = triggerInvocations.get(TriggerKey.of(trigger));
         return count == null ? 0 : count.get();
     }
 
     public void restoreTriggerInvocation(SceneTrigger trigger, int count) {
         if (count < 0) throw new IllegalArgumentException("Negative trigger invocation count");
         registerTrigger(trigger);
-        triggerInvocations.get(trigger.getName()).set(count);
+        triggerInvocations.get(TriggerKey.of(trigger)).set(count);
     }
 
     public Set<Integer> getRegisteredRegionConfigs(int groupId) {
@@ -216,7 +233,7 @@ public class SceneScriptManager {
     }
 
     public void registerTrigger(SceneTrigger trigger) {
-        this.triggerInvocations.put(trigger.getName(), new AtomicInteger(0));
+        this.triggerInvocations.put(TriggerKey.of(trigger), new AtomicInteger(0));
         this.getTriggersByEvent(trigger.getEvent()).add(trigger);
         Grasscutter.getLogger()
                 .trace(
@@ -1361,7 +1378,7 @@ public class SceneScriptManager {
             // A trigger registered before this manager saw it has no counter yet
             var invocationsCounter =
                     triggerInvocations.computeIfAbsent(
-                            trigger.getName(), name -> new AtomicInteger());
+                            TriggerKey.of(trigger), key -> new AtomicInteger());
             var invocations = invocationsCounter.incrementAndGet();
             Grasscutter.getLogger().trace("Call Action Trigger {}", trigger.getAction());
 
