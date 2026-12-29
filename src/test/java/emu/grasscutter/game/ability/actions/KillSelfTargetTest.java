@@ -5,8 +5,10 @@ import static org.junit.jupiter.api.Assertions.*;
 import com.google.protobuf.ByteString;
 import emu.grasscutter.ServerResourceFixture;
 import emu.grasscutter.data.GameData;
+import emu.grasscutter.data.binout.AbilityData;
 import emu.grasscutter.data.binout.AbilityModifier.AbilityModifierAction;
 import emu.grasscutter.data.excels.GadgetData;
+import emu.grasscutter.game.ability.Ability;
 import emu.grasscutter.game.entity.EntityGadget;
 import emu.grasscutter.game.entity.GameEntity;
 import emu.grasscutter.game.props.SceneType;
@@ -118,6 +120,58 @@ final class KillSelfTargetTest {
         runAction();
         assertEquals(1, killed.size());
         assertNotSame(caster, killed.get(0));
+    }
+
+    private void invoke(GameEntity resolvedTarget) {
+        var data = new AbilityData();
+        data.abilityName = "ChildCleanupTest";
+        var ability = new Ability(data, caster, null);
+        new ActionKillSelf().execute(ability, action, ByteString.EMPTY, resolvedTarget);
+    }
+
+    @Test
+    void clientSelectedChildDoesNotExpandToSiblingsOrDescendants() {
+        var child = spawn(caster);
+        spawn(caster);
+        spawn(child);
+        invoke(child);
+        invoke(child);
+        assertEquals(List.of(child), killed);
+    }
+
+    @Test
+    void aForeignTargetCannotBecomeTheRootOfASecondSelection() {
+        var foreign = spawn(null);
+        spawn(foreign);
+        invoke(foreign);
+        assertTrue(killed.isEmpty());
+    }
+
+    @Test
+    void resolvedDisappearanceRequiresMatchingConfigAndLiveOwnerLink() {
+        var child = spawn(caster);
+        action.killSelfType = "Disappear";
+        action.otherTargets = Map.of("$type", "SelectTargetsByChildren", "configID", ID + 1);
+        invoke(child);
+        assertTrue(removed.isEmpty());
+        action.otherTargets = Map.of("$type", "SelectTargetsByChildren", "configID", ID);
+        invoke(child);
+        invoke(child);
+        assertEquals(List.of(child), removed);
+        assertTrue(killed.isEmpty());
+    }
+
+    @Test
+    void limitSkipsRemovedAndReassignedEntriesBeforeCounting() {
+        var stale = spawn(caster);
+        scene.getEntities().remove(stale.getId());
+        caster.getChildren().add(stale);
+        caster.getChildren().add(spawn(spawn(null)));
+        var live = spawn(caster);
+        caster.getChildren().add(live);
+        action.otherTargets = Map.of("$type", "SelectTargetsByChildren", "configID", ID, "topLimit", 1);
+        invoke(caster);
+        assertEquals(List.of(live), killed);
     }
 
     @Test
