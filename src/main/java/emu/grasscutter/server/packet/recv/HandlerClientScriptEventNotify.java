@@ -19,6 +19,7 @@ public class HandlerClientScriptEventNotify extends PacketHandler {
         val scriptManager = session.getPlayer().getScene().getScriptManager();
         val args =
                 new ScriptArgs(0, data.getEventType())
+                        .setCallerUid(session.getPlayer().getUid())
                         .setSourceEntityId(data.getSourceEntityId())
                         .setTargetEntityId(data.getTargetEntityId());
 

@@ -34,7 +34,7 @@ final class SceneCallContext extends LuaUserdata {
 
     private int resolvePlayer(Scene scene, ScriptArgs event) {
         var members = scene.getPlayers();
-        if (event != null && event.type == EventType.EVENT_CLIENT_EXECUTE) {
+        if (event != null && (event.getCallerUid() != 0 || event.type == EventType.EVENT_CLIENT_EXECUTE)) {
             // The session identifies the caller. The reported entities may belong to other players.
             for (var member : members) {
                 if (member.getUid() == event.getCallerUid() && member.getScene() == scene)
@@ -54,7 +54,16 @@ final class SceneCallContext extends LuaUserdata {
         if (target != 0 && event != null
                 && (event.type == EventType.EVENT_ENTER_REGION
                         || event.type == EventType.EVENT_LEAVE_REGION)
-                && !scene.getEntities().containsKey(target)) return 0;
+                && !scene.getEntities().containsKey(target)) {
+            // An avatar swap removes the old entity, but its owner may still be in the scene.
+            for (var member : members) {
+                if (member.getScene() != scene || member.getTeamManager() == null) continue;
+                for (var avatar : member.getTeamManager().getActiveTeam()) {
+                    if (avatar != null && avatar.getId() == target) return member.getUid();
+                }
+            }
+            return 0;
+        }
         var snapshot = members.toArray(Player[]::new);
         return snapshot.length == 1 && snapshot[0].getScene() == scene ? snapshot[0].getUid() : 0;
     }

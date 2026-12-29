@@ -11,6 +11,15 @@ import emu.grasscutter.game.world.TestWorld;
 import emu.grasscutter.game.avatar.Avatar;
 import emu.grasscutter.game.entity.EntityAvatar;
 import emu.grasscutter.game.player.Player;
+import emu.grasscutter.game.player.TeamManager;
+import emu.grasscutter.game.world.Scene;
+import emu.grasscutter.net.proto.ClientScriptEventNotifyOuterClass.ClientScriptEventNotify;
+import emu.grasscutter.scripts.constants.EventType;
+import emu.grasscutter.server.game.GameSession;
+import emu.grasscutter.server.packet.recv.HandlerClientScriptEventNotify;
+import java.util.concurrent.CompletableFuture;
+import java.util.concurrent.Future;
+import java.util.concurrent.atomic.AtomicReference;
 import emu.grasscutter.scripts.data.SceneGroup;
 import emu.grasscutter.scripts.data.ScriptArgs;
 import org.luaj.vm2.lib.TwoArgFunction;
@@ -50,7 +59,9 @@ final class SceneCallContextTest {
     }
 
     private static final class Recipient extends TestWorld.TestPlayer {
+        private final TeamManager team = new TeamManager(this);
         Recipient(int uid) { setUid(uid); }
+        @Override public TeamManager getTeamManager() { return team; }
     }
 
     private LuaValue context(int group, int source, int target) {
@@ -112,7 +123,7 @@ final class SceneCallContextTest {
     void delayedRegionExitDoesNotBecomeAnEventForTheRemainingHost() {
         int departed = avatar(guest);
         scene.getEntities().remove(departed);
-        var event = new ScriptArgs(87, emu.grasscutter.scripts.constants.EventType.EVENT_LEAVE_REGION)
+        var event = new ScriptArgs(87, EventType.EVENT_LEAVE_REGION)
                 .setTargetEntityId(departed);
         var call = new SceneCallContext(ScriptLoader.getScriptLibLua(), scene, 87, event);
         assertEquals(0, call.get("uid").checkint());
@@ -128,11 +139,51 @@ final class SceneCallContextTest {
     @Test
     void clientEventsUseTheCurrentSessionParticipantEvenIfTheTargetIsTheHost() {
         scene.getPlayers().add(guest);
-        var event = new ScriptArgs(89, emu.grasscutter.scripts.constants.EventType.EVENT_CLIENT_EXECUTE)
+        var event = new ScriptArgs(89, EventType.EVENT_CLIENT_EXECUTE)
                 .setTargetEntityId(avatar(host)).setCallerUid(guest.getUid());
         var receiver = ScriptLoader.getScriptLibLua();
         assertEquals(guest.getUid(), new SceneCallContext(receiver, scene, 89, event).get("uid").checkint());
         scene.getPlayers().remove(guest);
         assertEquals(0, new SceneCallContext(receiver, scene, 89, event).get("uid").checkint());
+    }
+
+    @Test
+    void aQueuedRegionEventSurvivesAnAvatarSwapButNotDeparture() {
+        scene.getPlayers().add(guest);
+        int oldId = avatar(guest);
+        var previous = (EntityAvatar) scene.getEntities().remove(oldId);
+        guest.getTeamManager().getActiveTeam().add(previous);
+        var receiver = ScriptLoader.getScriptLibLua();
+        for (var type : new int[] {EventType.EVENT_ENTER_REGION, EventType.EVENT_LEAVE_REGION}) {
+            var event = new ScriptArgs(90, type).setTargetEntityId(oldId);
+            assertEquals(7002, new SceneCallContext(receiver, scene, 90, event).get("uid").checkint());
+            scene.getPlayers().remove(guest);
+            assertEquals(0, new SceneCallContext(receiver, scene, 90, event).get("uid").checkint());
+            scene.getPlayers().add(guest);
+        }
+    }
+
+    @Test
+    void clientNotifyPreservesThePlayerWhoSentIt() throws Exception {
+        scene.getPlayers().add(guest);
+        var captured = new AtomicReference<ScriptArgs>();
+        var scripts = new SceneScriptManager(scene) {
+            @Override public Future<?> callEvent(ScriptArgs args) {
+                captured.set(args);
+                return CompletableFuture.completedFuture(null);
+            }
+        };
+        var field = Scene.class.getDeclaredField("scriptManager");
+        field.setAccessible(true);
+        field.set(scene, scripts);
+        var session = new GameSession(null);
+        session.setPlayer(guest);
+        var payload = ClientScriptEventNotify.newBuilder()
+                .setEventType(EventType.EVENT_CLIENT_EXECUTE)
+                .setTargetEntityId(avatar(host)).build().toByteArray();
+        new HandlerClientScriptEventNotify().handle(session, new byte[0], payload);
+        assertEquals(7002, captured.get().getCallerUid());
+        var ctx = new SceneCallContext(ScriptLoader.getScriptLibLua(), scene, 0, captured.get());
+        assertEquals(7002, ctx.get("uid").checkint());
     }
 }
