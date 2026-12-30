@@ -1268,6 +1268,8 @@ public class SceneScriptManager {
                                         .collect(Collectors.toSet());
                         default ->
                                 this.getTriggersByEvent(eventType).stream()
+                                        .filter(t -> !(params instanceof ReviewedQuestEvent reviewed)
+                                                || reviewed.accepts(getScene(), t))
                                         .filter(t ->
                                                 params.getGroupId() == 0
                                                         || t.getCurrentGroup().id

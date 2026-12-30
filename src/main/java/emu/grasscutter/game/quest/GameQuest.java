@@ -31,6 +31,7 @@ public class GameQuest {
     @Getter private int mainQuestId;
     @Getter @Setter public QuestState state;
 
+    @Transient @Getter private volatile long activationSerial;
     @Getter @Setter private int startTime;
     @Getter @Setter private int acceptTime;
     @Getter @Setter private int finishTime;
@@ -63,6 +64,8 @@ public class GameQuest {
 
     public void start() {
         if (!this.getMainQuest().prepareRewardIndexActions(this.questData.getBeginExec())) return;
+        boolean firstStart = state == QuestState.QUEST_STATE_UNSTARTED;
+        if (firstStart) activationSerial++;
         this.acceptTime = Utils.getCurrentSeconds();
         this.startTime = this.acceptTime;
         var world = getOwner() == null ? null : getOwner().getWorld();
@@ -119,6 +122,7 @@ public class GameQuest {
         this.triggerStateEvents();
 
         this.executeActions(this.questData.getBeginExec());
+        if (firstStart) emu.grasscutter.scripts.ReviewedQuestEvent.onStart(this);
         this.getOwner().getQuestManager().checkQuestAlreadyFulfilled(this);
         MondstadtStoryQuestSupport.enableDungeonEntry(this);
         AmberFlightExamSupport.ensure(this);
@@ -328,6 +332,7 @@ public class GameQuest {
         }
 
         this.executeActions(this.questData.getFinishExec());
+        emu.grasscutter.scripts.ReviewedQuestEvent.onFinish(this);
         // Some subQuests have conditions that subQuests are finished (even from different
         // MainQuests)
         this.getOwner()
