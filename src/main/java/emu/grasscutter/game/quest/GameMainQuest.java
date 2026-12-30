@@ -777,6 +777,11 @@ public class GameMainQuest {
                             || type == QuestContent.QUEST_CONTENT_QUEST_STATE_NOT_EQUAL;
             if (!liveState && !matchesContentEvent(type, event)) continue;
             boolean satisfied = system.triggerContent(quest, condition, paramStr, params);
+            if (satisfied && type == QuestContent.QUEST_CONTENT_INTERACT_GADGET
+                    && condition.getCount() > 1 && progress[i] != 1) {
+                satisfied = quest.recordGadgetInteraction(progress, i, condition);
+                changed = true; // Save partial counts even before the completion flag changes.
+            }
             if (liveState) {
                 int previous = progress[i];
                 QuestProgress.recordCurrent(progress, i, satisfied);

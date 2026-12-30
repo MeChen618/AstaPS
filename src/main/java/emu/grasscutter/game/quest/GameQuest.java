@@ -39,6 +39,8 @@ public class GameQuest {
 
     @Getter private int[] finishProgressList;
     @Getter private int[] failProgressList;
+    // Optional on older saves. The progress arrays must remain binary for LogicType.
+    private Map<String, Integer> gadgetInteractions;
     @Transient @Getter private Map<String, TriggerExcelConfigData> triggerData;
     @Getter private Map<String, Boolean> triggers;
     private transient Bindings bindings;
@@ -168,6 +170,12 @@ public class GameQuest {
 
         // An older save may have a different number of condition slots.
         // Positional flags cannot be safely mapped when the 7.1 definition changed.
+        if (gadgetInteractions != null) {
+            if (finishProgressList == null || finishProgressList.length != config.getFinishCond().size())
+                gadgetInteractions.keySet().removeIf(key -> key.startsWith("finish:"));
+            if (failProgressList == null || failProgressList.length != config.getFailCond().size())
+                gadgetInteractions.keySet().removeIf(key -> key.startsWith("fail:"));
+        }
         this.finishProgressList =
                 reconcileProgress(this.finishProgressList, config.getFinishCond().size());
         this.failProgressList =
@@ -187,7 +195,18 @@ public class GameQuest {
         failProgressList[index] = value;
     }
 
+    boolean recordGadgetInteraction(int[] progress, int slot, QuestData.QuestContentCondition condition) {
+        if (gadgetInteractions == null) gadgetInteractions = new HashMap<>();
+        String key = (progress == failProgressList ? "fail:" : "finish:")
+                + slot + ":" + condition.getParam()[0] + ":" + condition.getCount();
+        int count = gadgetInteractions.merge(key, 1, Integer::sum);
+        if (count < condition.getCount()) return false;
+        gadgetInteractions.remove(key);
+        return true;
+    }
+
     public boolean clearProgress(boolean notifyDelete) {
+        gadgetInteractions = null;
         LiyueRescuePlotRecovery.clearReportForRollback(this);
         if (getMainQuestId() == 1008 && getSubQuestId() == 100808)
             getMainQuest().setLiyueAmberSuite(0);
