@@ -942,6 +942,7 @@ public final class QuestManager extends BasePlayerManager {
                         ? questsAtOrBelowAdventureRank(player.getLevel())
                         : GameData.getQuestDataByConditions(condType, params[0], paramStr);
         if (potentialQuests == null || potentialQuests.isEmpty()) {
+            WorldQuestContinuations.afterEvent(this, condType, params);
             return;
         }
 
@@ -1011,6 +1012,7 @@ public final class QuestManager extends BasePlayerManager {
             }
         });
         LiyueDainsleifEntrySupport.onConditionEvent(this, condType, params);
+        WorldQuestContinuations.afterEvent(this, condType, params);
     }
 
     public boolean wasSubQuestStarted(QuestData questData) {
