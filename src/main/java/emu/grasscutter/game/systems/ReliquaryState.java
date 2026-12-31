@@ -17,6 +17,7 @@ public final class ReliquaryState {
     public Set<Integer> enabledOptions = new HashSet<>(), disabledSets = new HashSet<>();
     public Map<Integer, List<LockScheme>> schemes = new HashMap<>();
     public Map<String, Wear> wear = new HashMap<>();
+    public Set<String> wearCustomized = new HashSet<>();
     public Map<Integer, List<Integer>> filters = new LinkedHashMap<>();
     public Map<Integer, AvatarFilter> avatarFilters = new HashMap<>();
     public Pending pending;
@@ -24,6 +25,45 @@ public final class ReliquaryState {
 
     static String wearKey(int avatar, int element, int index) {
         return avatar + ":" + element + ":" + index;
+    }
+
+    static String wearAvatarKey(int avatar, int element) {
+        return avatar + ":" + element;
+    }
+
+    boolean hasSavedWear(int avatar, int element) {
+        return wear.values().stream().anyMatch(v -> v.avatarId == avatar && v.element == element);
+    }
+
+    List<Wear> effectiveWear(
+            int avatar, int element, Map<String, List<Wear>> defaults) {
+        if (hasSavedWear(avatar, element)
+                || wearCustomized.contains(wearAvatarKey(avatar, element))) {
+            return wear.values().stream()
+                    .filter(v -> v.avatarId == avatar && v.element == element)
+                    .sorted(Comparator.comparingInt(v -> v.index))
+                    .toList();
+        }
+        return defaults.getOrDefault(wearAvatarKey(avatar, element), List.of()).stream()
+                .sorted(Comparator.comparingInt(v -> v.index))
+                .toList();
+    }
+
+    /**
+     * Copies bundled default wear schemes into per-player state on first edit or delete so
+     * untouched sibling slots are preserved and deleted defaults never resurrect.
+     */
+    void materializeDefaultWear(
+            int avatar, int element, Map<String, List<Wear>> defaults) {
+        String avatarKey = wearAvatarKey(avatar, element);
+        if (wearCustomized.contains(avatarKey) || hasSavedWear(avatar, element)) {
+            wearCustomized.add(avatarKey);
+            return;
+        }
+        for (var preset : defaults.getOrDefault(avatarKey, List.of())) {
+            wear.put(wearKey(avatar, element, preset.index), preset.copy());
+        }
+        wearCustomized.add(avatarKey);
     }
 
     void deleteWear(int avatar, int element, int index) {
@@ -174,6 +214,19 @@ public final class ReliquaryState {
             v.append = new ArrayList<>(p.getSubPriorityAppendPropTypeListList());
             for (var pair : p.getMainPropTypeMapList())
                 v.mainBySlot.put(pair.getKey(), pair.getValue());
+            return v;
+        }
+
+        Wear copy() {
+            var v = new Wear();
+            v.avatarId = avatarId;
+            v.element = element;
+            v.index = index;
+            v.all = all;
+            v.sets = new ArrayList<>(sets);
+            v.main = new ArrayList<>(main);
+            v.append = new ArrayList<>(append);
+            v.mainBySlot = new LinkedHashMap<>(mainBySlot);
             return v;
         }
 

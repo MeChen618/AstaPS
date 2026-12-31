@@ -1,0 +1,3114 @@
+{
+  "10000002:5": [
+    {
+      "avatarId": 10000002,
+      "element": 5,
+      "index": 0,
+      "all": false,
+      "sets": [
+        14001
+      ],
+      "main": [
+        22,
+        6,
+        23
+      ],
+      "append": [
+        20
+      ],
+      "mainBySlot": {
+        "3": 6,
+        "4": 46,
+        "5": 22
+      }
+    }
+  ],
+  "10000003:7": [
+    {
+      "avatarId": 10000003,
+      "element": 7,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15002
+      ],
+      "main": [
+        6,
+        23
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 6,
+        "4": 6,
+        "5": 26
+      }
+    },
+    {
+      "avatarId": 10000003,
+      "element": 7,
+      "index": 1,
+      "all": false,
+      "sets": [
+        15002
+      ],
+      "main": [
+        6,
+        23
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 23,
+        "4": 6,
+        "5": 26
+      }
+    }
+  ],
+  "10000006:4": [
+    {
+      "avatarId": 10000006,
+      "element": 4,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15005
+      ],
+      "main": [
+        20,
+        22,
+        28
+      ],
+      "append": [
+        23
+      ],
+      "mainBySlot": {
+        "3": 28,
+        "4": 41,
+        "5": 20
+      }
+    }
+  ],
+  "10000014:2": [
+    {
+      "avatarId": 10000014,
+      "element": 2,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15022
+      ],
+      "main": [
+        3
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 3,
+        "4": 3,
+        "5": 26
+      }
+    }
+  ],
+  "10000015:5": [
+    {
+      "avatarId": 10000015,
+      "element": 5,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15020
+      ],
+      "main": [
+        20,
+        22,
+        6
+      ],
+      "append": [
+        23
+      ],
+      "mainBySlot": {
+        "3": 6,
+        "4": 46,
+        "5": 20
+      }
+    }
+  ],
+  "10000016:1": [
+    {
+      "avatarId": 10000016,
+      "element": 1,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15039
+      ],
+      "main": [
+        20,
+        22,
+        28
+      ],
+      "append": [
+        6
+      ],
+      "mainBySlot": {
+        "3": 6,
+        "4": 40,
+        "5": 20
+      }
+    },
+    {
+      "avatarId": 10000016,
+      "element": 1,
+      "index": 1,
+      "all": false,
+      "sets": [
+        15039
+      ],
+      "main": [
+        20,
+        22,
+        28
+      ],
+      "append": [
+        6
+      ],
+      "mainBySlot": {
+        "3": 28,
+        "4": 40,
+        "5": 20
+      }
+    }
+  ],
+  "10000020:4": [
+    {
+      "avatarId": 10000020,
+      "element": 4,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15018
+      ],
+      "main": [
+        20,
+        22,
+        6
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 6,
+        "4": 30,
+        "5": 20
+      }
+    }
+  ],
+  "10000021:1": [
+    {
+      "avatarId": 10000021,
+      "element": 1,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15003
+      ],
+      "main": [
+        20,
+        22,
+        6
+      ],
+      "append": [
+        28
+      ],
+      "mainBySlot": {
+        "3": 28,
+        "4": 40,
+        "5": 20
+      }
+    },
+    {
+      "avatarId": 10000021,
+      "element": 1,
+      "index": 1,
+      "all": false,
+      "sets": [
+        15003
+      ],
+      "main": [
+        20,
+        22,
+        6
+      ],
+      "append": [
+        28
+      ],
+      "mainBySlot": {
+        "3": 6,
+        "4": 40,
+        "5": 20
+      }
+    }
+  ],
+  "10000022:7": [
+    {
+      "avatarId": 10000022,
+      "element": 7,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15002
+      ],
+      "main": [
+        28,
+        23
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 28,
+        "4": 28,
+        "5": 28
+      }
+    }
+  ],
+  "10000023:1": [
+    {
+      "avatarId": 10000023,
+      "element": 1,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15020
+      ],
+      "main": [
+        23,
+        20,
+        22
+      ],
+      "append": [
+        28
+      ],
+      "mainBySlot": {
+        "3": 23,
+        "4": 40,
+        "5": 20
+      }
+    }
+  ],
+  "10000024:4": [
+    {
+      "avatarId": 10000024,
+      "element": 4,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15020
+      ],
+      "main": [
+        20,
+        22,
+        23
+      ],
+      "append": [
+        6
+      ],
+      "mainBySlot": {
+        "3": 23,
+        "4": 41,
+        "5": 20
+      }
+    },
+    {
+      "avatarId": 10000024,
+      "element": 4,
+      "index": 1,
+      "all": false,
+      "sets": [
+        15020
+      ],
+      "main": [
+        20,
+        22,
+        23
+      ],
+      "append": [
+        6
+      ],
+      "mainBySlot": {
+        "3": 6,
+        "4": 41,
+        "5": 20
+      }
+    }
+  ],
+  "10000025:2": [
+    {
+      "avatarId": 10000025,
+      "element": 2,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15020
+      ],
+      "main": [
+        20,
+        22,
+        23
+      ],
+      "append": [
+        6
+      ],
+      "mainBySlot": {
+        "3": 6,
+        "4": 42,
+        "5": 20
+      }
+    },
+    {
+      "avatarId": 10000025,
+      "element": 2,
+      "index": 1,
+      "all": false,
+      "sets": [
+        15020
+      ],
+      "main": [
+        20,
+        22,
+        23
+      ],
+      "append": [
+        6
+      ],
+      "mainBySlot": {
+        "3": 23,
+        "4": 42,
+        "5": 20
+      }
+    }
+  ],
+  "10000026:7": [
+    {
+      "avatarId": 10000026,
+      "element": 7,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15039
+      ],
+      "main": [
+        20,
+        22,
+        6
+      ],
+      "append": [
+        23
+      ],
+      "mainBySlot": {
+        "3": 6,
+        "4": 44,
+        "5": 20
+      }
+    }
+  ],
+  "10000027:8": [
+    {
+      "avatarId": 10000027,
+      "element": 8,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15034
+      ],
+      "main": [
+        20,
+        22,
+        6
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 6,
+        "4": 45,
+        "5": 20
+      }
+    }
+  ],
+  "10000029:1": [
+    {
+      "avatarId": 10000029,
+      "element": 1,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15044
+      ],
+      "main": [
+        20,
+        22,
+        6
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 6,
+        "4": 40,
+        "5": 20
+      }
+    }
+  ],
+  "10000030:8": [
+    {
+      "avatarId": 10000030,
+      "element": 8,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15017
+      ],
+      "main": [
+        3,
+        23
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 3,
+        "4": 3,
+        "5": 3
+      }
+    },
+    {
+      "avatarId": 10000030,
+      "element": 8,
+      "index": 1,
+      "all": false,
+      "sets": [
+        15017
+      ],
+      "main": [
+        20,
+        22,
+        3
+      ],
+      "append": [
+        6,
+        23
+      ],
+      "mainBySlot": {
+        "3": 3,
+        "4": 45,
+        "5": 20
+      }
+    }
+  ],
+  "10000031:4": [
+    {
+      "avatarId": 10000031,
+      "element": 4,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15032
+      ],
+      "main": [
+        20,
+        22,
+        6
+      ],
+      "append": [
+        28
+      ],
+      "mainBySlot": {
+        "3": 6,
+        "4": 41,
+        "5": 20
+      }
+    }
+  ],
+  "10000032:1": [
+    {
+      "avatarId": 10000032,
+      "element": 1,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15007
+      ],
+      "main": [
+        23,
+        3
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 23,
+        "4": 3,
+        "5": 26
+      }
+    }
+  ],
+  "10000033:2": [
+    {
+      "avatarId": 10000033,
+      "element": 2,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15029
+      ],
+      "main": [
+        20,
+        22,
+        6
+      ],
+      "append": [
+        28
+      ],
+      "mainBySlot": {
+        "3": 6,
+        "4": 42,
+        "5": 20
+      }
+    }
+  ],
+  "10000034:8": [
+    {
+      "avatarId": 10000034,
+      "element": 8,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15021
+      ],
+      "main": [
+        20,
+        22,
+        9
+      ],
+      "append": [
+        23
+      ],
+      "mainBySlot": {
+        "3": 9,
+        "4": 45,
+        "5": 20
+      }
+    }
+  ],
+  "10000035:5": [
+    {
+      "avatarId": 10000035,
+      "element": 5,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15022
+      ],
+      "main": [
+        6,
+        23
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 6,
+        "4": 6,
+        "5": 26
+      }
+    }
+  ],
+  "10000036:5": [
+    {
+      "avatarId": 10000036,
+      "element": 5,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15020
+      ],
+      "main": [
+        20,
+        22,
+        6
+      ],
+      "append": [
+        23
+      ],
+      "mainBySlot": {
+        "3": 6,
+        "4": 46,
+        "5": 20
+      }
+    }
+  ],
+  "10000037:5": [
+    {
+      "avatarId": 10000037,
+      "element": 5,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15003
+      ],
+      "main": [
+        20,
+        22,
+        28
+      ],
+      "append": [
+        6
+      ],
+      "mainBySlot": {
+        "3": 28,
+        "4": 46,
+        "5": 20
+      }
+    }
+  ],
+  "10000038:8": [
+    {
+      "avatarId": 10000038,
+      "element": 8,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15032
+      ],
+      "main": [
+        20,
+        22,
+        9
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 9,
+        "4": 45,
+        "5": 20
+      }
+    }
+  ],
+  "10000039:5": [
+    {
+      "avatarId": 10000039,
+      "element": 5,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15007
+      ],
+      "main": [
+        3,
+        23
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 3,
+        "4": 3,
+        "5": 3
+      }
+    }
+  ],
+  "10000041:2": [
+    {
+      "avatarId": 10000041,
+      "element": 2,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15007
+      ],
+      "main": [
+        23,
+        20,
+        22
+      ],
+      "append": [
+        6
+      ],
+      "mainBySlot": {
+        "3": 23,
+        "4": 42,
+        "5": 20
+      }
+    }
+  ],
+  "10000042:4": [
+    {
+      "avatarId": 10000042,
+      "element": 4,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15005
+      ],
+      "main": [
+        20,
+        22,
+        28
+      ],
+      "append": [
+        6
+      ],
+      "mainBySlot": {
+        "3": 6,
+        "4": 41,
+        "5": 20
+      }
+    },
+    {
+      "avatarId": 10000042,
+      "element": 4,
+      "index": 1,
+      "all": false,
+      "sets": [
+        15031
+      ],
+      "main": [
+        20,
+        22,
+        28
+      ],
+      "append": [
+        6
+      ],
+      "mainBySlot": {
+        "3": 6,
+        "4": 41,
+        "5": 22
+      }
+    }
+  ],
+  "10000043:7": [
+    {
+      "avatarId": 10000043,
+      "element": 7,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15002
+      ],
+      "main": [
+        28,
+        23
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 28,
+        "4": 28,
+        "5": 28
+      }
+    }
+  ],
+  "10000044:1": [
+    {
+      "avatarId": 10000044,
+      "element": 1,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15018,
+        15008
+      ],
+      "main": [
+        20,
+        22,
+        6
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 6,
+        "4": 30,
+        "5": 22
+      }
+    }
+  ],
+  "10000045:5": [
+    {
+      "avatarId": 10000045,
+      "element": 5,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15020
+      ],
+      "main": [
+        20,
+        22,
+        23
+      ],
+      "append": [
+        6
+      ],
+      "mainBySlot": {
+        "3": 6,
+        "4": 46,
+        "5": 20
+      }
+    },
+    {
+      "avatarId": 10000045,
+      "element": 5,
+      "index": 1,
+      "all": false,
+      "sets": [
+        15020
+      ],
+      "main": [
+        20,
+        22,
+        23
+      ],
+      "append": [
+        6
+      ],
+      "mainBySlot": {
+        "3": 23,
+        "4": 46,
+        "5": 20
+      }
+    }
+  ],
+  "10000046:1": [
+    {
+      "avatarId": 10000046,
+      "element": 1,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15006
+      ],
+      "main": [
+        20,
+        22,
+        28
+      ],
+      "append": [
+        3
+      ],
+      "mainBySlot": {
+        "3": 28,
+        "4": 40,
+        "5": 20
+      }
+    },
+    {
+      "avatarId": 10000046,
+      "element": 1,
+      "index": 1,
+      "all": false,
+      "sets": [
+        15006
+      ],
+      "main": [
+        20,
+        22,
+        28
+      ],
+      "append": [
+        3
+      ],
+      "mainBySlot": {
+        "3": 3,
+        "4": 40,
+        "5": 20
+      }
+    }
+  ],
+  "10000047:7": [
+    {
+      "avatarId": 10000047,
+      "element": 7,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15002
+      ],
+      "main": [
+        28,
+        23
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 28,
+        "4": 28,
+        "5": 28
+      }
+    }
+  ],
+  "10000048:1": [
+    {
+      "avatarId": 10000048,
+      "element": 1,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15003
+      ],
+      "main": [
+        20,
+        22,
+        6
+      ],
+      "append": [
+        28
+      ],
+      "mainBySlot": {
+        "3": 6,
+        "4": 40,
+        "5": 20
+      }
+    }
+  ],
+  "10000049:1": [
+    {
+      "avatarId": 10000049,
+      "element": 1,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15019
+      ],
+      "main": [
+        20,
+        22,
+        6
+      ],
+      "append": [
+        28
+      ],
+      "mainBySlot": {
+        "3": 6,
+        "4": 40,
+        "5": 20
+      }
+    }
+  ],
+  "10000050:1": [
+    {
+      "avatarId": 10000050,
+      "element": 1,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15017,
+        15030
+      ],
+      "main": [
+        23,
+        3
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 23,
+        "4": 3,
+        "5": 3
+      }
+    }
+  ],
+  "10000051:5": [
+    {
+      "avatarId": 10000051,
+      "element": 5,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15018
+      ],
+      "main": [
+        20,
+        22,
+        6
+      ],
+      "append": [
+        23
+      ],
+      "mainBySlot": {
+        "3": 6,
+        "4": 30,
+        "5": 20
+      }
+    }
+  ],
+  "10000052:4": [
+    {
+      "avatarId": 10000052,
+      "element": 4,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15020
+      ],
+      "main": [
+        20,
+        22,
+        23
+      ],
+      "append": [
+        6
+      ],
+      "mainBySlot": {
+        "3": 23,
+        "4": 41,
+        "5": 20
+      }
+    },
+    {
+      "avatarId": 10000052,
+      "element": 4,
+      "index": 1,
+      "all": false,
+      "sets": [
+        15020
+      ],
+      "main": [
+        20,
+        22,
+        23
+      ],
+      "append": [
+        6
+      ],
+      "mainBySlot": {
+        "3": 23,
+        "4": 6,
+        "5": 20
+      }
+    }
+  ],
+  "10000053:7": [
+    {
+      "avatarId": 10000053,
+      "element": 7,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15002
+      ],
+      "main": [
+        28,
+        23
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 28,
+        "4": 28,
+        "5": 28
+      }
+    }
+  ],
+  "10000054:2": [
+    {
+      "avatarId": 10000054,
+      "element": 2,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15022
+      ],
+      "main": [
+        3,
+        23
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 3,
+        "4": 42,
+        "5": 26
+      }
+    }
+  ],
+  "10000055:8": [
+    {
+      "avatarId": 10000055,
+      "element": 8,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15007
+      ],
+      "main": [
+        23,
+        9,
+        20
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 23,
+        "4": 9,
+        "5": 20
+      }
+    }
+  ],
+  "10000056:4": [
+    {
+      "avatarId": 10000056,
+      "element": 4,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15020
+      ],
+      "main": [
+        23,
+        20,
+        22
+      ],
+      "append": [
+        6
+      ],
+      "mainBySlot": {
+        "3": 23,
+        "4": 41,
+        "5": 20
+      }
+    }
+  ],
+  "10000057:8": [
+    {
+      "avatarId": 10000057,
+      "element": 8,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15021
+      ],
+      "main": [
+        20,
+        22,
+        9
+      ],
+      "append": [
+        23
+      ],
+      "mainBySlot": {
+        "3": 9,
+        "4": 45,
+        "5": 20
+      }
+    }
+  ],
+  "10000058:4": [
+    {
+      "avatarId": 10000058,
+      "element": 4,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15032
+      ],
+      "main": [
+        20,
+        22,
+        6
+      ],
+      "append": [
+        28
+      ],
+      "mainBySlot": {
+        "3": 6,
+        "4": 41,
+        "5": 20
+      }
+    }
+  ],
+  "10000059:7": [
+    {
+      "avatarId": 10000059,
+      "element": 7,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15002
+      ],
+      "main": [
+        20,
+        22,
+        6
+      ],
+      "append": [
+        28
+      ],
+      "mainBySlot": {
+        "3": 6,
+        "4": 44,
+        "5": 20
+      }
+    }
+  ],
+  "10000060:2": [
+    {
+      "avatarId": 10000060,
+      "element": 2,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15020
+      ],
+      "main": [
+        20,
+        22,
+        3
+      ],
+      "append": [
+        23
+      ],
+      "mainBySlot": {
+        "3": 3,
+        "4": 42,
+        "5": 20
+      }
+    }
+  ],
+  "10000061:3": [
+    {
+      "avatarId": 10000061,
+      "element": 3,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15017,
+        15030
+      ],
+      "main": [
+        3,
+        23
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 3,
+        "4": 3,
+        "5": 3
+      }
+    }
+  ],
+  "10000062:5": [
+    {
+      "avatarId": 10000062,
+      "element": 5,
+      "index": 0,
+      "all": false,
+      "sets": [
+        14001
+      ],
+      "main": [
+        20,
+        22,
+        6
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 6,
+        "4": 46,
+        "5": 20
+      }
+    }
+  ],
+  "10000063:5": [
+    {
+      "avatarId": 10000063,
+      "element": 5,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15001,
+        15019
+      ],
+      "main": [
+        6,
+        23
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 6,
+        "4": 6,
+        "5": 6
+      }
+    }
+  ],
+  "10000064:8": [
+    {
+      "avatarId": 10000064,
+      "element": 8,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15021
+      ],
+      "main": [
+        9,
+        23
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 9,
+        "4": 9,
+        "5": 9
+      }
+    }
+  ],
+  "10000065:4": [
+    {
+      "avatarId": 10000065,
+      "element": 4,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15028
+      ],
+      "main": [
+        28,
+        3
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 28,
+        "4": 28,
+        "5": 28
+      }
+    }
+  ],
+  "10000066:2": [
+    {
+      "avatarId": 10000066,
+      "element": 2,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15024
+      ],
+      "main": [
+        20,
+        22,
+        6
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 6,
+        "4": 42,
+        "5": 20
+      }
+    }
+  ],
+  "10000067:3": [
+    {
+      "avatarId": 10000067,
+      "element": 3,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15025
+      ],
+      "main": [
+        23,
+        20,
+        22
+      ],
+      "append": [
+        28
+      ],
+      "mainBySlot": {
+        "3": 23,
+        "4": 43,
+        "5": 20
+      }
+    }
+  ],
+  "10000068:4": [
+    {
+      "avatarId": 10000068,
+      "element": 4,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15028
+      ],
+      "main": [
+        28,
+        23
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 28,
+        "4": 28,
+        "5": 28
+      }
+    }
+  ],
+  "10000069:3": [
+    {
+      "avatarId": 10000069,
+      "element": 3,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15003
+      ],
+      "main": [
+        20,
+        22,
+        28
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 28,
+        "4": 43,
+        "5": 20
+      }
+    }
+  ],
+  "10000070:2": [
+    {
+      "avatarId": 10000070,
+      "element": 2,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15017,
+        15030
+      ],
+      "main": [
+        3,
+        2,
+        28
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 3,
+        "4": 3,
+        "5": 3
+      }
+    }
+  ],
+  "10000071:4": [
+    {
+      "avatarId": 10000071,
+      "element": 4,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15005
+      ],
+      "main": [
+        20,
+        22,
+        28
+      ],
+      "append": [
+        23
+      ],
+      "mainBySlot": {
+        "3": 28,
+        "4": 41,
+        "5": 20
+      }
+    }
+  ],
+  "10000072:2": [
+    {
+      "avatarId": 10000072,
+      "element": 2,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15007
+      ],
+      "main": [
+        3,
+        23
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 23,
+        "4": 3,
+        "5": 3
+      }
+    }
+  ],
+  "10000073:3": [
+    {
+      "avatarId": 10000073,
+      "element": 3,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15025
+      ],
+      "main": [
+        28,
+        20,
+        22
+      ],
+      "append": [
+        23
+      ],
+      "mainBySlot": {
+        "3": 28,
+        "4": 28,
+        "5": 20
+      }
+    }
+  ],
+  "10000074:5": [
+    {
+      "avatarId": 10000074,
+      "element": 5,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15017
+      ],
+      "main": [
+        3,
+        23
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 3,
+        "4": 3,
+        "5": 3
+      }
+    }
+  ],
+  "10000075:7": [
+    {
+      "avatarId": 10000075,
+      "element": 7,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15027
+      ],
+      "main": [
+        20,
+        22,
+        6
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 6,
+        "4": 44,
+        "5": 20
+      }
+    }
+  ],
+  "10000076:7": [
+    {
+      "avatarId": 10000076,
+      "element": 7,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15017
+      ],
+      "main": [
+        23,
+        20,
+        22
+      ],
+      "append": [
+        6
+      ],
+      "mainBySlot": {
+        "3": 23,
+        "4": 44,
+        "5": 20
+      }
+    }
+  ],
+  "10000077:3": [
+    {
+      "avatarId": 10000077,
+      "element": 3,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15025
+      ],
+      "main": [
+        3,
+        23
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 3,
+        "4": 3,
+        "5": 26
+      }
+    }
+  ],
+  "10000078:3": [
+    {
+      "avatarId": 10000078,
+      "element": 3,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15026
+      ],
+      "main": [
+        20,
+        22,
+        28
+      ],
+      "append": [
+        23
+      ],
+      "mainBySlot": {
+        "3": 28,
+        "4": 43,
+        "5": 20
+      }
+    }
+  ],
+  "10000079:1": [
+    {
+      "avatarId": 10000079,
+      "element": 1,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15030
+      ],
+      "main": [
+        20,
+        22,
+        3
+      ],
+      "append": [
+        6,
+        23
+      ],
+      "mainBySlot": {
+        "3": 3,
+        "4": 40,
+        "5": 20
+      }
+    },
+    {
+      "avatarId": 10000079,
+      "element": 1,
+      "index": 1,
+      "all": false,
+      "sets": [
+        15030
+      ],
+      "main": [
+        20,
+        22,
+        3
+      ],
+      "append": [
+        6,
+        23
+      ],
+      "mainBySlot": {
+        "3": 6,
+        "4": 40,
+        "5": 20
+      }
+    }
+  ],
+  "10000080:5": [
+    {
+      "avatarId": 10000080,
+      "element": 5,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15007
+      ],
+      "main": [
+        23,
+        3
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 23,
+        "4": 3,
+        "5": 26
+      }
+    }
+  ],
+  "10000081:3": [
+    {
+      "avatarId": 10000081,
+      "element": 3,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15026
+      ],
+      "main": [
+        23,
+        28
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 23,
+        "4": 28,
+        "5": 28
+      }
+    }
+  ],
+  "10000082:3": [
+    {
+      "avatarId": 10000082,
+      "element": 3,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15025
+      ],
+      "main": [
+        3,
+        23
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 3,
+        "4": 3,
+        "5": 3
+      }
+    },
+    {
+      "avatarId": 10000082,
+      "element": 3,
+      "index": 1,
+      "all": false,
+      "sets": [
+        15025
+      ],
+      "main": [
+        3,
+        23
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 23,
+        "4": 3,
+        "5": 3
+      }
+    }
+  ],
+  "10000083:7": [
+    {
+      "avatarId": 10000083,
+      "element": 7,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15031
+      ],
+      "main": [
+        20,
+        22,
+        6
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 6,
+        "4": 44,
+        "5": 20
+      }
+    }
+  ],
+  "10000084:1": [
+    {
+      "avatarId": 10000084,
+      "element": 1,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15031
+      ],
+      "main": [
+        20,
+        22,
+        6
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 6,
+        "4": 40,
+        "5": 22
+      }
+    }
+  ],
+  "10000085:5": [
+    {
+      "avatarId": 10000085,
+      "element": 5,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15018
+      ],
+      "main": [
+        20,
+        22,
+        6
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 6,
+        "4": 30,
+        "5": 20
+      }
+    }
+  ],
+  "10000086:5": [
+    {
+      "avatarId": 10000086,
+      "element": 5,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15031
+      ],
+      "main": [
+        20,
+        22,
+        6
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 6,
+        "4": 46,
+        "5": 22
+      }
+    }
+  ],
+  "10000087:2": [
+    {
+      "avatarId": 10000087,
+      "element": 2,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15031
+      ],
+      "main": [
+        20,
+        22,
+        3
+      ],
+      "append": [
+        23
+      ],
+      "mainBySlot": {
+        "3": 3,
+        "4": 42,
+        "5": 22
+      }
+    },
+    {
+      "avatarId": 10000087,
+      "element": 2,
+      "index": 1,
+      "all": false,
+      "sets": [
+        15031
+      ],
+      "main": [
+        20,
+        22,
+        3
+      ],
+      "append": [
+        23
+      ],
+      "mainBySlot": {
+        "3": 3,
+        "4": 3,
+        "5": 22
+      }
+    }
+  ],
+  "10000088:5": [
+    {
+      "avatarId": 10000088,
+      "element": 5,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15033
+      ],
+      "main": [
+        23,
+        6
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 23,
+        "4": 6,
+        "5": 26
+      }
+    }
+  ],
+  "10000089:2": [
+    {
+      "avatarId": 10000089,
+      "element": 2,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15032
+      ],
+      "main": [
+        20,
+        22,
+        3
+      ],
+      "append": [
+        23
+      ],
+      "mainBySlot": {
+        "3": 3,
+        "4": 42,
+        "5": 20
+      }
+    },
+    {
+      "avatarId": 10000089,
+      "element": 2,
+      "index": 1,
+      "all": false,
+      "sets": [
+        15031
+      ],
+      "main": [
+        20,
+        22,
+        3
+      ],
+      "append": [
+        23
+      ],
+      "mainBySlot": {
+        "3": 3,
+        "4": 42,
+        "5": 22
+      }
+    }
+  ],
+  "10000090:1": [
+    {
+      "avatarId": 10000090,
+      "element": 1,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15033
+      ],
+      "main": [
+        3,
+        23
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 3,
+        "4": 3,
+        "5": 3
+      }
+    }
+  ],
+  "10000091:8": [
+    {
+      "avatarId": 10000091,
+      "element": 8,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15034
+      ],
+      "main": [
+        20,
+        22,
+        6
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 6,
+        "4": 45,
+        "5": 20
+      }
+    }
+  ],
+  "10000092:1": [
+    {
+      "avatarId": 10000092,
+      "element": 1,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15006
+      ],
+      "main": [
+        20,
+        22,
+        28
+      ],
+      "append": [
+        6
+      ],
+      "mainBySlot": {
+        "3": 28,
+        "4": 40,
+        "5": 20
+      }
+    }
+  ],
+  "10000093:7": [
+    {
+      "avatarId": 10000093,
+      "element": 7,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15033
+      ],
+      "main": [
+        6,
+        23
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 6,
+        "4": 6,
+        "5": 6
+      }
+    }
+  ],
+  "10000094:8": [
+    {
+      "avatarId": 10000094,
+      "element": 8,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15032
+      ],
+      "main": [
+        20,
+        22,
+        9
+      ],
+      "append": [
+        6
+      ],
+      "mainBySlot": {
+        "3": 9,
+        "4": 45,
+        "5": 20
+      }
+    }
+  ],
+  "10000095:2": [
+    {
+      "avatarId": 10000095,
+      "element": 2,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15033
+      ],
+      "main": [
+        3,
+        23
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 3,
+        "4": 3,
+        "5": 3
+      }
+    }
+  ],
+  "10000096:1": [
+    {
+      "avatarId": 10000096,
+      "element": 1,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15035
+      ],
+      "main": [
+        20,
+        22,
+        6
+      ],
+      "append": [
+        28
+      ],
+      "mainBySlot": {
+        "3": 6,
+        "4": 40,
+        "5": 20
+      }
+    }
+  ],
+  "10000097:4": [
+    {
+      "avatarId": 10000097,
+      "element": 4,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15003
+      ],
+      "main": [
+        20,
+        22,
+        28
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 28,
+        "4": 41,
+        "5": 20
+      }
+    }
+  ],
+  "10000098:4": [
+    {
+      "avatarId": 10000098,
+      "element": 4,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15035
+      ],
+      "main": [
+        20,
+        22,
+        6
+      ],
+      "append": [
+        28
+      ],
+      "mainBySlot": {
+        "3": 6,
+        "4": 41,
+        "5": 20
+      }
+    }
+  ],
+  "10000099:3": [
+    {
+      "avatarId": 10000099,
+      "element": 3,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15036
+      ],
+      "main": [
+        20,
+        22,
+        6
+      ],
+      "append": [
+        23
+      ],
+      "mainBySlot": {
+        "3": 6,
+        "4": 43,
+        "5": 20
+      }
+    }
+  ],
+  "10000100:8": [
+    {
+      "avatarId": 10000100,
+      "element": 8,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15037
+      ],
+      "main": [
+        9,
+        23,
+        20
+      ],
+      "append": [
+        22
+      ],
+      "mainBySlot": {
+        "3": 9,
+        "4": 45,
+        "5": 20
+      }
+    }
+  ],
+  "10000101:3": [
+    {
+      "avatarId": 10000101,
+      "element": 3,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15038
+      ],
+      "main": [
+        20,
+        22,
+        6
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 6,
+        "4": 43,
+        "5": 22
+      }
+    }
+  ],
+  "10000102:2": [
+    {
+      "avatarId": 10000102,
+      "element": 2,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15038
+      ],
+      "main": [
+        20,
+        22,
+        3
+      ],
+      "append": [
+        28
+      ],
+      "mainBySlot": {
+        "3": 3,
+        "4": 42,
+        "5": 22
+      }
+    },
+    {
+      "avatarId": 10000102,
+      "element": 2,
+      "index": 1,
+      "all": false,
+      "sets": [
+        15038
+      ],
+      "main": [
+        20,
+        22,
+        3
+      ],
+      "append": [
+        28
+      ],
+      "mainBySlot": {
+        "3": 28,
+        "4": 42,
+        "5": 22
+      }
+    }
+  ],
+  "10000103:8": [
+    {
+      "avatarId": 10000103,
+      "element": 8,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15037
+      ],
+      "main": [
+        9,
+        23
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 9,
+        "4": 9,
+        "5": 9
+      }
+    }
+  ],
+  "10000104:7": [
+    {
+      "avatarId": 10000104,
+      "element": 7,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15038
+      ],
+      "main": [
+        20,
+        22,
+        6
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 6,
+        "4": 6,
+        "5": 22
+      }
+    }
+  ],
+  "10000105:4": [
+    {
+      "avatarId": 10000105,
+      "element": 4,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15037
+      ],
+      "main": [
+        20,
+        22,
+        23
+      ],
+      "append": [
+        6
+      ],
+      "mainBySlot": {
+        "3": 6,
+        "4": 41,
+        "5": 20
+      }
+    },
+    {
+      "avatarId": 10000105,
+      "element": 4,
+      "index": 1,
+      "all": false,
+      "sets": [
+        15037
+      ],
+      "main": [
+        20,
+        22,
+        23
+      ],
+      "append": [
+        6
+      ],
+      "mainBySlot": {
+        "3": 23,
+        "4": 41,
+        "5": 20
+      }
+    }
+  ],
+  "10000106:1": [
+    {
+      "avatarId": 10000106,
+      "element": 1,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15038
+      ],
+      "main": [
+        20,
+        22,
+        6
+      ],
+      "append": [
+        28
+      ],
+      "mainBySlot": {
+        "3": 6,
+        "4": 40,
+        "5": 22
+      }
+    },
+    {
+      "avatarId": 10000106,
+      "element": 1,
+      "index": 1,
+      "all": false,
+      "sets": [
+        15038
+      ],
+      "main": [
+        20,
+        22,
+        6
+      ],
+      "append": [
+        28
+      ],
+      "mainBySlot": {
+        "3": 28,
+        "4": 40,
+        "5": 22
+      }
+    }
+  ],
+  "10000107:5": [
+    {
+      "avatarId": 10000107,
+      "element": 5,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15037
+      ],
+      "main": [
+        28,
+        23
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 28,
+        "4": 28,
+        "5": 28
+      }
+    }
+  ],
+  "10000108:7": [
+    {
+      "avatarId": 10000108,
+      "element": 7,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15002
+      ],
+      "main": [
+        6,
+        23
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 6,
+        "4": 6,
+        "5": 6
+      }
+    }
+  ],
+  "10000109:7": [
+    {
+      "avatarId": 10000109,
+      "element": 7,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15002
+      ],
+      "main": [
+        28,
+        23
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 28,
+        "4": 28,
+        "5": 28
+      }
+    }
+  ],
+  "10000110:4": [
+    {
+      "avatarId": 10000110,
+      "element": 4,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15037
+      ],
+      "main": [
+        6,
+        23
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 23,
+        "4": 6,
+        "5": 6
+      }
+    }
+  ],
+  "10000111:4": [
+    {
+      "avatarId": 10000111,
+      "element": 4,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15039
+      ],
+      "main": [
+        20,
+        22,
+        6
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 6,
+        "4": 41,
+        "5": 20
+      }
+    }
+  ],
+  "10000112:5": [
+    {
+      "avatarId": 10000112,
+      "element": 5,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15032
+      ],
+      "main": [
+        20,
+        22,
+        6
+      ],
+      "append": [
+        23
+      ],
+      "mainBySlot": {
+        "3": 6,
+        "4": 46,
+        "5": 20
+      }
+    }
+  ],
+  "10000113:7": [
+    {
+      "avatarId": 10000113,
+      "element": 7,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15002
+      ],
+      "main": [
+        28,
+        23
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 28,
+        "4": 28,
+        "5": 28
+      }
+    }
+  ],
+  "10000114:5": [
+    {
+      "avatarId": 10000114,
+      "element": 5,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15040
+      ],
+      "main": [
+        20,
+        22,
+        6
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 6,
+        "4": 46,
+        "5": 20
+      }
+    }
+  ],
+  "10000115:2": [
+    {
+      "avatarId": 10000115,
+      "element": 2,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15007
+      ],
+      "main": [
+        3,
+        23
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 23,
+        "4": 3,
+        "5": 3
+      }
+    }
+  ],
+  "10000116:4": [
+    {
+      "avatarId": 10000116,
+      "element": 4,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15043
+      ],
+      "main": [
+        20,
+        22,
+        6
+      ],
+      "append": [
+        28
+      ],
+      "mainBySlot": {
+        "3": 6,
+        "4": 6,
+        "5": 20
+      }
+    }
+  ],
+  "10000119:3": [
+    {
+      "avatarId": 10000119,
+      "element": 3,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15025
+      ],
+      "main": [
+        28,
+        23,
+        20
+      ],
+      "append": [
+        22
+      ],
+      "mainBySlot": {
+        "3": 28,
+        "4": 28,
+        "5": 28
+      }
+    }
+  ],
+  "10000120:4": [
+    {
+      "avatarId": 10000120,
+      "element": 4,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15041
+      ],
+      "main": [
+        20,
+        22,
+        6
+      ],
+      "append": [
+        28
+      ],
+      "mainBySlot": {
+        "3": 6,
+        "4": 6,
+        "5": 22
+      }
+    }
+  ],
+  "10000121:2": [
+    {
+      "avatarId": 10000121,
+      "element": 2,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15042
+      ],
+      "main": [
+        23,
+        28
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 23,
+        "4": 28,
+        "5": 28
+      }
+    }
+  ],
+  "10000122:3": [
+    {
+      "avatarId": 10000122,
+      "element": 3,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15041
+      ],
+      "main": [
+        20,
+        22,
+        28
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 28,
+        "4": 28,
+        "5": 20
+      }
+    }
+  ],
+  "10000123:1": [
+    {
+      "avatarId": 10000123,
+      "element": 1,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15044
+      ],
+      "main": [
+        20,
+        22,
+        6
+      ],
+      "append": [
+        28
+      ],
+      "mainBySlot": {
+        "3": 6,
+        "4": 40,
+        "5": 20
+      }
+    }
+  ],
+  "10000124:7": [
+    {
+      "avatarId": 10000124,
+      "element": 7,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15002
+      ],
+      "main": [
+        23,
+        6
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 23,
+        "4": 6,
+        "5": 26
+      }
+    }
+  ],
+  "10000125:2": [
+    {
+      "avatarId": 10000125,
+      "element": 2,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15043
+      ],
+      "main": [
+        20,
+        22,
+        3
+      ],
+      "append": [
+        23
+      ],
+      "mainBySlot": {
+        "3": 3,
+        "4": 3,
+        "5": 20
+      }
+    }
+  ],
+  "10000126:8": [
+    {
+      "avatarId": 10000126,
+      "element": 8,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15041
+      ],
+      "main": [
+        20,
+        22,
+        9
+      ],
+      "append": [
+        28
+      ],
+      "mainBySlot": {
+        "3": 9,
+        "4": 9,
+        "5": 20
+      }
+    }
+  ],
+  "10000128:7": [
+    {
+      "avatarId": 10000128,
+      "element": 7,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15044
+      ],
+      "main": [
+        20,
+        22,
+        6
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 6,
+        "4": 6,
+        "5": 20
+      }
+    }
+  ],
+  "10000130:8": [
+    {
+      "avatarId": 10000130,
+      "element": 8,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15021
+      ],
+      "main": [
+        20,
+        22,
+        9
+      ],
+      "append": [
+        28
+      ],
+      "mainBySlot": {
+        "3": 9,
+        "4": 9,
+        "5": 20
+      }
+    }
+  ],
+  "10000133:5": [
+    {
+      "avatarId": 10000133,
+      "element": 5,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15046
+      ],
+      "main": [
+        20,
+        22,
+        6
+      ],
+      "append": [
+        28,
+        23
+      ],
+      "mainBySlot": {
+        "3": 6,
+        "4": 6,
+        "5": 20
+      }
+    }
+  ],
+  "10000136:4": [
+    {
+      "avatarId": 10000136,
+      "element": 4,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15046
+      ],
+      "main": [
+        20,
+        22,
+        28
+      ],
+      "append": [
+        23
+      ],
+      "mainBySlot": {
+        "3": 28,
+        "4": 28,
+        "5": 20
+      }
+    }
+  ],
+  "10000137:4": [
+    {
+      "avatarId": 10000137,
+      "element": 4,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15007
+      ],
+      "main": [
+        23,
+        6,
+        20
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 23,
+        "4": 6,
+        "5": 20
+      }
+    }
+  ],
+  "10000140:2": [
+    {
+      "avatarId": 10000140,
+      "element": 2,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15017
+      ],
+      "main": [
+        3,
+        2
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 3,
+        "4": 3,
+        "5": 3
+      }
+    }
+  ],
+  "10000143:7": [
+    {
+      "avatarId": 10000143,
+      "element": 7,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15047
+      ],
+      "main": [
+        20,
+        22,
+        6
+      ],
+      "append": [
+        28
+      ],
+      "mainBySlot": {
+        "3": 6,
+        "4": 6,
+        "5": 20
+      }
+    }
+  ],
+  "10000147:4": [
+    {
+      "avatarId": 10000147,
+      "element": 4,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15048
+      ],
+      "main": [
+        6,
+        23
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 6,
+        "4": 6,
+        "5": 6
+      }
+    },
+    {
+      "avatarId": 10000147,
+      "element": 4,
+      "index": 1,
+      "all": false,
+      "sets": [
+        15048
+      ],
+      "main": [
+        6,
+        23
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 23,
+        "4": 6,
+        "5": 6
+      }
+    }
+  ],
+  "10000148:4": [
+    {
+      "avatarId": 10000148,
+      "element": 4,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15007
+      ],
+      "main": [
+        23,
+        6
+      ],
+      "append": [],
+      "mainBySlot": {
+        "3": 23,
+        "4": 6,
+        "5": 6
+      }
+    }
+  ],
+  "10000149:5": [
+    {
+      "avatarId": 10000149,
+      "element": 5,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15049
+      ],
+      "main": [
+        20,
+        22,
+        6
+      ],
+      "append": [
+        28,
+        23
+      ],
+      "mainBySlot": {
+        "3": 6,
+        "4": 6,
+        "5": 22
+      }
+    }
+  ],
+  "10000150:5": [
+    {
+      "avatarId": 10000150,
+      "element": 5,
+      "index": 0,
+      "all": false,
+      "sets": [
+        15048
+      ],
+      "main": [
+        20,
+        22,
+        6
+      ],
+      "append": [
+        28,
+        23
+      ],
+      "mainBySlot": {
+        "3": 6,
+        "4": 6,
+        "5": 20
+      }
+    }
+  ]
+}

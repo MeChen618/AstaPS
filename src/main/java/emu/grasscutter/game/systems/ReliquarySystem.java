@@ -635,9 +635,7 @@ public final class ReliquarySystem {
 
     private void wear(int avatar, int element) {
         var rsp = GetReliquaryWearCustomDataRsp.newBuilder();
-        state().wear.values().stream()
-                .filter(v -> v.avatarId == avatar && v.element == element)
-                .sorted(Comparator.comparingInt(v -> v.index))
+        state().effectiveWear(avatar, element, ReliquaryConfig.get().wearDefaults)
                 .forEach(v -> rsp.addCustomDataList(v.proto()));
         send(PacketOpcodes.GetReliquaryWearCustomDataRsp, rsp.build());
     }
@@ -669,6 +667,10 @@ public final class ReliquarySystem {
         allowed.mainProps.values().forEach(all::addAll);
         validateProps(v.getPriorityAppendPropTypeListList(), all);
         validateProps(v.getSubPriorityAppendPropTypeListList(), allowed.appendProps);
+        state().materializeDefaultWear(
+                        v.getAvatarId(),
+                        v.getAvatarElementType(),
+                        ReliquaryConfig.get().wearDefaults);
         state().wear
                 .put(key(v.getAvatarId(), v.getAvatarElementType(), v.getIndex()), Wear.from(v));
         save();
@@ -679,6 +681,10 @@ public final class ReliquarySystem {
 
     private void deleteWear(DeleteReliquaryWearCustomDataReq req) {
         require(req.getIndex() >= 0 && req.getIndex() <= 1);
+        state().materializeDefaultWear(
+                        req.getAvatarId(),
+                        req.getAvatarElementType(),
+                        ReliquaryConfig.get().wearDefaults);
         state().deleteWear(req.getAvatarId(), req.getAvatarElementType(), req.getIndex());
         save();
         wear(req.getAvatarId(), req.getAvatarElementType());

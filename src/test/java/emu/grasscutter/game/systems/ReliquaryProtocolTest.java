@@ -220,6 +220,63 @@ final class ReliquaryProtocolTest {
     }
 
     @Test
+    void bundledWearDefaultsLoadCleanlyWithValidSlotsAndIndices() {
+        var defaults = ReliquaryConfig.loadWearDefaults();
+        assertTrue(defaults.size() >= 100, "expected bundled presets across released avatars");
+        int totalPresets = 0;
+        for (var entry : defaults.entrySet()) {
+            var presets = entry.getValue();
+            assertFalse(presets.isEmpty());
+            assertTrue(presets.size() <= 2);
+            for (int i = 0; i < presets.size(); i++) {
+                var wear = presets.get(i);
+                assertEquals(i, wear.index, "sequential index for " + entry.getKey());
+                assertEquals(
+                        entry.getKey(),
+                        ReliquaryState.wearAvatarKey(wear.avatarId, wear.element));
+                assertFalse(wear.sets.isEmpty(), "non-empty sets for " + entry.getKey());
+                for (int slot : wear.mainBySlot.keySet()) {
+                    assertTrue(slot >= 3 && slot <= 5, "valid main stat slot " + slot);
+                }
+                assertEquals(wear.avatarId, wear.proto().getAvatarId());
+                totalPresets++;
+            }
+        }
+        assertTrue(totalPresets >= defaults.size());
+    }
+
+    @Test
+    void defaultWearFallbackRespectsPlayerEditsAndPermanentDeletes() {
+        var defaults = ReliquaryConfig.loadWearDefaults();
+        // Furina (10000089, Hydro element 2) ships two default presets (slot 0 and slot 1).
+        int avatarId = 10000089;
+        int element = 2;
+        var initial = defaults.get(ReliquaryState.wearAvatarKey(avatarId, element));
+        assertNotNull(initial);
+        assertEquals(2, initial.size());
+
+        var state = new ReliquaryState();
+        // Uncustomized player reads bundled defaults without mutating player state.
+        assertEquals(2, state.effectiveWear(avatarId, element, defaults).size());
+        assertTrue(state.wear.isEmpty());
+
+        // Deleting slot 0 materializes defaults, shifts slot 1 -> slot 0, and leaves defaults intact.
+        state.materializeDefaultWear(avatarId, element, defaults);
+        state.deleteWear(avatarId, element, 0);
+        var afterFirstDelete = state.effectiveWear(avatarId, element, defaults);
+        assertEquals(1, afterFirstDelete.size());
+        assertEquals(0, afterFirstDelete.get(0).index);
+        assertEquals(initial.get(1).sets, afterFirstDelete.get(0).sets);
+        assertEquals(2, defaults.get(ReliquaryState.wearAvatarKey(avatarId, element)).size());
+
+        // Deleting the last preset keeps the avatar permanently empty across persistence.
+        state.deleteWear(avatarId, element, 0);
+        var restored = roundTrip(state);
+        assertTrue(restored.effectiveWear(avatarId, element, defaults).isEmpty());
+        assertTrue(restored.wearCustomized.contains(ReliquaryState.wearAvatarKey(avatarId, element)));
+    }
+
+    @Test
     void pendingReforgeKeepsStableItemIdentityAcrossSerialization() {
         var state = new ReliquaryState();
         state.pending = new ReliquaryState.Pending();

@@ -19,6 +19,7 @@ final class ReliquaryConfig {
     final Map<Integer, Set<Integer>> mainProps = new HashMap<>();
     final Set<Integer> appendProps = new HashSet<>();
     final Map<Integer, List<ReliquaryState.LockScheme>> defaults = new HashMap<>();
+    final Map<String, List<ReliquaryState.Wear>> wearDefaults = new LinkedHashMap<>();
     int maxSchemes;
 
     static synchronized ReliquaryConfig get() {
@@ -100,7 +101,32 @@ final class ReliquaryConfig {
         } catch (IOException e) {
             throw new IllegalStateException("无法读取套装锁定方案", e);
         }
+        c.wearDefaults.putAll(loadWearDefaults());
         return c;
+    }
+
+    static Map<String, List<ReliquaryState.Wear>> loadWearDefaults() {
+        var out = new LinkedHashMap<String, List<ReliquaryState.Wear>>();
+        var gson = new Gson();
+        Path wearPath = FileUtils.getDataPath("ReliquaryWearDefaults.json");
+        try (var input =
+                Files.isRegularFile(wearPath)
+                        ? Files.newInputStream(wearPath)
+                        : ReliquaryConfig.class.getResourceAsStream(
+                                "/ReliquaryWearDefaults.json")) {
+            if (input != null) {
+                Map<String, List<ReliquaryState.Wear>> map =
+                        gson.fromJson(
+                                new java.io.InputStreamReader(
+                                        input, java.nio.charset.StandardCharsets.UTF_8),
+                                new TypeToken<
+                                        Map<String, List<ReliquaryState.Wear>>>() {}.getType());
+                if (map != null) out.putAll(map);
+            }
+        } catch (IOException e) {
+            throw new IllegalStateException("无法读取默认穿戴方案", e);
+        }
+        return out;
     }
 
     String param(String name, int index) {
