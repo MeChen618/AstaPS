@@ -182,6 +182,19 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
 
         // Retry only activations that were explicitly persisted as unpaid.
         retryPendingTransPointRewards();
+
+        // Four alternate outfits in AvatarCostumeExcelConfigData are flagged isDefaultUnlock=true
+        // and appear in no shop, reward or giving row, so nothing else can ever hand them to a
+        // player. Grant them here, once, idempotently.
+        try {
+            this.addReplaceCostumes();
+        } catch (Throwable e) {
+            emu.grasscutter.Grasscutter.getLogger()
+                    .warn(
+                            "replace costume grant failed uid={} {}",
+                            this.player.getUid(),
+                            e.toString());
+        }
     }
 
     /**********
@@ -1451,18 +1464,40 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
         if (changed) notifyBlossom(sceneId);
     }
 
-    /** Give replace costume to player (Amber, Jean, Mona, Rosaria) */
+    /**
+     * Costume ids the shipped resource says a player owns without any acquisition step: the four
+     * alternate outfits in {@code AvatarCostumeExcelConfigData} flagged {@code isDefaultUnlock=true}
+     * (Jean, Amber, Mona, Rosaria).
+     *
+     * <p>Derived from the flag rather than from {@code AvatarReplaceCostumeExcelConfigData}
+     * membership. The two sets are equal in the shipped 7.2 tree — same four ids — but only by
+     * coincidence: that table has no ownership column at all (its schema is just
+     * {@code avatarId}/{@code replace_costume_id}, i.e. "which outfit stands in for the default
+     * look"), so it cannot express "this is free". Keying the grant off it meant any future tree
+     * that listed a *purchasable* alternate look there would hand it out for free. The flag is the
+     * literal ownership marker: 4 of 162 rows set it, all four also {@code hide=true}, and the 26
+     * other alternate outfits leave it absent and are shop- or reward-obtainable.
+     */
+    static Set<Integer> resolveDefaultUnlockCostumeIds() {
+        var ids = new HashSet<Integer>();
+        for (int skinId : GameData.getAvatarCostumeDataMap().keySet()) {
+            var data = GameData.getAvatarCostumeDataMap().get(skinId);
+            if (data == null || !data.isDefaultUnlock()) continue;
+            ids.add(skinId);
+        }
+        return ids;
+    }
+
+    /** Give the free default-unlock costumes to the player (Amber, Jean, Mona, Rosaria). */
     public void addReplaceCostumes() {
         var currentPlayerCostumes = player.getCostumeList();
-        GameData.getAvatarReplaceCostumeDataMap()
-                .keySet()
-                .forEach(costumeId -> {
-                    if (GameData.getAvatarCostumeDataMap().get(costumeId) == null
-                            || currentPlayerCostumes.contains(costumeId)) {
-                        return;
-                    }
-                    this.player.addCostume(costumeId);
-                });
+        boolean changed = false;
+        for (int costumeId : resolveDefaultUnlockCostumeIds()) {
+            if (currentPlayerCostumes.contains(costumeId)) continue;
+            this.player.addCostume(costumeId);
+            changed = true;
+        }
+        if (changed) this.player.save();
     }
 
     /** Quest progress */
