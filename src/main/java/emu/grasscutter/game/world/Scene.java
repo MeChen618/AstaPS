@@ -30,6 +30,7 @@ import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.player.TeamInfo;
 import emu.grasscutter.game.props.*;
 import emu.grasscutter.game.quest.QuestGroupSuite;
+import emu.grasscutter.game.quest.TemporaryQuestGroups;
 import emu.grasscutter.game.world.data.TeleportProperties;
 import emu.grasscutter.net.packet.BasePacket;
 import emu.grasscutter.net.proto.*;
@@ -81,6 +82,12 @@ public class Scene {
     private int loadedBlossomRevision;
     @Getter @Setter private boolean dontDestroyWhenEmpty;
     @Getter private final SceneScriptManager scriptManager;
+    private volatile TemporaryQuestGroups temporaryQuestGroups;
+
+    public synchronized TemporaryQuestGroups getTemporaryQuestGroups() {
+        if (temporaryQuestGroups == null) temporaryQuestGroups = new TemporaryQuestGroups();
+        return temporaryQuestGroups;
+    }
     @Getter @Setter private WorldChallenge challenge;
     @Getter private List<DungeonSettleListener> dungeonSettleListeners;
     @Getter @Setter private int prevScene;
@@ -872,6 +879,7 @@ public class Scene {
 
         if (!isPaused) {
             this.getScheduler().runTasks();
+            if (temporaryQuestGroups != null) temporaryQuestGroups.retireInactive(this);
         }
 
         if (this.getScriptManager().isInit()) {
@@ -1565,6 +1573,7 @@ public class Scene {
     }
 
     public void unloadGroup(SceneBlock block, int group_id) {
+        if (temporaryQuestGroups != null) temporaryQuestGroups.forget(group_id);
         List<GameEntity> toRemove =
                 this.getEntities().values().stream()
                         .filter(e ->
