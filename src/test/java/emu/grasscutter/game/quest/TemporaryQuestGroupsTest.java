@@ -57,6 +57,7 @@ final class TemporaryQuestGroupsTest {
             @Override public SceneScriptManager getScriptManager() {
                 return scripts == null ? super.getScriptManager() : scripts;
             }
+            @Override public void broadcastPacket(emu.grasscutter.net.packet.BasePacket packet) {}
             @Override public boolean loadBlock(SceneBlock unused) { return false; }
             @Override public boolean unregisterDynamicGroup(int id) {
                 assertEquals(GROUP, id);
@@ -167,9 +168,31 @@ final class TemporaryQuestGroupsTest {
         assertEquals(1, loads);
         scene.setChallenge(new emu.grasscutter.game.dungeons.challenge.WorldChallenge(
                 scene, group, 1, 1, java.util.List.of(), 60, 1, java.util.List.of()));
+        scene.getChallenge().start();
+        assertTrue(scene.getChallenge().inProgress());
         quest.setState(QuestState.QUEST_STATE_FINISHED);
         retire();
         assertEquals(0, removals);
+        scene.getChallenge().finishSuccessQuiet();
+        retire();
+        assertEquals(1, removals);
+    }
+
+    @Test
+    void anAbortedChallengeAttachedBeforeTheQuestEndsCannotKeepTheGroupAlive() {
+        WorldQuestGroups.onStart(quest);
+        tick();
+        var challenge = new emu.grasscutter.game.dungeons.challenge.WorldChallenge(
+                scene, group, 1, 1, java.util.List.of(), 60, 1, java.util.List.of());
+        scene.setChallenge(challenge);
+        challenge.start();
+        challenge.abortQuiet();
+        assertSame(challenge, scene.getChallenge());
+        assertFalse(challenge.inProgress());
+        quest.setState(QuestState.QUEST_STATE_FINISHED);
+        retire();
+        retire();
+        assertEquals(1, removals);
     }
 
     @Test

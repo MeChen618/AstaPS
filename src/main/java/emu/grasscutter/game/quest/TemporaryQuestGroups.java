@@ -15,7 +15,8 @@ public final class TemporaryQuestGroups {
     private final Map<Integer, Claim> owned = new ConcurrentHashMap<>();
 
     void load(Scene scene, SceneGroup group, GameQuest quest) {
-        if (!group.dynamic_load || group.dontUnload || protectedGroup(scene, group.id)
+        if (!group.dynamic_load || group.dontUnload || activeChallenge(scene, group.id)
+                || protectedGroup(scene, group.id)
                 || scene.getLoadedGroups().stream().anyMatch(g -> g.id == group.id)) return;
         if (scene.loadDynamicGroup(group.id) > 0 && scene.getLoadedGroups().contains(group)) {
             owned.put(group.id, new Claim(group, quest.getMainQuestId(), quest.getSubQuestId()));
@@ -43,6 +44,8 @@ public final class TemporaryQuestGroups {
                 owned.remove(id, claim);
                 return;
             }
+            // A live challenge can outlast its quest. Keep our claim and retry after it ends.
+            if (activeChallenge(scene, id)) return;
             var manager = scene.getScriptManager();
             synchronized (manager) {
                 // A completion can reach the quest queue before its Lua action has returned.
@@ -52,10 +55,13 @@ public final class TemporaryQuestGroups {
         });
     }
 
-    private static boolean protectedGroup(Scene scene, int id) {
+    private static boolean activeChallenge(Scene scene, int id) {
         var challenge = scene.getChallenge();
-        if (challenge != null && (challenge.getGroup() == null || challenge.getGroup().id == id))
-            return true;
+        return challenge != null && challenge.inProgress()
+                && (challenge.getGroup() == null || challenge.getGroup().id == id);
+    }
+
+    private static boolean protectedGroup(Scene scene, int id) {
         for (var player : scene.getPlayers()) {
             var quests = player.getQuestManager();
             if (quests != null && quests.getSceneGroupSuite(scene.getId()).stream()
