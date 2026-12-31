@@ -218,6 +218,35 @@ final class FlowSuiteTest {
     }
 
     @Test
+    void questStageRefreshReconcilesTheLiveExtraSuite() {
+        start();
+        assertEquals(0, call("extra"));
+        var existing = (EntityGadget) entity(22);
+        assertEquals(0, existing.getState());
+        assertTrue(scripts.refreshGroupSuite(77, 3));
+        assertEquals(3, instance.getActiveSuiteId());
+        assertSame(existing, entity(22));
+        assertEquals(9, existing.getState());
+        assertNull(entity(21));
+        assertNull(entity(31));
+        assertEquals(0, scene.kills);
+    }
+
+    @Test
+    void questRefreshRetiresEntitiesExclusiveToAnExtraSuite() throws Exception {
+        group = load(SCRIPT.replace("monsters={11},npcs={}", "monsters={},npcs={}"));
+        instance = new SceneGroupInstance(group, player);
+        start();
+        assertNull(entity(11));
+        assertEquals(0, call("extra"));
+        assertNotNull(entity(11));
+        assertTrue(scripts.refreshGroupSuite(77, 3));
+        assertNull(entity(11));
+        assertEquals(9, ((EntityGadget) entity(22)).getState());
+        assertEquals(0, scene.kills);
+    }
+
+    @Test
     void additivePolicyAndConditionalRemovalPreserveLaterChanges() {
         start();
         var gadget = (EntityGadget) entity(21);

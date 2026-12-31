@@ -441,6 +441,15 @@ public class SceneScriptManager {
                             getScene().getId());
             if (targetGroupInstance == null) return false;
         }
+        // A stage change can inherit live members from extra flow suites. Removing
+        // only the active suite misses those members and leaves stale gadget states.
+        // As with ordinary refreshes, the caller owns persistence.
+        var group = targetGroupInstance.getLuaGroup();
+        if (group != null && group.isFlow() && suiteId > 0
+                && targetGroupInstance.getActiveSuiteId() != suiteId) {
+            return FlowSuiteController.apply(this, groupId, suiteId, 0,
+                    FlowSuiteController.Operation.GO, ignored -> {});
+        }
         Grasscutter.getLogger().debug("Refreshing group {} suite {}", groupId, suiteId);
         suiteId =
                 refreshGroup(
