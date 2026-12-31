@@ -9,7 +9,9 @@ import emu.grasscutter.data.excels.TalkConfigData;
 import emu.grasscutter.game.entity.EntityNPC;
 import emu.grasscutter.game.entity.GameEntity;
 import emu.grasscutter.game.player.*;
+import emu.grasscutter.scripts.data.ScriptArgs;
 import emu.grasscutter.server.event.player.PlayerNpcTalkEvent;
+import java.util.ArrayList;
 import lombok.NonNull;
 
 public final class TalkManager extends BasePlayerManager {
@@ -87,16 +89,23 @@ public final class TalkManager extends BasePlayerManager {
                 public void run() {
                     if (used) return;
                     used = true;
+                    var callbacks = gadgetTalk ? new ArrayList<ScriptArgs>() : null;
                     if (data != null && data.getFinishExec() != null) {
                         for (var action : data.getFinishExec()) {
                             if (gadgetTalk && action.getType() == TalkExec.TALK_EXEC_SET_GADGET_STATE) {
                                 if (player.getScene() != scene
                                         || GadgetTalk.target(scene, data, entityId) != target) return;
-                                GadgetTalk.apply(player, target, talkId, action);
+                                var event = GadgetTalk.apply(player, target, talkId, action);
+                                if (event != null) callbacks.add(event);
                             } else {
                                 finishExec.accept(data, action);
                             }
                         }
+                    }
+                    // A Lua callback can remove the speaker immediately. Finish all state
+                    // changes (including a trailing reset) before dispatching its events.
+                    if (callbacks != null) {
+                        for (var event : callbacks) scene.getScriptManager().callEvent(event);
                     }
                     if (ownerId > 0) saveTalkToQuest(talkId, ownerId);
                     progress.accept(QUEST_CONTENT_COMPLETE_ANY_TALK, talkId);

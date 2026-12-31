@@ -50,18 +50,17 @@ final class GadgetTalk {
         return true;
     }
 
-    static void apply(Player player, EntityGadget gadget, int talkId, TalkExecParam action) {
+    static ScriptArgs apply(Player player, EntityGadget gadget, int talkId, TalkExecParam action) {
         int state = Integer.parseInt(action.getParam()[0].trim());
         var scene = gadget.getScene();
         if (gadget.changeTalkState(state)) scene.updateEntity(gadget);
-        if (state == 0) return;
+        if (state == 0) return null;
         var team = player.getTeamManager();
         var avatar = team == null ? null : team.getCurrentAvatarEntity();
-        scene.getScriptManager().callEvent(
-                new ScriptArgs(gadget.getGroupId(), EventType.EVENT_GADGETTALK_DONE,
+        return new ScriptArgs(gadget.getGroupId(), EventType.EVENT_GADGETTALK_DONE,
                         gadget.getConfigId(), state)
                         .setEventSource(talkId)
                         .setSourceEntityId(gadget.getId())
-                        .setTargetEntityId(avatar == null ? 0 : avatar.getId()));
+                        .setTargetEntityId(avatar == null ? 0 : avatar.getId());
     }
 }

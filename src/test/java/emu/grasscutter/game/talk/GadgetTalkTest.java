@@ -34,6 +34,7 @@ final class GadgetTalkTest {
     private TestWorld.TestScene scene;
     private TalkManager talks;
     private boolean admit = true;
+    private boolean removeOnEvent;
 
     @BeforeEach
     void setup() {
@@ -46,6 +47,7 @@ final class GadgetTalkTest {
                 private final SceneScriptManager scripts = new SceneScriptManager(this) {
                     @Override public Future<?> callEvent(ScriptArgs args) {
                         events.add(args);
+                        if (removeOnEvent) scene.getEntities().remove(gadget.getId());
                         return CompletableFuture.completedFuture(null);
                     }
                 };
@@ -116,6 +118,18 @@ final class GadgetTalkTest {
         assertEquals(1, events.size());
         assertEquals(1, events.getFirst().param2);
         assertEquals(0, gadget.toProto().getGadget().getGadgetTalkState());
+    }
+
+    @Test
+    void immediateEventRemovalCannotInterruptResetOrQuestProgress() {
+        bind("22,81", "1", "0");
+        removeOnEvent = true;
+        talks.triggerTalkAction(ID, gadget.getId());
+        assertFalse(scene.getEntities().containsKey(gadget.getId()));
+        assertEquals(List.of(1, 0), updates);
+        assertEquals(3, progress.size());
+        assertEquals(1, events.size());
+        assertEquals(1, events.getFirst().param2);
     }
 
     @Test
