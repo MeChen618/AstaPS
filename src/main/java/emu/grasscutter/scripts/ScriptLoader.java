@@ -114,6 +114,10 @@ public class ScriptLoader {
                         new EventType())); // TODO - make static class to avoid instantiating a new
         // class every
         // scene
+        var policy = new LuaTable();
+        policy.set("DEFAULT", 0);
+        policy.set("COMPLETE", 1);
+        ctx.globals.set("FlowSuiteOperatePolicy", policy);
         ctx.globals.set("GadgetState", CoerceJavaToLua.coerce(new ScriptGadgetState()));
         ctx.globals.set("RegionShape", CoerceJavaToLua.coerce(new ScriptRegionShape()));
 

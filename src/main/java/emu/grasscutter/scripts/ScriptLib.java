@@ -360,6 +360,39 @@ public class ScriptLib {
         return manager.getScene().getBlossomManager().addNativeScheduleProgress(groupId);
     }
 
+    public int GoToFlowSuite(int groupId, int suite) {
+        return changeFlow(groupId, suite, 0, FlowSuiteController.Operation.GO);
+    }
+
+    public int SetFlowSuite(int groupId, int suite) {
+        if (groupId <= 0) return 1;
+        return changeFlow(groupId, suite, 0, FlowSuiteController.Operation.SELECT);
+    }
+
+    public int AddExtraFlowSuite(int groupId, int suite, int policy) {
+        return changeFlow(groupId, suite, policy, FlowSuiteController.Operation.ADD);
+    }
+
+    public int RemoveExtraFlowSuite(int groupId, int suite, int policy) {
+        return changeFlow(groupId, suite, policy, FlowSuiteController.Operation.REMOVE);
+    }
+
+    public int KillExtraFlowSuite(int groupId, int suite, int policy) {
+        return changeFlow(groupId, suite, policy, FlowSuiteController.Operation.KILL);
+    }
+
+    private int changeFlow(int groupId, int suite, int policy, FlowSuiteController.Operation operation) {
+        var manager = sceneScriptManager.getIfExists();
+        if (manager == null) return 1;
+        if (groupId == 0) {
+            var group = currentGroup.getIfExists();
+            if (group == null) return 1;
+            groupId = group.id;
+        }
+        return FlowSuiteController.apply(manager, groupId, suite, policy, operation,
+                manager::saveFlowState) ? 0 : 1;
+    }
+
     public int AddExtraGroupSuite(int groupId, int suite) {
         logger.debug("[LUA] Call AddExtraGroupSuite with {},{}", groupId, suite);
         SceneGroup group = getSceneScriptManager().getGroupById(groupId);

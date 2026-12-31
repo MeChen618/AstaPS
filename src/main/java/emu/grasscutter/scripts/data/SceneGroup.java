@@ -39,6 +39,7 @@ public final class SceneGroup {
 
     /* These are not script variables. */
     private transient boolean loaded;
+    @Getter private transient boolean flow;
     private transient CompiledScript script;
     private transient Bindings bindings;
     public String overrideScriptPath;
@@ -86,6 +87,7 @@ public final class SceneGroup {
         }
         // Set flag here so if there is no script, we don't call this function over and over again.
         this.setLoaded(true);
+        this.flow = false;
         // Create the bindings.
         this.bindings = ScriptLoader.getEngine().createBindings();
 
@@ -150,6 +152,14 @@ public final class SceneGroup {
             this.init_config =
                     ScriptLoader.getSerializer()
                             .toObject(SceneInitConfig.class, this.bindings.get("init_config"));
+
+            if (suites.isEmpty() && bindings.get("suite_disk") instanceof LuaTable disk) {
+                var phases = FlowSuiteReader.read(this, disk);
+                if (!phases.isEmpty()) {
+                    suites = phases;
+                    flow = true;
+                }
+            }
 
             // Garbages // TODO: fix properly later
             Object garbagesValue = this.bindings.get("garbages");
