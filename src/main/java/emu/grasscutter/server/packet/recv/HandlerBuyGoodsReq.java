@@ -109,7 +109,7 @@ public class HandlerBuyGoodsReq extends PacketHandler {
         if (costume != null && !hasCostumeUseAction(item)) {
             // Known costumes can be delivered directly when legacy item data omits the use action.
             if (!inventory.payItems(costs, buyCount)) {
-                return new PacketBuyGoodsRsp(Retcode.RET_SHOP_CONTENT_NOT_MATCH);
+                return new PacketBuyGoodsRsp(paymentFailureRetcode(inventory, costs, buyCount));
             }
             player.addCostume(costume.getId());
         } else {
@@ -143,7 +143,8 @@ public class HandlerBuyGoodsReq extends PacketHandler {
                 if (costume == null || status != InventoryAddResult.Status.EFFECT_FAILED) {
                     return new PacketBuyGoodsRsp(
                             switch (status) {
-                                case AUTHORIZATION_FAILED -> Retcode.RET_SHOP_CONTENT_NOT_MATCH;
+                                case AUTHORIZATION_FAILED ->
+                                        paymentFailureRetcode(inventory, costs, buyCount);
                                 case CAPACITY_FULL -> Retcode.RET_PACK_EXCEED_MAX_WEIGHT;
                                 case STACK_LIMIT -> Retcode.RET_ITEM_EXCEED_LIMIT;
                                 default -> Retcode.RET_SVR_ERROR;
@@ -158,6 +159,20 @@ public class HandlerBuyGoodsReq extends PacketHandler {
         player.addShopLimit(goodsId, buyCount, nextRefresh);
         // Return the server's full goods and updated stock.
         return new PacketBuyGoodsRsp(shopType, buyCount, bought + buyCount, goods, nextRefresh);
+    }
+
+    private static Retcode paymentFailureRetcode(
+            Inventory inventory, List<ItemParamData> costs, int buyCount) {
+        int missingItemId = inventory.findInsufficientCostItemId(costs, buyCount);
+        return switch (missingItemId) {
+            case 201 -> Retcode.RET_HCOIN_NOT_ENOUGH;
+            case 202 -> Retcode.RET_SCOIN_NOT_ENOUGH;
+            case 203 -> Retcode.RET_MCOIN_NOT_ENOUGH;
+            default ->
+                    missingItemId > 0
+                            ? Retcode.RET_ITEM_COUNT_NOT_ENOUGH
+                            : Retcode.RET_SHOP_CONTENT_NOT_MATCH;
+        };
     }
 
     private static boolean hasCostumeUseAction(ItemData item) {

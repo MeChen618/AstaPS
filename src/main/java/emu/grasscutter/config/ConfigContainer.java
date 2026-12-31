@@ -470,8 +470,10 @@ public class ConfigContainer {
 
             /**
              * Where the pieces are listed. 1004 is the general goods store - Blanche's Second Life,
-             * in Mondstadt - which is where this server already keeps its custom goods. 1001 is
-             * Paimon's Bargains, reachable from the shop menu without walking anywhere.
+             * in Mondstadt - which is where this server already keeps its custom goods. Use a flat
+             * NPC shop (such as 1004 or 1002); tabbed mall shops like 1001 (Paimon's Bargains)
+             * filter items by {@code secondary_sheet_id}, which is not yet mapped in 7.3 {@code
+             * ShopGoods.proto}, so synthetic artifact goods will be hidden there.
              */
             public int shopId = 1004;
 

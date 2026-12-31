@@ -38,6 +38,94 @@ final class ShopCatalogAndBatchTest {
     }
 
     @Test
+    @DisplayName("ArtifactShop detects tabbed shops like Paimon's Bargains (1001)")
+    void artifactShopDetectsTabbedShops() {
+        assertTrue(ArtifactShop.isTabbedShop(1001, List.of()));
+
+        var flat = new ShopInfo();
+        flat.setGoodsId(100401);
+        flat.setSecondarySheetId(0);
+        assertFalse(ArtifactShop.isTabbedShop(1004, List.of(flat)));
+
+        var tabbed = new ShopInfo();
+        tabbed.setGoodsId(100999);
+        tabbed.setSecondarySheetId(2);
+        assertTrue(ArtifactShop.isTabbedShop(1099, List.of(flat, tabbed)));
+    }
+
+    @Test
+    @DisplayName("Insufficient Mora, Primogems, Crystals, or Cost Items return specific retcodes")
+    void insufficientFundsReturnSpecificRetcodes() throws Exception {
+        var moraGoods =
+                new ShopInfo(
+                        decodeShopGoods(
+                                """
+                                {"goodsId":200001,"shopType":1004,"itemId":115044,"itemCount":1,
+                                 "costScoin":20000,"buyLimit":0}
+                                """));
+        var primoGoods =
+                new ShopInfo(
+                        decodeShopGoods(
+                                """
+                                {"goodsId":200002,"shopType":1004,"itemId":115044,"itemCount":1,
+                                 "costHcoin":160,"buyLimit":0}
+                                """));
+        var crystalGoods =
+                new ShopInfo(
+                        decodeShopGoods(
+                                """
+                                {"goodsId":200003,"shopType":902,"itemId":115044,"itemCount":1,
+                                 "costMcoin":75,"buyLimit":0}
+                                """));
+        var itemGoods =
+                new ShopInfo(
+                        decodeShopGoods(
+                                """
+                                {"goodsId":200004,"shopType":1001,"itemId":104319,"itemCount":1,
+                                 "costItems":[{"id":221,"count":50}],"buyLimit":0}
+                                """));
+
+        var items = GameData.getItemDataMap();
+        var old221 = items.put(221, material(221));
+        var old104319 = items.put(104319, material(104319));
+        var old115044 = items.put(115044, material(115044));
+        try {
+            var server =
+                    serverWith(
+                            Map.of(
+                                    1004, List.of(moraGoods, primoGoods),
+                                    902, List.of(crystalGoods),
+                                    1001, List.of(itemGoods)));
+            var player = quietPlayer();
+            player.setMora(19_999);
+            player.setPrimogems(100);
+            player.setCrystals(50);
+            assertTrue(player.getInventory().addItem(221, 10));
+            var session = new CaptureSession(server);
+            session.setPlayer(player);
+
+            assertEquals(
+                    Retcode.RET_SCOIN_NOT_ENOUGH_VALUE,
+                    buy(session, 1004, moraGoods, 1).getRetcode());
+            assertEquals(
+                    Retcode.RET_HCOIN_NOT_ENOUGH_VALUE,
+                    buy(session, 1004, primoGoods, 1).getRetcode());
+            assertEquals(
+                    Retcode.RET_MCOIN_NOT_ENOUGH_VALUE,
+                    buy(session, 902, crystalGoods, 1).getRetcode());
+            assertEquals(
+                    Retcode.RET_ITEM_COUNT_NOT_ENOUGH_VALUE,
+                    buy(session, 1001, itemGoods, 1).getRetcode());
+            assertNull(player.getInventory().getFirstItem(115044));
+            assertNull(player.getInventory().getFirstItem(104319));
+        } finally {
+            restore(items, 221, old221);
+            restore(items, 104319, old104319);
+            restore(items, 115044, old115044);
+        }
+    }
+
+    @Test
     @DisplayName(
             "ShopGoodsBuilder encodes 7.3 currency fields without duplicating them in cost_item_list")
     void shopGoodsBuilderDoesNotDuplicateVirtualCurrenciesInCostItemList() {
