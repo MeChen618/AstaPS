@@ -1260,11 +1260,14 @@ public class Scene {
                 Grasscutter.getConfig().server.game.loadEntitiesForPlayerRange);
     }
 
+    /** Number of vision-level grids queried for active groups around a player. */
+    public static final int ACTIVE_GROUP_VISION_LEVELS = 4;
+
     public Set<Integer> getPlayerActiveGroups(Player player) {
 
         Position playerPosition = player.getPosition();
         Set<Integer> activeGroups = new HashSet<>();
-        for (int i = 0; i < 4; i++) {
+        for (int i = 0; i < ACTIVE_GROUP_VISION_LEVELS; i++) {
             Grid grid = getScriptManager().getGroupGrids().get(i);
 
             activeGroups.addAll(grid.getNearbyGroups(i, playerPosition));
