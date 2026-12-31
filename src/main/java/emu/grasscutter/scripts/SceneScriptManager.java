@@ -85,7 +85,7 @@ public class SceneScriptManager {
     private ScriptMonsterTideService scriptMonsterTideService;
     private final List<ScriptMonsterTideService> monsterTides = new ArrayList<>();
     private boolean restoringMonster;
-    private ScriptMonsterSpawnService scriptMonsterSpawnService;
+    private volatile ScriptMonsterSpawnService scriptMonsterSpawnService;
 
     /** blockid - loaded groupSet */
     private final Map<Integer, Set<SceneGroup>> loadedGroupSetPerBlock;
@@ -1532,6 +1532,7 @@ public class SceneScriptManager {
     /** Same as {@link #createMonster}, but the caller chooses where it appears. Backs ScriptLib. */
     public EntityMonster createMonsterByConfigIdByPos(
             SceneGroup group, int configId, Position pos, Position rot) {
+        if (this.destroyed) return null;
         if (!emu.grasscutter.game.dailytask.DailyTaskGroupLifecycle.maySpawnFromGroup(this, group))
             return null;
         if (group == null || group.monsters == null) return null;
@@ -1560,9 +1561,10 @@ public class SceneScriptManager {
         entity.setPoseId(monster.pose_id);
         entity.setMetaMonster(monster);
 
-        this.getScriptMonsterSpawnService()
-                .onMonsterCreatedListener
-                .forEach(action -> action.onNotify(entity));
+        var spawnService = this.getScriptMonsterSpawnService();
+        if (spawnService != null) {
+            spawnService.onMonsterCreatedListener.forEach(action -> action.onNotify(entity));
+        }
 
         return entity;
     }
@@ -1583,6 +1585,7 @@ public class SceneScriptManager {
     }
 
     public EntityMonster createMonster(int groupId, int blockId, SceneMonster monster) {
+        if (this.destroyed) return null;
         if (!emu.grasscutter.game.dailytask.DailyTaskGroupLifecycle.maySpawn(this, groupId))
             return null;
         var activeScene = getScene();
@@ -1611,9 +1614,10 @@ public class SceneScriptManager {
         entity.setMetaMonster(monster);
 
         if (!this.isRestoringMonster()) {
-            this.getScriptMonsterSpawnService()
-                    .onMonsterCreatedListener
-                    .forEach(action -> action.onNotify(entity));
+            var spawnService = this.getScriptMonsterSpawnService();
+            if (spawnService != null) {
+                spawnService.onMonsterCreatedListener.forEach(action -> action.onNotify(entity));
+            }
         }
 
         return entity;

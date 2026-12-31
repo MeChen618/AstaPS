@@ -67,6 +67,30 @@ final class SceneScriptLifecycleTest {
     }
 
     @Test
+    void monsterCreationAndTideCleanupAfterDestroyDoNotThrow() {
+        var manager = scene.getScriptManager();
+        var group = group();
+        var monster = new SceneMonster();
+        monster.config_id = 1001;
+        monster.monster_id = 20010101;
+        monster.level = 1;
+        group.monsters = Map.of(monster.config_id, monster);
+
+        var tide =
+                new emu.grasscutter.scripts.service.ScriptMonsterTideService(
+                        manager, "wave", group, 1, 1, new Integer[] {monster.config_id});
+        manager.onDestroy();
+
+        assertNull(manager.createMonster(group.id, group.block_id, monster));
+        assertNull(manager.createMonsterByConfigIdByPos(group, monster.config_id, null, null));
+        assertDoesNotThrow(tide::unload);
+        assertDoesNotThrow(
+                () ->
+                        new emu.grasscutter.scripts.service.ScriptMonsterTideService(
+                                manager, "late", group, 1, 1, new Integer[] {monster.config_id}));
+    }
+
+    @Test
     void destroyDuringAnEventSavesWhenTheEventReturns() throws Exception {
         var savesDuringEvent = new AtomicInteger(-1);
         var manager =
