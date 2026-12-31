@@ -113,7 +113,7 @@ def lua_index(text, scene, group, listeners, emitters):
             continue
         source = fields.get("source", "")
         event = trigger[2]
-        if event in ("QUEST_START", "QUEST_FINISH"):
+        if event in ("QUEST_START", "QUEST_FINISH") and "source" in fields:
             listeners[scene, group, event[6:]].add(source)
         if fields.get("action"):
             actions[fields["action"]].append((event, source))

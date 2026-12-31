@@ -67,6 +67,11 @@ class TraceTest(unittest.TestCase):
             "group_file_not_seen": 1, "listener_not_seen": 1, "notification_not_seen": 1})
         self.assertEqual(result["stats"]["notification_targets"], 2)
 
+    def test_missing_source_is_not_an_explicit_quest_wildcard(self):
+        self.file.write_text('t = {event=EventType.EVENT_QUEST_START,action="run"}')
+        self.assertEqual(self.scan(row(1, beginExec=[notify("41")]))["counts"],
+                         {"listener_not_seen": 1})
+
     def test_wildcards_and_dynamic_source(self):
         self.file.write_text('t = {event=EventType.EVENT_QUEST_START,source=""}')
         self.assertFalse(self.scan(row(1, beginExec=[notify("41")]))["findings"])
