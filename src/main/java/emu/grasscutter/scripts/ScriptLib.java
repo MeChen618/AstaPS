@@ -96,6 +96,13 @@ public class ScriptLib {
         return Optional.of(this.currentGroup.get());
     }
 
+    /** These group-scoped helpers accept zero for the calling Lua group, never a wildcard. */
+    private int resolveGroupId(int groupId) {
+        if (groupId != 0) return groupId;
+        var group = currentGroup.getIfExists();
+        return group == null ? 0 : group.id;
+    }
+
     public void removeCurrentGroup() {
         this.currentGroup.remove();
     }
@@ -361,6 +368,8 @@ public class ScriptLib {
     }
 
     public int AddExtraGroupSuite(int groupId, int suite) {
+        groupId = resolveGroupId(groupId);
+        if (groupId == 0) return 1;
         logger.debug("[LUA] Call AddExtraGroupSuite with {},{}", groupId, suite);
         SceneGroup group = getSceneScriptManager().getGroupById(groupId);
         SceneGroupInstance groupInstance = getSceneScriptManager().getGroupInstanceById(groupId);
@@ -565,6 +574,8 @@ public class ScriptLib {
     }
 
     public int ChangeGroupVariableValueByGroup(String var, int value, int groupId) {
+        groupId = resolveGroupId(groupId);
+        if (groupId == 0) return -1;
         logger.debug("[LUA] Call ChangeGroupVariableValueByGroup with {},{}", var, groupId);
         val variables = getSceneScriptManager().getVariables(groupId);
 
@@ -601,6 +612,8 @@ public class ScriptLib {
      * truthy - a 0 would read as "yes it is there" and invert the check.
      */
     public boolean CheckIsInGroup(int groupId, int configId) {
+        groupId = resolveGroupId(groupId);
+        if (groupId == 0) return false;
         logger.debug("[LUA] Call CheckIsInGroup with {},{}", groupId, configId);
         return getSceneScriptManager().getScene().getEntityByConfigId(configId, groupId) != null;
     }
@@ -829,6 +842,8 @@ public class ScriptLib {
     }
 
     public int DelWorktopOptionByGroupId(int groupId, int configId, int option) {
+        groupId = resolveGroupId(groupId);
+        if (groupId == 0) return 1;
         logger.debug(
                 "[LUA] Call DelWorktopOptionByGroupId with {},{},{}", groupId, configId, option);
         val entity = getSceneScriptManager().getScene().getEntityByConfigId(configId, groupId);
@@ -966,12 +981,11 @@ public class ScriptLib {
     }
 
     public int GetGadgetStateByConfigId(int groupId, int configId) {
+        groupId = resolveGroupId(groupId);
+        if (groupId == 0) return -1;
         logger.debug("[LUA] Call GetGadgetStateByConfigId with {},{}", groupId, configId);
         val scene = getSceneScriptManager().getScene();
-        val gadget =
-                groupId == 0
-                        ? scene.getEntityByConfigId(configId, getCurrentGroup().get().id)
-                        : scene.getEntityByConfigId(configId, groupId);
+        val gadget = scene.getEntityByConfigId(configId, groupId);
         if (!(gadget instanceof EntityGadget)) {
             return -1;
         }
@@ -1009,12 +1023,16 @@ public class ScriptLib {
     }
 
     public int GetGroupMonsterCountByGroupId(int groupId) {
+        groupId = resolveGroupId(groupId);
+        if (groupId == 0) return 0;
         int count = groupMonsterCount(groupId);
         logger.debug("[LUA] Call GetGroupMonsterCountByGroupId with {} = {}", groupId, count);
         return count;
     }
 
     public int GetGroupSuite(int groupId) {
+        groupId = resolveGroupId(groupId);
+        if (groupId == 0) return 0;
         logger.debug("[LUA] Call GetGroupSuite with {}", groupId);
         var instance = getSceneScriptManager().getGroupInstanceById(groupId);
         if (instance != null) return instance.getActiveSuiteId();
@@ -1037,6 +1055,8 @@ public class ScriptLib {
     }
 
     public int GetGroupVariableValueByGroup(String var, int groupId) {
+        groupId = resolveGroupId(groupId);
+        if (groupId == 0) return 0;
         int returnValue = getSceneScriptManager().getVariables(groupId).getOrDefault(var, 0);
         logger.debug(
                 "[LUA] Call GetGroupVariableValueByGroup with {},{} = {}",
@@ -1487,6 +1507,8 @@ public class ScriptLib {
     }
 
     public int RemoveEntityByConfigId(int groupId, int entityType, int configId) {
+        groupId = resolveGroupId(groupId);
+        if (groupId == 0) return 1;
         logger.debug("[LUA] Call RemoveEntityByConfigId");
         val entity = getSceneScriptManager().getScene().getEntityByConfigId(configId, groupId);
         if (entity == null || entity.getEntityType().getValue() != entityType) {
@@ -1499,6 +1521,8 @@ public class ScriptLib {
     }
 
     public int RemoveExtraGroupSuite(int groupId, int suite) {
+        groupId = resolveGroupId(groupId);
+        if (groupId == 0) return 1;
         logger.debug("[LUA] Call RemoveExtraGroupSuite with {},{}", groupId, suite);
         SceneGroup group = getSceneScriptManager().getGroupById(groupId);
         if (group == null || group.monsters == null) {
@@ -1605,6 +1629,8 @@ public class ScriptLib {
     }
 
     public int SetGadgetEnableInteract(int groupId, int configId, boolean enable) {
+        groupId = resolveGroupId(groupId);
+        if (groupId == 0) return 1;
         logger.debug("[LUA] Call SetGadgetEnableInteract with {} {} {}", groupId, configId, enable);
 
         EntityGadget gadget = null;
@@ -1675,6 +1701,8 @@ public class ScriptLib {
     }
 
     public int SetGroupGadgetStateByConfigId(int groupId, int configId, int gadgetState) {
+        groupId = resolveGroupId(groupId);
+        if (groupId == 0) return -1;
         logger.debug(
                 "[LUA] Call SetGroupGadgetStateByConfigId with {},{},{}",
                 groupId,
@@ -1733,6 +1761,8 @@ public class ScriptLib {
     }
 
     public int SetGroupVariableValueByGroup(String var, int value, int groupId) {
+        groupId = resolveGroupId(groupId);
+        if (groupId == 0) return -1;
         logger.debug("[LUA] Call SetGroupVariableValueByGroup with {},{},{}", var, value, groupId);
         val variables = getSceneScriptManager().getVariables(groupId);
         val old = variables.getOrDefault(var, value);
@@ -1967,6 +1997,8 @@ public class ScriptLib {
     }
 
     public int SetWorktopOptionsByGroupId(int groupId, int configId, int[] options) {
+        groupId = resolveGroupId(groupId);
+        if (groupId == 0) return 1;
         logger.debug(
                 "[LUA] Call SetWorktopOptionsByGroupId with {},{},{}", groupId, configId, options);
         val entity = getSceneScriptManager().getScene().getEntityByConfigId(configId, groupId);
