@@ -780,6 +780,24 @@ public class Inventory extends BasePlayerManager implements Iterable<GameItem> {
         return totals != null && canPayQuote(totals);
     }
 
+    /**
+     * Returns the first item ID in the combined payment quote that the player cannot afford, {@code
+     * -1} if the quote is invalid or overflows, or {@code 0} if affordable.
+     */
+    public synchronized int findInsufficientCostItemId(
+            Iterable<ItemParamData> costItems, int quantity) {
+        Map<Integer, Integer> totals = InventoryPaymentQuote.calculate(costItems, quantity);
+        if (totals == null) {
+            return -1;
+        }
+        for (var cost : totals.entrySet()) {
+            if (getVirtualItemCount(cost.getKey()) < cost.getValue()) {
+                return cost.getKey();
+            }
+        }
+        return 0;
+    }
+
     private boolean canPayQuote(Map<Integer, Integer> totals) {
         for (var cost : totals.entrySet()) {
             if (getVirtualItemCount(cost.getKey()) < cost.getValue()) {

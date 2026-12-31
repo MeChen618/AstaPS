@@ -99,6 +99,16 @@ public class ArtifactShop {
         if (pieces.isEmpty()) return;
 
         var items = shopData.computeIfAbsent(options.shopId, k -> new ArrayList<ShopInfo>());
+        if (isTabbedShop(options.shopId, items)) {
+            Grasscutter.getLogger()
+                    .warn(
+                            "artifactShop.shopId={} is a tabbed shop (e.g. Paimon's Bargains)."
+                                    + " Synthetic artifact goods are hidden by the 7.3 client until"
+                                    + " ShopGoods.secondary_sheet_id is mapped; consider using a"
+                                    + " flat NPC shop such as 1004 (Blanche, Mondstadt General"
+                                    + " Goods).",
+                            options.shopId);
+        }
         int goodsId = GOODS_ID_BASE;
         for (ItemData piece : pieces) {
             items.add(makeGoods(goodsId, piece, options));
@@ -108,6 +118,16 @@ public class ArtifactShop {
 
         Grasscutter.getLogger()
                 .info("Listed {} 5-star artifacts in shop {}.", pieces.size(), options.shopId);
+    }
+
+    /**
+     * Reports whether a shop uses secondary sub-tabs (such as Paimon's Bargains, 1001), where
+     * synthetic goods without a mapped {@code secondary_sheet_id} are hidden by the 7.3 client.
+     */
+    static boolean isTabbedShop(int shopId, List<ShopInfo> existingItems) {
+        if (shopId == 1001) return true;
+        if (existingItems == null || existingItems.isEmpty()) return false;
+        return existingItems.stream().anyMatch(item -> item != null && item.getSecondarySheetId() > 0);
     }
 
     /** The piece this goods id sells, or null when the id is not one of ours. */
