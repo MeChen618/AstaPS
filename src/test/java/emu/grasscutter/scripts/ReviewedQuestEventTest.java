@@ -72,7 +72,11 @@ final class ReviewedQuestEventTest {
     }
 
     private SceneTrigger listen(String triggerName, String source) throws Exception {
-        var group = SceneGroup.of(133001004);
+        return listen(133001004, triggerName, source);
+    }
+
+    private SceneTrigger listen(int groupId, String triggerName, String source) throws Exception {
+        var group = SceneGroup.of(groupId);
         var bindings = new SimpleBindings();
         bindings.put("record", new TwoArgFunction() {
             @Override public LuaValue call(LuaValue context, LuaValue event) {
@@ -178,6 +182,54 @@ final class ReviewedQuestEventTest {
         listen("QUEST_START_4016", "7900107");
         SERVER.game.enableScriptInBigWorld = false;
         quest.start();
+        assertTrue(sent.isEmpty());
+    }
+
+    private GameQuest flowQuest(int mainId, int step, String begin) {
+        var player = quest.getOwner();
+        var parent = new GameMainQuest(player, mainId);
+        var data = new Gson().fromJson("{mainId:" + mainId + ",subId:" + step
+                + ",beginExec:[" + begin + "],finishExec:[],failExec:[],"
+                + "finishCond:[],failCond:[],gainItems:[]}", QuestData.class);
+        var active = new GameQuest(parent, data) {
+            @Override public void triggerStateEvents() {}
+            @Override public void save() {}
+        };
+        parent.getChildQuests().put(step, active);
+        player.getQuestManager().getMainQuests().put(mainId, parent);
+        return active;
+    }
+
+    @Test
+    void theActiveCombatPhaseReceivesOnlyItsOwnQuestStart() throws Exception {
+        listen(133210087, "QUEST_START_87011", "7215202");
+        listen(133210087, "unrelated", "");
+        listen(133210071, "QUEST_START_71003", "7215203");
+        flowQuest(72152, 7215202, "").start();
+        assertEquals(1, sent.size());
+        assertEquals(133210087, sent.getFirst().getGroupId());
+        deliver();
+        assertEquals(List.of("QUEST_START_87011"), actions);
+    }
+
+    @Test
+    void twoNamedListenersForTheSameSourceAreDeliveredIndividually() throws Exception {
+        listen(133210208, "QUEST_START_208010", "7215003");
+        listen(133210208, "QUEST_START_208020", "7215003");
+        flowQuest(72150, 7215003, "").start();
+        assertEquals(2, sent.size());
+        deliver();
+        assertEquals(2, actions.size());
+        assertEquals(Set.of("QUEST_START_208010", "QUEST_START_208020"), Set.copyOf(actions));
+    }
+
+    @Test
+    void explicitGroupActionStillTakesPrecedence() throws Exception {
+        listen(133210087, "QUEST_START_87011", "7215202");
+        var active = flowQuest(72152, 7215202,
+                "{type:'QUEST_EXEC_NOTIFY_GROUP_LUA',param:['3','133210079,133210087']}");
+        active.setState(QuestState.QUEST_STATE_UNFINISHED);
+        ReviewedQuestEvent.onStart(active);
         assertTrue(sent.isEmpty());
     }
 }
