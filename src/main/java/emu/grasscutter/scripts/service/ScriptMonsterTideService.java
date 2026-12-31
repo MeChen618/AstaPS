@@ -98,14 +98,15 @@ public final class ScriptMonsterTideService {
         this.source = source;
 
         synchronized (sceneScriptManager) {
-            this.sceneScriptManager
-                    .getScriptMonsterSpawnService()
-                    .addMonsterCreatedListener(onMonsterCreated);
-            this.sceneScriptManager
-                    .getScriptMonsterSpawnService()
-                    .addMonsterDeadListener(onMonsterDead);
+            var spawnService = this.sceneScriptManager.getScriptMonsterSpawnService();
+            if (spawnService == null || sceneScriptManager.isDestroyed()) {
+                this.unloaded = true;
+            } else {
+                spawnService.addMonsterCreatedListener(onMonsterCreated);
+                spawnService.addMonsterDeadListener(onMonsterDead);
+            }
         }
-        if (spawnFirstTurn) spawnFirstTurn();
+        if (spawnFirstTurn && !this.unloaded) spawnFirstTurn();
     }
 
     /** First-turn publication uses the same scene -> scripts lock order as scene departure. */
@@ -210,12 +211,11 @@ public final class ScriptMonsterTideService {
     public void unload() {
         synchronized (sceneScriptManager) {
             unloaded = true;
-            this.sceneScriptManager
-                    .getScriptMonsterSpawnService()
-                    .removeMonsterCreatedListener(onMonsterCreated);
-            this.sceneScriptManager
-                    .getScriptMonsterSpawnService()
-                    .removeMonsterDeadListener(onMonsterDead);
+            var spawnService = this.sceneScriptManager.getScriptMonsterSpawnService();
+            if (spawnService != null) {
+                spawnService.removeMonsterCreatedListener(onMonsterCreated);
+                spawnService.removeMonsterDeadListener(onMonsterDead);
+            }
         }
     }
 }
