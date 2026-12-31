@@ -226,7 +226,7 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
     /**********
      * Condition checking for setting open states.
      **********/
-    private boolean isQuestFinished(int questId) {
+    public boolean isQuestFinished(int questId) {
         if (this.player.getQuestManager() == null) return false;
         var quest = this.player.getQuestManager().getQuestById(questId);
         return quest != null && quest.getState() == QuestState.QUEST_STATE_FINISHED;
