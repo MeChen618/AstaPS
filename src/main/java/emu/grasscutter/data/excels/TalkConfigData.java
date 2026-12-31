@@ -30,6 +30,12 @@ public final class TalkConfigData extends GameResource {
             alternate = {"_npcId"})
     private List<Integer> npcId;
 
+    @SerializedName(value = "loadType", alternate = {"_loadType"})
+    private String loadType;
+
+    @SerializedName(value = "extraLoadMarkId", alternate = {"_extraLoadMarkId"})
+    private com.google.gson.JsonElement extraLoadMarkId;
+
     @Override
     public void onLoad() {
         this.finishExec =

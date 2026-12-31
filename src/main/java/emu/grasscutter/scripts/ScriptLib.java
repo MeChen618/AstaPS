@@ -1657,6 +1657,17 @@ public class ScriptLib {
         return 0;
     }
 
+    public int SetGadgetTalkByConfigId(int groupId, int configId, int state) {
+        var manager = sceneScriptManager.getIfExists();
+        if (manager == null || manager.isDestroyed() || manager.getScene() == null
+                || groupId <= 0 || configId <= 0 || state < 0) return -1;
+        var scene = manager.getScene();
+        var entity = scene.getEntityByConfigId(configId, groupId);
+        if (!(entity instanceof EntityGadget gadget)) return -1;
+        if (gadget.changeTalkState(state)) scene.updateEntity(gadget);
+        return 0;
+    }
+
     public int SetGadgetStateByConfigId(int configId, int gadgetState) {
         logger.debug(
                 "[LUA] Call SetGadgetStateByConfigId with {},{}, current group {}",

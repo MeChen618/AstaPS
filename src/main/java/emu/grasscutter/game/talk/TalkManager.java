@@ -75,14 +75,29 @@ public final class TalkManager extends BasePlayerManager {
                 result.complete(true); return () -> {};
             }
             if (!admission.test(new PlayerNpcTalkEvent(player, data, talkId, entityId))) return null;
-            if (!skip && data != null && !isTalkNpc(data, player.getScene().getEntityById(entityId))) return null;
+            var scene = player.getScene();
+            boolean gadgetTalk = !skip && GadgetTalk.hasStateAction(data);
+            var target = gadgetTalk ? GadgetTalk.target(scene, data, entityId) : null;
+            if (gadgetTalk) {
+                if (target == null || !GadgetTalk.validActions(data)) return null;
+            } else if (!skip && data != null
+                    && (scene == null || !isTalkNpc(data, scene.getEntityById(entityId)))) return null;
             var prepared = new PreparedTalk() {
                 boolean used;
                 public void run() {
                     if (used) return;
                     used = true;
-                    if (data != null && data.getFinishExec() != null)
-                        data.getFinishExec().forEach(e -> finishExec.accept(data, e));
+                    if (data != null && data.getFinishExec() != null) {
+                        for (var action : data.getFinishExec()) {
+                            if (gadgetTalk && action.getType() == TalkExec.TALK_EXEC_SET_GADGET_STATE) {
+                                if (player.getScene() != scene
+                                        || GadgetTalk.target(scene, data, entityId) != target) return;
+                                GadgetTalk.apply(player, target, talkId, action);
+                            } else {
+                                finishExec.accept(data, action);
+                            }
+                        }
+                    }
                     if (ownerId > 0) saveTalkToQuest(talkId, ownerId);
                     progress.accept(QUEST_CONTENT_COMPLETE_ANY_TALK, talkId);
                     progress.accept(QUEST_CONTENT_COMPLETE_TALK, talkId);

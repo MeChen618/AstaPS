@@ -61,6 +61,15 @@ public class EntityGadget extends EntityBaseGadget {
     @Getter @Setter private List<GameEntity> children = new ArrayList<>();
 
     @Getter private int state;
+
+    // Conversation state is independent of the gadget's physical or puzzle state.
+    @Getter private volatile int gadgetTalkState;
+
+    public synchronized boolean changeTalkState(int value) {
+        if (value < 0 || value == gadgetTalkState) return false;
+        gadgetTalkState = value;
+        return true;
+    }
     @Getter @Setter private int pointType;
     @Getter private GadgetContent content;
 
@@ -920,6 +929,7 @@ public class EntityGadget extends EntityBaseGadget {
                         .setGroupId(this.getGroupId())
                         .setConfigId(this.getConfigId())
                         .setGadgetState(this.getState())
+                        .setGadgetTalkState(getGadgetTalkState())
                         .setIsEnableInteract(
                                 emu.grasscutter.game.entity.gadget.GatherInteractHelper
                                         .safeClientInteractEnabled(this))
