@@ -26,6 +26,7 @@ import org.luaj.vm2.LuaTable;
 @ExtendWith(ServerResourceFixture.class)
 final class LevelTagLifecycleTest {
     private final Gson gson = new Gson();
+    private final List<Integer> stopped = new ArrayList<>();
     private final List<Integer> removed = new ArrayList<>();
     private final List<ScriptArgs> events = new ArrayList<>();
     private final Map<Integer, LevelTagData> oldTags = new HashMap<>();
@@ -66,6 +67,7 @@ final class LevelTagLifecycleTest {
                 }
             };
             var scripts = new SceneScriptManager(scene) {
+                @Override public void unloadMonsterTides(int groupId) { stopped.add(groupId); }
                 @Override public Future<?> callEvent(ScriptArgs args) {
                     events.add(args);
                     return CompletableFuture.completedFuture(null);
@@ -125,6 +127,20 @@ final class LevelTagLifecycleTest {
         assertEquals(List.of(41), removed);
         assertEquals(0, lib.ChangeToTargetLevelTag(991002));
         assertEquals(List.of(41), removed);
+    }
+
+    @Test
+    void anUnscopedOutgoingTagRetiresOnlyItsUnclaimedTides() {
+        tag(991001, 0, "[41,42,43]");
+        for (int id : List.of(41, 42, 43)) {
+            var group = SceneGroup.of(id);
+            group.dynamic_load = true;
+            group.dontUnload = id == 43;
+            scene.getLoadedGroups().add(group);
+        }
+        assertEquals(0, lib.ChangeToTargetLevelTag(991002));
+        assertEquals(List.of(41), removed);
+        assertEquals(removed, stopped);
     }
 
     @Test

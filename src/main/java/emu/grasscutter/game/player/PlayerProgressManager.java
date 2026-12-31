@@ -1592,7 +1592,7 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
     // Unregistering a group looks it up and can otherwise load an absent script just to remove it.
     private void retireLevelTagGroups(emu.grasscutter.game.world.Scene scene, int previous) {
         var oldTag = GameData.getLevelTagDataMap().get(previous);
-        if (oldTag == null || oldTag.getSceneId() != scene.getId()
+        if (oldTag == null || (oldTag.getSceneId() > 0 && oldTag.getSceneId() != scene.getId())
                 || oldTag.getLoadDynamicGroupList() == null
                 || oldTag.getLoadDynamicGroupList().isEmpty()) return;
 
@@ -1618,8 +1618,10 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
         if (challenge != null && challenge.getGroup() != null)
             retired.remove(challenge.getGroup().id);
         for (var group : List.copyOf(scene.getLoadedGroups())) {
-            if (group.id > 0 && group.dynamic_load && !group.dontUnload && retired.contains(group.id))
-                scene.unregisterDynamicGroup(group.id);
+            if (group.id > 0 && group.dynamic_load && !group.dontUnload && retired.contains(group.id)
+                    && scene.unregisterDynamicGroup(group.id)) {
+                scene.getScriptManager().unloadMonsterTides(group.id);
+            }
         }
     }
 
