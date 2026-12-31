@@ -142,7 +142,7 @@ public final class GameServer extends KcpServer implements Iterable<Player> {
 
         var channelConfig = new ChannelConfig();
         channelConfig.nodelay(true, GAME_INFO.kcpInterval, 2, true);
-        channelConfig.setMtu(1400);
+        channelConfig.setMtu(GameSession.KCP_MTU);
         channelConfig.setSndwnd(256);
         channelConfig.setRcvwnd(256);
         channelConfig.setTimeoutMillis(30 * 1000); // 30s

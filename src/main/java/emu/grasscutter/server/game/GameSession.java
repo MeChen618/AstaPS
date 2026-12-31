@@ -17,6 +17,21 @@ import java.nio.file.Path;
 import lombok.*;
 
 public class GameSession implements GameSessionManager.KcpChannel {
+    /** Default KCP MTU configured by {@link GameServer}. */
+    public static final int KCP_MTU = 1400;
+
+    /** KCP header overhead per fragment ({@code IKCP_OVERHEAD} in java-Kcp). */
+    public static final int KCP_OVERHEAD = 28;
+
+    /** Maximum fragments a single KCP message can carry (8-bit {@code frg} field). */
+    public static final int KCP_MAX_FRAGMENTS = 255;
+
+    /** Hard byte ceiling for a single serialized packet over KCP (349,860 bytes at MTU 1400). */
+    public static final int MAX_KCP_PACKET_BYTES = KCP_MAX_FRAGMENTS * (KCP_MTU - KCP_OVERHEAD);
+
+    /** Conservative protobuf payload budget for chunked login sync packets (256 KiB). */
+    public static final int MAX_CHUNKED_PAYLOAD_BYTES = 256 * 1024;
+
     private final GameServer server;
     private GameSessionManager.KcpTunnel tunnel;
 
@@ -165,6 +180,21 @@ public class GameSession implements GameSessionManager.KcpChannel {
                         this, "SEND", packet.getOpcode(), packet.getData(), null);
 
                 var bytes = packet.build();
+                if (bytes.length > MAX_KCP_PACKET_BYTES) {
+                    int mss = KCP_MTU - KCP_OVERHEAD;
+                    int fragments = (bytes.length + mss - 1) / mss;
+                    Grasscutter.getLogger()
+                            .error(
+                                    "Packet {} (opcode {}) is {} bytes ({} KCP fragments), exceeding"
+                                            + " the {}-fragment ({} bytes) KCP limit and will be"
+                                            + " dropped by java-Kcp.",
+                                    packet.getClass().getSimpleName(),
+                                    packet.getOpcode(),
+                                    bytes.length,
+                                    fragments,
+                                    KCP_MAX_FRAGMENTS,
+                                    MAX_KCP_PACKET_BYTES);
+                }
                 if (packet.shouldEncrypt) {
                     if (Grasscutter.getConfig().server.game.useXorEncryption) {
                         Crypto.xor(

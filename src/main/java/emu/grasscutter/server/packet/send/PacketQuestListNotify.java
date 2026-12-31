@@ -4,13 +4,44 @@ import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.quest.enums.QuestState;
 import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.QuestListNotifyOuterClass.QuestListNotify;
+import emu.grasscutter.net.proto.QuestOuterClass.Quest;
+import emu.grasscutter.server.game.GameSession;
+import java.util.ArrayList;
+import java.util.Collection;
+import java.util.List;
 
 public class PacketQuestListNotify extends BasePacket {
 
     public PacketQuestListNotify(Player player) {
+        this(collectQuests(player));
+    }
+
+    private PacketQuestListNotify(Collection<Quest> quests) {
         super(PacketOpcodes.QuestListNotify, true);
 
-        QuestListNotify.Builder proto = QuestListNotify.newBuilder();
+        this.setData(QuestListNotify.newBuilder().addAllQuestList(quests));
+    }
+
+    /**
+     * Builds the initial {@code QuestListNotify} plus any follow-up {@code QuestListUpdateNotify}
+     * chunks needed to stay below KCP's 255-fragment limit.
+     */
+    public static List<BasePacket> buildPackets(Player player) {
+        return buildPackets(player, GameSession.MAX_CHUNKED_PAYLOAD_BYTES);
+    }
+
+    static List<BasePacket> buildPackets(Player player, int maxPayloadBytes) {
+        var chunks = PacketPayloadChunker.chunk(collectQuests(player), maxPayloadBytes);
+        var packets = new ArrayList<BasePacket>(chunks.size());
+        packets.add(new PacketQuestListNotify(chunks.get(0)));
+        for (int i = 1; i < chunks.size(); i++) {
+            packets.add(PacketQuestListUpdateNotify.fromProtos(chunks.get(i)));
+        }
+        return packets;
+    }
+
+    private static List<Quest> collectQuests(Player player) {
+        var quests = new ArrayList<Quest>();
 
         // With questing off, an account that played with it ON still has its old sub-quests saved,
         // and sending them back as unfinished is what makes the client replay the opening cutscene
@@ -22,7 +53,8 @@ public class PacketQuestListNotify extends BasePacket {
         player.getQuestManager()
                 .forEachQuest(quest -> {
                     var state = quest.getState();
-                    if (state == QuestState.QUEST_STATE_UNSTARTED || quest.isRetiredWithParent()) return;
+                    if (state == QuestState.QUEST_STATE_UNSTARTED || quest.isRetiredWithParent())
+                        return;
                     if (state != QuestState.QUEST_STATE_FINISHED
                             && forcedFinished != null
                             && forcedFinished.contains(quest.getMainQuestId())) {
@@ -35,9 +67,9 @@ public class PacketQuestListNotify extends BasePacket {
                             && quest.getMainQuestId() != 303
                             && !emu.grasscutter.game.quest.QuestManager.isQuestVisible(quest))
                         return;
-                    proto.addQuestList(quest.toProto());
+                    quests.add(quest.toProto());
                 });
 
-        this.setData(proto);
+        return quests;
     }
 }

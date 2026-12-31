@@ -10,10 +10,18 @@ import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.ItemOuterClass.Item;
 import emu.grasscutter.net.proto.PlayerStoreNotifyOuterClass.PlayerStoreNotify;
 import emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType;
+import emu.grasscutter.server.game.GameSession;
+import java.util.ArrayList;
+import java.util.Collection;
+import java.util.List;
 
 public class PacketPlayerStoreNotify extends BasePacket {
 
     public PacketPlayerStoreNotify(Player player) {
+        this(player, collectItems(player));
+    }
+
+    private PacketPlayerStoreNotify(Player player, Collection<Item> items) {
         super(PacketOpcodes.PlayerStoreNotify);
 
         this.buildHeader(2);
@@ -21,12 +29,8 @@ public class PacketPlayerStoreNotify extends BasePacket {
         PlayerStoreNotify.Builder p =
                 PlayerStoreNotify.newBuilder()
                         .setStoreType(StoreType.StoreType_STORE_PACK)
-                        .setWeightLimit(GAME_OPTIONS.inventoryLimits.all);
-
-        for (GameItem item : player.getInventory()) {
-            Item itemProto = item.toProto();
-            p.addItemList(itemProto);
-        }
+                        .setWeightLimit(GAME_OPTIONS.inventoryLimits.all)
+                        .addAllItemList(items);
 
         this.setData(p.build());
 
@@ -34,28 +38,56 @@ public class PacketPlayerStoreNotify extends BasePacket {
         // Delay must outlast cold-start onLogin. Use isConnected (not isActive): ACTIVE is only
         // set at the very end of onLogin, and isActive()-at-1s previously skipped → TxtItemName.
         ArtifactTransmuterSystem.clearLoginOfferFlag(player.getUid());
-        Grasscutter.getGameServer()
-                .getScheduler()
-                .scheduleDelayedTask(
-                        () -> {
-                            try {
-                                if (player.getSession() != null
-                                        && player.getSession().isConnected()) {
-                                    ArtifactTransmuterSystem.sendLoginNotifyOnce(player);
-                                } else {
+        var server = Grasscutter.getGameServer();
+        if (server != null && server.getScheduler() != null) {
+            server.getScheduler()
+                    .scheduleDelayedTask(
+                            () -> {
+                                try {
+                                    if (player.getSession() != null
+                                            && player.getSession().isConnected()) {
+                                        ArtifactTransmuterSystem.sendLoginNotifyOnce(player);
+                                    } else {
+                                        Grasscutter.getLogger()
+                                                .warn(
+                                                        "ArtifactTransmuter login Offer skipped uid={} (no session)",
+                                                        player.getUid());
+                                    }
+                                } catch (Throwable t) {
                                     Grasscutter.getLogger()
                                             .warn(
-                                                    "ArtifactTransmuter login Offer skipped uid={} (no session)",
-                                                    player.getUid());
+                                                    "ArtifactTransmuter login Offer failed uid={}: {}",
+                                                    player.getUid(),
+                                                    t.toString());
                                 }
-                            } catch (Throwable t) {
-                                Grasscutter.getLogger()
-                                        .warn(
-                                                "ArtifactTransmuter login Offer failed uid={}: {}",
-                                                player.getUid(),
-                                                t.toString());
-                            }
-                        },
-                        8);
+                            },
+                            8);
+        }
+    }
+
+    /**
+     * Builds the initial {@code PlayerStoreNotify} plus any follow-up {@code StoreItemChangeNotify}
+     * chunks needed to stay below KCP's 255-fragment limit.
+     */
+    public static List<BasePacket> buildPackets(Player player) {
+        return buildPackets(player, GameSession.MAX_CHUNKED_PAYLOAD_BYTES);
+    }
+
+    static List<BasePacket> buildPackets(Player player, int maxPayloadBytes) {
+        var chunks = PacketPayloadChunker.chunk(collectItems(player), maxPayloadBytes);
+        var packets = new ArrayList<BasePacket>(chunks.size());
+        packets.add(new PacketPlayerStoreNotify(player, chunks.get(0)));
+        for (int i = 1; i < chunks.size(); i++) {
+            packets.add(PacketStoreItemChangeNotify.fromProtos(chunks.get(i)));
+        }
+        return packets;
+    }
+
+    private static List<Item> collectItems(Player player) {
+        var items = new ArrayList<Item>();
+        for (GameItem item : player.getInventory()) {
+            items.add(item.toProto());
+        }
+        return items;
     }
 }
