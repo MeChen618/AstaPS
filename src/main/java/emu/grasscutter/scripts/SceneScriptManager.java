@@ -25,6 +25,7 @@ import io.netty.util.concurrent.FastThreadLocalThread;
 import it.unimi.dsi.fastutil.ints.*;
 import java.io.*;
 import java.nio.file.Files;
+import java.nio.file.Path;
 import java.util.*;
 import java.util.concurrent.*;
 import java.util.concurrent.atomic.AtomicInteger;
@@ -678,9 +679,7 @@ public class SceneScriptManager {
                 new GridPosition(
                         (int) (position.getX() / width), (int) (position.getZ() / width), width);
 
-        Set<Integer> groups = map.getOrDefault(gridPos, new HashSet<>());
-        groups.add(group_id);
-        map.put(gridPos, groups);
+        map.computeIfAbsent(gridPos, unused -> new HashSet<>()).add(group_id);
     }
 
     private static int getGadgetVisionLevel(int gadget_id) {
@@ -720,8 +719,42 @@ public class SceneScriptManager {
         }
     }
 
+    /** Build the exact overworld index before the game loop can accept a player. */
+    public static void prepareWorldGrid() {
+        if (!Grasscutter.getConfig().server.game.enableScriptInBigWorld) return;
+        final int overworld = 3;
+        try {
+            var world = ScriptLoader.getSceneMeta(overworld);
+            if (world == null) return;
+            Grasscutter.getLogger().info("Preparing scene {} visibility grids...", overworld);
+            var grids = getGroupGrids(overworld, world, false);
+            for (int i = 0; i < Scene.ACTIVE_GROUP_VISION_LEVELS; i++) grids.get(i).optimize();
+        } catch (RuntimeException ex) {
+            Grasscutter.getLogger().warn("Could not prepare scene {} grids at startup", overworld, ex);
+        }
+    }
+
     public List<Grid> getGroupGrids() {
-        int sceneId = scene.getId();
+        return getGroupGrids(scene.getId(), meta, noCacheGroupGridsToDisk);
+    }
+
+    /** Never publish a partial cache to the in-memory index. The file may have been interrupted. */
+    static List<Grid> readGroupGrids(Path path) {
+        try {
+            var grids = JsonUtils.loadToList(path, Grid.class);
+            if (grids != null && grids.size() >= Scene.ACTIVE_GROUP_VISION_LEVELS
+                    && grids.stream().allMatch(grid -> grid != null && grid.grid != null)) {
+                return grids;
+            }
+            Grasscutter.getLogger().warn("Rebuilding incomplete grid cache {}", path);
+        } catch (IOException | RuntimeException e) {
+            Grasscutter.getLogger().warn("Rebuilding unreadable grid cache {}", path, e);
+        }
+        return List.of();
+    }
+
+    private static List<Grid> getGroupGrids(
+            int sceneId, SceneMeta meta, boolean noCacheGroupGridsToDisk) {
         if (groupGridsCache.containsKey(sceneId) && groupGridsCache.get(sceneId) != null) {
             Grasscutter.getLogger().trace("Hit cache for scene {}", sceneId);
             return groupGridsCache.get(sceneId);
@@ -730,12 +763,10 @@ public class SceneScriptManager {
             if (path.toFile().isFile()
                     && !Grasscutter.config.server.game.cacheSceneEntitiesEveryRun
                     && !noCacheGroupGridsToDisk) {
-                try {
-                    var groupGrids = JsonUtils.loadToList(path, Grid.class);
+                var groupGrids = readGroupGrids(path);
+                if (!groupGrids.isEmpty()) {
                     groupGridsCache.put(sceneId, groupGrids);
-                    if (groupGrids != null) return groupGrids;
-                } catch (IOException e) {
-                    e.printStackTrace();
+                    return groupGrids;
                 }
             }
 
@@ -751,7 +782,7 @@ public class SceneScriptManager {
                         block.groups.values().stream()
                                 .filter(g -> !g.dynamic_load)
                                 .forEach(group -> {
-                                    group.load(this.scene.getId());
+                                    group.load(sceneId);
 
                                     // Add all entities here
                                     Set<Integer> vision_levels = new HashSet<>();
@@ -855,7 +886,7 @@ public class SceneScriptManager {
                 groupGrids.add(new Grid());
                 groupGrids.get(i).grid = groupPositions.get(i);
             }
-            groupGridsCache.put(scene.getId(), groupGrids);
+            groupGridsCache.put(sceneId, groupGrids);
 
             if (!noCacheGroupGridsToDisk) {
                 try {
@@ -864,10 +895,10 @@ public class SceneScriptManager {
                 }
                 try (var file = new FileWriter(path.toFile())) {
                     file.write(JsonUtils.encode(groupGrids));
-                    Grasscutter.getLogger().info("Scene {} saved grid file.", getScene().getId());
+                    Grasscutter.getLogger().info("Scene {} saved grid file.", sceneId);
                 } catch (Exception e) {
                     Grasscutter.getLogger()
-                            .error("Scene {} unable to save grid file.", getScene().getId(), e);
+                            .error("Scene {} unable to save grid file.", sceneId, e);
                 }
             }
             return groupGrids;

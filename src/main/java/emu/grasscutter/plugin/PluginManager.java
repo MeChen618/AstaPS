@@ -225,6 +225,11 @@ public final class PluginManager {
         }
     }
 
+    /** A loaded plugin may install scene or block hooks when enabled after startup. */
+    public boolean hasPlugins() {
+        return !plugins.isEmpty();
+    }
+
     /** Enables all registered plugins. */
     public void enablePlugins() {
         this.plugins.forEach((name, plugin) -> {

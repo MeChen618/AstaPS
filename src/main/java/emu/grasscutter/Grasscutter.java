@@ -206,6 +206,10 @@ public final class Grasscutter {
             Tools.createGmHandbooks(false);
             // Generate gacha mappings.
             Tools.generateGachaMappings();
+
+            // Plugins can customize block loading after startup. Leave those installs lazy.
+            if (!pluginManager.hasPlugins())
+                emu.grasscutter.scripts.SceneScriptManager.prepareWorldGrid();
         }
 
         // Start servers.

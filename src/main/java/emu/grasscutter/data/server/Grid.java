@@ -17,7 +17,7 @@ public class Grid {
     public Map<GridPosition, Set<Integer>> grid = new LinkedHashMap<>();
 
     /** Creates an optimized cache of the grid. */
-    private void optimize() {
+    public void optimize() {
         if (this.gridOptimized == null) {
             var gridValues = new ArrayList<Map.Entry<GridPosition, Set<Integer>>>();
             this.grid.forEach((k, v) -> gridValues.add(new AbstractMap.SimpleEntry<>(k, v)));
