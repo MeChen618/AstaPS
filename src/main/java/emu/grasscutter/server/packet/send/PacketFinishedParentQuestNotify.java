@@ -5,13 +5,44 @@ import emu.grasscutter.game.quest.GameMainQuest;
 import emu.grasscutter.game.quest.enums.ParentQuestState;
 import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.FinishedParentQuestNotifyOuterClass.FinishedParentQuestNotify;
+import emu.grasscutter.net.proto.ParentQuestOuterClass.ParentQuest;
+import emu.grasscutter.server.game.GameSession;
+import java.util.ArrayList;
+import java.util.Collection;
+import java.util.List;
 
 public class PacketFinishedParentQuestNotify extends BasePacket {
 
     public PacketFinishedParentQuestNotify(Player player) {
+        this(collectParentQuests(player));
+    }
+
+    private PacketFinishedParentQuestNotify(Collection<ParentQuest> quests) {
         super(PacketOpcodes.FinishedParentQuestNotify, true);
 
-        FinishedParentQuestNotify.Builder proto = FinishedParentQuestNotify.newBuilder();
+        this.setData(FinishedParentQuestNotify.newBuilder().addAllParentQuestList(quests));
+    }
+
+    /**
+     * Builds the initial {@code FinishedParentQuestNotify} plus any follow-up {@code
+     * FinishedParentQuestUpdateNotify} chunks needed to stay below KCP's 255-fragment limit.
+     */
+    public static List<BasePacket> buildPackets(Player player) {
+        return buildPackets(player, GameSession.MAX_CHUNKED_PAYLOAD_BYTES);
+    }
+
+    static List<BasePacket> buildPackets(Player player, int maxPayloadBytes) {
+        var chunks = PacketPayloadChunker.chunk(collectParentQuests(player), maxPayloadBytes);
+        var packets = new ArrayList<BasePacket>(chunks.size());
+        packets.add(new PacketFinishedParentQuestNotify(chunks.get(0)));
+        for (int i = 1; i < chunks.size(); i++) {
+            packets.add(PacketFinishedParentQuestUpdateNotify.fromProtos(chunks.get(i)));
+        }
+        return packets;
+    }
+
+    private static List<ParentQuest> collectParentQuests(Player player) {
+        var quests = new ArrayList<ParentQuest>();
 
         // Despite the name this sends unfinished parents too, each one flagged not-finished. With
         // questing off that is what makes an old account replay the opening Paimon talk: it still
@@ -32,9 +63,9 @@ public class PacketFinishedParentQuestNotify extends BasePacket {
             if (!questingEnabled
                     && mainQuest.getState() != ParentQuestState.PARENT_QUEST_STATE_FINISHED
                     && !mainQuest.isAddedByCommand()) continue;
-            proto.addParentQuestList(mainQuest.toProto(false));
+            quests.add(mainQuest.toProto(false));
         }
 
-        this.setData(proto);
+        return quests;
     }
 }
