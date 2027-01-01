@@ -9,7 +9,9 @@ import emu.grasscutter.data.excels.TalkConfigData;
 import emu.grasscutter.game.entity.EntityNPC;
 import emu.grasscutter.game.entity.GameEntity;
 import emu.grasscutter.game.player.*;
+import emu.grasscutter.scripts.data.ScriptArgs;
 import emu.grasscutter.server.event.player.PlayerNpcTalkEvent;
+import java.util.ArrayList;
 import lombok.NonNull;
 
 public final class TalkManager extends BasePlayerManager {
@@ -75,14 +77,36 @@ public final class TalkManager extends BasePlayerManager {
                 result.complete(true); return () -> {};
             }
             if (!admission.test(new PlayerNpcTalkEvent(player, data, talkId, entityId))) return null;
-            if (!skip && data != null && !isTalkNpc(data, player.getScene().getEntityById(entityId))) return null;
+            var scene = player.getScene();
+            boolean gadgetTalk = !skip && GadgetTalk.hasStateAction(data);
+            var target = gadgetTalk ? GadgetTalk.target(scene, data, entityId) : null;
+            if (gadgetTalk) {
+                if (target == null || !GadgetTalk.validActions(data)) return null;
+            } else if (!skip && data != null
+                    && (scene == null || !isTalkNpc(data, scene.getEntityById(entityId)))) return null;
             var prepared = new PreparedTalk() {
                 boolean used;
                 public void run() {
                     if (used) return;
                     used = true;
-                    if (data != null && data.getFinishExec() != null)
-                        data.getFinishExec().forEach(e -> finishExec.accept(data, e));
+                    var callbacks = gadgetTalk ? new ArrayList<ScriptArgs>() : null;
+                    if (data != null && data.getFinishExec() != null) {
+                        for (var action : data.getFinishExec()) {
+                            if (gadgetTalk && action.getType() == TalkExec.TALK_EXEC_SET_GADGET_STATE) {
+                                if (player.getScene() != scene
+                                        || GadgetTalk.target(scene, data, entityId) != target) return;
+                                var event = GadgetTalk.apply(player, target, talkId, action);
+                                if (event != null) callbacks.add(event);
+                            } else {
+                                finishExec.accept(data, action);
+                            }
+                        }
+                    }
+                    // A Lua callback can remove the speaker immediately. Finish all state
+                    // changes (including a trailing reset) before dispatching its events.
+                    if (callbacks != null) {
+                        for (var event : callbacks) scene.getScriptManager().callEvent(event);
+                    }
                     if (ownerId > 0) saveTalkToQuest(talkId, ownerId);
                     progress.accept(QUEST_CONTENT_COMPLETE_ANY_TALK, talkId);
                     progress.accept(QUEST_CONTENT_COMPLETE_TALK, talkId);
