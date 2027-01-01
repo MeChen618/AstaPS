@@ -16,6 +16,7 @@ import emu.grasscutter.server.packet.send.PacketAvatarEquipChangeNotify;
 import emu.grasscutter.server.packet.send.PacketAvatarFlycloakChangeNotify;
 import emu.grasscutter.server.packet.send.PacketAvatarTraceEffectChangeNotify;
 import emu.grasscutter.server.packet.send.PacketAvatarWeaponSkinDataNotify;
+import emu.grasscutter.server.packet.send.PacketProudSkillChangeNotify;
 import emu.grasscutter.server.packet.send.PacketSceneEntityUpdateNotify;
 import emu.grasscutter.server.packet.send.PacketSceneTeamUpdateNotify;
 import it.unimi.dsi.fastutil.ints.Int2ObjectMap;
@@ -305,6 +306,10 @@ public class AvatarStorage extends BasePlayerManager implements Iterable<Avatar>
                         && GameData.getProudSkillDataMap().containsKey(skill)
                         && ProudSkillUnlockRequirements.areSatisfied(getPlayer(), open)) {
                     avatar.recalcStats(true);
+                    if (finishedQuest > 0 && getPlayer().hasSentLoginPackets()
+                            && avatar.getProudSkillList().contains(skill)) {
+                        getPlayer().sendPacket(new PacketProudSkillChangeNotify(avatar));
+                    }
                     break;
                 }
             }

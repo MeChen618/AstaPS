@@ -98,17 +98,30 @@ class AvatarSpecialProudSkillTest {
 
             player.getAvatars().getAvatars().put(avatar.getAvatarId(), avatar);
             quest.setState(QuestState.QUEST_STATE_FINISHED);
+            player.loggedIn = true;
             player.getAvatars().refreshQuestProudSkills(900002);
+            assertTrue(player.notifications.isEmpty());
             assertFalse(avatar.getProudSkillList().contains(90001));
             player.getAvatars().refreshQuestProudSkills(900001);
             assertTrue(avatar.getProudSkillList().contains(90001));
 
+            player.getAvatars().refreshQuestProudSkills(900001);
+            assertEquals(1, player.notifications.size());
+            var change = emu.grasscutter.net.proto.ProudSkillChangeNotifyOuterClass
+                    .ProudSkillChangeNotify.parseFrom(player.notifications.getFirst().getData());
+            assertEquals(avatar.getGuid(), change.getAvatarGuid());
+            assertEquals(avatar.getSkillDepotId(), change.getSkillDepotId());
+            assertTrue(change.getProudSkillListList().contains(90001));
+            assertEquals(0, change.getEntityId());
+
+            player.loggedIn = false;
             // Inventory may compute stats before quest restoration has completed.
             quest.setState(QuestState.QUEST_STATE_UNFINISHED);
             avatar.recalcStats();
             assertFalse(avatar.getProudSkillList().contains(90001));
             quest.setState(QuestState.QUEST_STATE_FINISHED);
             player.getAvatars().refreshQuestProudSkills(0);
+            assertEquals(1, player.notifications.size());
             assertTrue(avatar.getProudSkillList().contains(90001));
             assertTrue(avatar.getProudSkillList().contains(90101));
             assertFalse(avatar.getProudSkillList().contains(90201));
@@ -150,7 +163,18 @@ class AvatarSpecialProudSkillTest {
     }
 
     private static final class TestPlayer extends Player {
+        private boolean loggedIn;
+        private final java.util.List<BasePacket> notifications = new java.util.ArrayList<>();
+
         @Override
-        public void sendPacket(BasePacket packet) {}
+        public boolean hasSentLoginPackets() {
+            return loggedIn;
+        }
+
+        @Override
+        public void sendPacket(BasePacket packet) {
+            if (packet instanceof emu.grasscutter.server.packet.send.PacketProudSkillChangeNotify)
+                notifications.add(packet);
+        }
     }
 }
