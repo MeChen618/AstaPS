@@ -35,6 +35,14 @@ public final class AvatarCommandTest {
     }
 
     @Test
+    void wearDefaultsIsAnExplicitSingleCharacterAction() {
+        assertDoesNotThrow(() -> command().parseArgs("wear-defaults"));
+        assertDoesNotThrow(() -> command().parseArgs("wear-defaults", "--avatar", "10000089"));
+        assertThrows(CommandLine.ParameterException.class,
+                () -> command().parseArgs("wear-defaults", "--all"));
+    }
+
+    @Test
     void constellationAcceptsOnlyFlagBasedBulkSelection() {
         for (String[] args :
                 new String[][] {
