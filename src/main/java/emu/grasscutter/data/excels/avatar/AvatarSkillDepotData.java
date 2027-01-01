@@ -86,6 +86,9 @@ public class AvatarSkillDepotData extends GameResource {
         if (this.inherentProudSkillOpens == null) {
             this.inherentProudSkillOpens = List.of();
         }
+        if (this.specialProudSkillOpens == null) {
+            this.specialProudSkillOpens = List.of();
+        }
 
         this.questProudSkillGroupIds =
                 (this.specialProudSkillOpens == null)
@@ -135,5 +138,21 @@ public class AvatarSkillDepotData extends GameResource {
     @Getter
     public static class SpecialProudSkillOpens {
         private int proudSkillGroupId;
+
+        // The obfuscated quest-id key rotates between resource drops, like the fields above.
+        @SerializedName(value = "questIds", alternate = {"LOFMEPDPLBL"})
+        private List<Integer> questIds;
+
+        private String unlockCondition;
+
+        /** Returns whether this entry carries a non-empty quest requirement parameter list. */
+        public boolean hasQuestRequirements() {
+            return this.questIds != null && !this.questIds.isEmpty();
+        }
+
+        /** Returns whether this entry carries an unlock-condition descriptor. */
+        public boolean hasUnlockCondition() {
+            return this.unlockCondition != null && !this.unlockCondition.isBlank();
+        }
     }
 }

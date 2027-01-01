@@ -322,6 +322,8 @@ public class GameQuest {
         this.finishTime = Utils.getCurrentSeconds();
         AmberFlightExamSupport.stopWithQuest(this);
         RazorWolfQuestSupport.onQuestFinished(this);
+        var avatars = getOwner().getAvatars();
+        if (avatars != null) avatars.refreshQuestProudSkills(getSubQuestId());
 
         this.notifyQuestListUpdate();
 

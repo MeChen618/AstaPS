@@ -14,6 +14,7 @@ import emu.grasscutter.data.excels.*;
 import emu.grasscutter.data.excels.ItemData.WeaponProperty;
 import emu.grasscutter.data.excels.avatar.*;
 import emu.grasscutter.data.excels.avatar.AvatarSkillDepotData.InherentProudSkillOpens;
+import emu.grasscutter.data.excels.avatar.AvatarSkillDepotData.SpecialProudSkillOpens;
 import emu.grasscutter.data.excels.reliquary.*;
 import emu.grasscutter.data.excels.trial.TrialAvatarTemplateData;
 import emu.grasscutter.data.excels.weapon.*;
@@ -280,6 +281,45 @@ public class Avatar {
     }
 
     /**
+     * Rebuilds the avatar's inherent and special proud skill list for the given depot.
+     *
+     * @param skillDepot the avatar's current skill depot, or {@code null} to clear the list
+     */
+    private void rebuildProudSkills(AvatarSkillDepotData skillDepot) {
+        this.proudSkillList.clear();
+        if (skillDepot == null) return;
+
+        this.addInherentProudSkills(skillDepot.getInherentProudSkillOpens());
+        this.addSpecialProudSkills(skillDepot.getSpecialProudSkillOpens());
+    }
+
+    /** Adds the inherent (ascension-unlocked) proud skills available at the current promote level. */
+    private void addInherentProudSkills(List<InherentProudSkillOpens> openEntries) {
+        if (openEntries == null) return;
+        for (InherentProudSkillOpens openData : openEntries) {
+            if (openData.getProudSkillGroupId() <= 0) continue;
+            if (openData.getNeedAvatarPromoteLevel() > this.getPromoteLevel()) continue;
+            this.addProudSkillIfPresent((openData.getProudSkillGroupId() * 100) + 1);
+        }
+    }
+
+    /** Adds the special proud skills whose unlock requirements are satisfied for this avatar. */
+    private void addSpecialProudSkills(List<SpecialProudSkillOpens> openEntries) {
+        if (openEntries == null) return;
+        for (SpecialProudSkillOpens openData : openEntries) {
+            if (!ProudSkillUnlockRequirements.areSatisfied(this.getPlayer(), openData)) continue;
+            this.addProudSkillIfPresent((openData.getProudSkillGroupId() * 100) + 1);
+        }
+    }
+
+    /** Adds a proud skill ID when the corresponding definition is loaded and not already present. */
+    private void addProudSkillIfPresent(int proudSkillId) {
+        if (!GameData.getProudSkillDataMap().containsKey(proudSkillId)) return;
+        if (this.proudSkillList.contains(proudSkillId)) return;
+        this.proudSkillList.add(proudSkillId);
+    }
+
+    /**
      * Changes this avatar's skill depot.
      *
      * @param skillDepot The new skill depot.
@@ -293,20 +333,6 @@ public class Avatar {
         this.skillDepot
                 .getSkillsAndEnergySkill()
                 .forEach(skillId -> this.skillLevelMap.putIfAbsent(skillId, 1));
-        // Add proud skills
-        this.proudSkillList.clear();
-        skillDepot.getInherentProudSkillOpens().stream()
-                .filter(openData -> openData.getProudSkillGroupId() > 0)
-                .filter(openData -> openData.getNeedAvatarPromoteLevel() <= this.getPromoteLevel())
-                .mapToInt(openData -> (openData.getProudSkillGroupId() * 100) + 1)
-                .filter(proudSkillId -> GameData.getProudSkillDataMap().containsKey(proudSkillId))
-                .forEach(proudSkillId -> this.proudSkillList.add(proudSkillId));
-        skillDepot
-                .getQuestProudSkillGroupIds()
-                .intStream()
-                .map(groupId -> (groupId * 100) + 1)
-                .filter(proudSkillId -> GameData.getProudSkillDataMap().containsKey(proudSkillId))
-                .forEach(proudSkillId -> this.proudSkillList.add(proudSkillId));
         this.recalcStats();
 
         if (notify) {
@@ -850,26 +876,7 @@ public class Avatar {
         var talentOwners = new HashSet<String>();
         AvatarSkillDepotData skillDepot =
                 GameData.getAvatarSkillDepotDataMap().get(this.getSkillDepotId());
-        this.getProudSkillList().clear();
-        if (skillDepot != null) {
-            for (InherentProudSkillOpens openData : skillDepot.getInherentProudSkillOpens()) {
-                if (openData.getProudSkillGroupId() == 0) {
-                    continue;
-                }
-                if (openData.getNeedAvatarPromoteLevel() <= this.getPromoteLevel()) {
-                    int proudSkillId = (openData.getProudSkillGroupId() * 100) + 1;
-                    if (GameData.getProudSkillDataMap().containsKey(proudSkillId)) {
-                        this.getProudSkillList().add(proudSkillId);
-                    }
-                }
-            }
-            for (int groupId : skillDepot.getQuestProudSkillGroupIds()) {
-                int proudSkillId = (groupId * 100) + 1;
-                if (GameData.getProudSkillDataMap().containsKey(proudSkillId)) {
-                    this.getProudSkillList().add(proudSkillId);
-                }
-            }
-        }
+        this.rebuildProudSkills(skillDepot);
 
         // Proud skills
         for (int proudSkillId : this.getProudSkillList()) {

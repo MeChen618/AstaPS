@@ -292,6 +292,25 @@ public class AvatarStorage extends BasePlayerManager implements Iterable<Avatar>
         this.setLoaded(true);
     }
 
+    /** Recheck only newly eligible passives. A zero quest ID reconciles parallel login loads. */
+    public void refreshQuestProudSkills(int finishedQuest) {
+        for (var avatar : this) {
+            var depot = GameData.getAvatarSkillDepotDataMap().get(avatar.getSkillDepotId());
+            if (depot == null || depot.getSpecialProudSkillOpens() == null) continue;
+            for (var open : depot.getSpecialProudSkillOpens()) {
+                if (open == null || !open.hasQuestRequirements()
+                        || (finishedQuest != 0 && !open.getQuestIds().contains(finishedQuest))) continue;
+                int skill = open.getProudSkillGroupId() * 100 + 1;
+                if (!avatar.getProudSkillList().contains(skill)
+                        && GameData.getProudSkillDataMap().containsKey(skill)
+                        && ProudSkillUnlockRequirements.areSatisfied(getPlayer(), open)) {
+                    avatar.recalcStats(true);
+                    break;
+                }
+            }
+        }
+    }
+
     public void postLoad() {
         for (Avatar avatar : this) {
             // Weapon check
