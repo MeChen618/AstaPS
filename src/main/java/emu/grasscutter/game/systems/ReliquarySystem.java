@@ -11,6 +11,7 @@ import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.SaveAvatarReliquaryFilterRspOuterClass.SaveAvatarReliquaryFilterRsp;
 import emu.grasscutter.net.proto.GetAvatarReliquaryFilterRspOuterClass.GetAvatarReliquaryFilterRsp;
 import emu.grasscutter.net.proto.DeleteReliquaryWearCustomDataReqOuterClass.DeleteReliquaryWearCustomDataReq;
+import emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData;
 import emu.grasscutter.net.proto.ReliquaryFilterSettingsOuterClass.ReliquaryFilterSettings;
 import emu.grasscutter.net.proto.GetGameplayRecommendationReqOuterClass.GetGameplayRecommendationReq;
 import emu.grasscutter.net.proto.GetGameplayRecommendationRspOuterClass.GetGameplayRecommendationRsp;
@@ -53,6 +54,7 @@ import emu.grasscutter.net.proto.SetReliquaryDefaultSchemeReqOuterClass.SetReliq
 import emu.grasscutter.net.proto.SetReliquaryLockGeneralOptionReqOuterClass.SetReliquaryLockGeneralOptionReq;
 import emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair;
 import emu.grasscutter.server.packet.send.*;
+import java.nio.file.Path;
 import java.util.*;
 
 /** 圣遗物设置、搭配和分解共用一个处理入口。 */
@@ -645,9 +647,19 @@ public final class ReliquarySystem {
     private void saveWear(SaveReliquaryWearCustomDataReq req) {
         require(req.hasCustomData());
         var v = req.getCustomData();
+        require(player.getAvatars().getAvatarById(v.getAvatarId()) != null);
+        validateWear(v);
+        state().wear
+                .put(key(v.getAvatarId(), v.getAvatarElementType(), v.getIndex()), Wear.from(v));
+        save();
+        send(
+                PacketOpcodes.SaveReliquaryWearCustomDataRsp,
+                SaveReliquaryWearCustomDataRsp.getDefaultInstance());
+    }
+
+    static void validateWear(ReliquaryWearCustomData v) {
         require(
-                player.getAvatars().getAvatarById(v.getAvatarId()) != null
-                        && v.getAvatarElementType() >= 0
+                v.getAvatarElementType() >= 0
                         && v.getAvatarElementType() <= 8
                         && v.getIndex() >= 0
                         && v.getIndex() <= 1
@@ -669,12 +681,33 @@ public final class ReliquarySystem {
         allowed.mainProps.values().forEach(all::addAll);
         validateProps(v.getPriorityAppendPropTypeListList(), all);
         validateProps(v.getSubPriorityAppendPropTypeListList(), allowed.appendProps);
-        state().wear
-                .put(key(v.getAvatarId(), v.getAvatarElementType(), v.getIndex()), Wear.from(v));
-        save();
-        send(
-                PacketOpcodes.SaveReliquaryWearCustomDataRsp,
-                SaveReliquaryWearCustomDataRsp.getDefaultInstance());
+    }
+
+    /** Only an explicit player request may fill an empty character/element pair. */
+    public int importWearPresets(int avatarId) {
+        return importWearPresets(avatarId, ReliquaryWearPresets.overridePath());
+    }
+
+    int importWearPresets(int avatarId, Path override) {
+        var avatar = player.getAvatars().getAvatarById(avatarId);
+        if (avatar == null || avatar.getSkillDepot() == null) return 0;
+        var depot = avatar.getSkillDepot();
+        if (depot.getElementType() == null) return 0;
+        int element = depot.getElementType().getValue();
+        var presets = ReliquaryWearPresets.load(override, avatarId, element);
+        if (presets.isEmpty()) return 0;
+        synchronized (player.getInventory()) {
+            if (player.getAvatars().getAvatarById(avatarId) != avatar
+                    || avatar.getSkillDepot() != depot) return 0;
+            var wear = state().wear;
+            if (wear.containsKey(key(avatarId, element, 0))
+                    || wear.containsKey(key(avatarId, element, 1))
+                    || wear.values().stream().anyMatch(w -> w != null
+                            && w.avatarId == avatarId && w.element == element)) return 0;
+            for (var preset : presets) wear.put(key(avatarId, element, preset.index), preset);
+            save();
+            return presets.size();
+        }
     }
 
     private void deleteWear(DeleteReliquaryWearCustomDataReq req) {

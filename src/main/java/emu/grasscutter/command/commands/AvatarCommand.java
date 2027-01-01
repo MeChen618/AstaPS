@@ -12,6 +12,7 @@ import emu.grasscutter.game.avatar.AvatarExtraLevelHelper;
 import emu.grasscutter.game.inventory.GameItem;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.props.FightProperty;
+import emu.grasscutter.game.systems.ReliquarySystem;
 import emu.grasscutter.game.world.Position;
 import emu.grasscutter.game.world.Scene;
 import emu.grasscutter.game.world.World;
@@ -45,6 +46,7 @@ public final class AvatarCommand implements CommandHandler {
     public CommandLine createCommandLine(Player sender, Player targetPlayer) {
         var root = new CommandLine(new Root(sender));
         root.addSubcommand("list", new ListAvatars(sender, targetPlayer));
+        root.addSubcommand("wear-defaults", new WearDefaults(sender, targetPlayer));
         root.addSubcommand("stat", AvatarStatCommand.create(sender, targetPlayer));
 
         var constellation = new CommandLine(new Help(sender));
@@ -205,6 +207,30 @@ public final class AvatarCommand implements CommandHandler {
 
         private MultiAction(Player sender, Player target) {
             super(sender, target);
+        }
+    }
+
+    @CommandLine.Command(
+            name = "wear-defaults",
+            description = "Import Fast Equip presets for your character only when both slots are empty.")
+    private static final class WearDefaults extends SingleAction {
+        private WearDefaults(Player sender, Player target) {
+            super(sender, target);
+        }
+
+        @Override
+        public void run() {
+            if (sender == null || target != sender) {
+                CommandOutput.sendMessage(sender, "Use this command in game for your own character.");
+                return;
+            }
+            if (!permitted("player.give")) return;
+            var avatar = select(avatarId);
+            if (avatar == null) return;
+            int count = new ReliquarySystem(target, 0).importWearPresets(avatar.getAvatarId());
+            CommandOutput.sendMessage(sender, count > 0
+                    ? "Imported " + count + " Fast Equip preset(s). Reopen Fast Equip to view them."
+                    : "No change. Slots are occupied or no valid preset is available.");
         }
     }
 
