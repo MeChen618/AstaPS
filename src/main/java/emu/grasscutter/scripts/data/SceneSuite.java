@@ -20,7 +20,15 @@ public class SceneSuite {
     public transient List<SceneTrigger> sceneTriggers = List.of();
     public transient List<SceneRegion> sceneRegions = List.of();
 
+    public transient List<Integer> flowNpcIds = List.of();
+    public transient List<SceneNPC> sceneNpcs = List.of();
+    public transient Map<Integer, Integer> flowGadgetStates = Map.of();
+    public transient Map<String, Integer> flowVariables = Map.of();
+
     public void init(SceneGroup sceneGroup) {
+        if (sceneGroup.isFlow() && sceneGroup.npcs != null) {
+            sceneNpcs = flowNpcIds.stream().map(sceneGroup.npcs::get).toList();
+        }
         if (sceneGroup.monsters != null) {
             this.sceneMonsters =
                     new ArrayList<>(

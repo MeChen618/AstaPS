@@ -298,8 +298,13 @@ public class SceneScriptManager {
     public int restoreGroup(SceneGroupInstance instance, int overrideSuite) {
         var group = instance.getLuaGroup();
         int savedSuite = instance.getActiveSuiteId();
+        boolean flow = group != null && group.isFlow();
+        int selected = instance.getFlowSelectedSuiteId();
+        if (flow && overrideSuite == 0 && selected != savedSuite
+                && group.getSuiteByIndex(selected) != null)
+            return refreshGroup(instance, selected, false);
         if (getScene() != null
-                && getScene().getSceneType() == SceneType.SCENE_WORLD
+                && (getScene().getSceneType() == SceneType.SCENE_WORLD || flow)
                 && overrideSuite == 0
                 && group != null
                 && group.suites != null
@@ -387,6 +392,10 @@ public class SceneScriptManager {
             removeGroupSuite(group, prevSuiteData);
         } // Remove old group suite
 
+        if (group.isFlow()) {
+            retainFlowBindings(group, suiteData);
+            FlowSuiteController.select(groupInstance, suiteIndex, suiteData);
+        }
         this.addGroupSuite(groupInstance, suiteData, entitiesAdded);
 
         // refreshGroup may be called by a trigger.
@@ -399,8 +408,10 @@ public class SceneScriptManager {
         }
 
         // Refesh variables here
+        var stageVariables = suiteData.flowVariables;
         group.variables.forEach(variable -> {
-            if (!variable.no_refresh)
+            if (!variable.no_refresh && (!group.isFlow()
+                    || !stageVariables.containsKey(variable.name)))
                 groupInstance.getCachedVariables().put(variable.name, variable.value);
         });
 
@@ -429,6 +440,21 @@ public class SceneScriptManager {
                             groupId,
                             getScene().getId());
             if (targetGroupInstance == null) return false;
+        }
+        // A stage change can inherit live members from extra flow suites. Removing
+        // only the active suite misses those members and leaves stale gadget states.
+        // As with ordinary refreshes, the caller owns persistence.
+        var group = targetGroupInstance.getLuaGroup();
+        boolean resetFlow = group != null && group.isFlow() && suiteId == 0;
+        if (resetFlow) {
+            suiteId = group.findInitSuiteIndex(0);
+            if (suiteId <= 0) return false;
+        }
+        if (group != null && group.isFlow() && suiteId > 0
+                && (resetFlow || targetGroupInstance.getActiveSuiteId() != suiteId)) {
+            return FlowSuiteController.apply(this, groupId, suiteId, 0,
+                    resetFlow ? FlowSuiteController.Operation.RESET : FlowSuiteController.Operation.GO,
+                    ignored -> {});
         }
         Grasscutter.getLogger().debug("Refreshing group {} suite {}", groupId, suiteId);
         suiteId =
@@ -530,8 +556,27 @@ public class SceneScriptManager {
 
     public void registerRegionInGroupSuite(SceneGroup group, SceneSuite suite) {
         suite.sceneRegions.stream()
+                .filter(region -> !group.isFlow() || regions.values().stream().noneMatch(existing ->
+                        existing.getGroupId() == group.id && existing.getConfigId() == region.config_id))
                 .map(region -> new EntityRegion(this.getScene(), region))
                 .forEach(this::registerRegion);
+    }
+
+    public void saveFlowState(SceneGroupInstance instance) {
+        instance.save();
+    }
+
+    /** A flow transition also retires bindings from extra stages, without touching other groups. */
+    void retainFlowBindings(SceneGroup group, SceneSuite suite) {
+        for (var set : currentTriggers.values()) {
+            for (var trigger : set) {
+                if (trigger.getCurrentGroup() != group) continue;
+                if (!suite.sceneTriggers.contains(trigger)) deregisterTrigger(trigger);
+                else if (ongoingTriggers.contains(trigger)) trigger.setPreserved(true);
+            }
+        }
+        regions.values().removeIf(r -> r.getGroupId() == group.id
+                && !suite.regions.contains(r.getConfigId()));
     }
 
     public synchronized void deregisterRegion(SceneRegion region) {
@@ -1001,10 +1046,8 @@ public class SceneScriptManager {
         return suite.sceneMonsters.stream()
                 .filter(m -> {
                     var entity = scene.getEntityByConfigId(m.config_id, group.id);
-                    return (entity == null
-                            || entity.getGroupId()
-                                    != group.id); /*&& !groupInstance.getDeadEntities().contains(entity); */ // TODO:
-                    // Investigate the usage of deadEntities
+                    return (entity == null || entity.getGroupId() != group.id)
+                            && (!group.isFlow() || !groupInstance.getDeadEntities().contains(m.config_id));
                 }) // TODO: Add persistent monster cached data
                 .map(mob -> createMonster(group.id, group.block_id, mob))
                 .filter(Objects::nonNull)
@@ -1017,13 +1060,25 @@ public class SceneScriptManager {
 
     public void addGroupSuite(
             SceneGroupInstance groupInstance, SceneSuite suite, List<GameEntity> entities) {
-        // we added trigger first
-        registerTrigger(suite.sceneTriggers);
-
         var group = groupInstance.getLuaGroup();
+        if (group.isFlow()) {
+            for (var trigger : suite.sceneTriggers) {
+                if (!getTriggersByEvent(trigger.getEvent()).contains(trigger)) registerTrigger(trigger);
+            }
+        } else {
+            registerTrigger(suite.sceneTriggers);
+        }
+
         var toCreate = new ArrayList<GameEntity>();
         toCreate.addAll(getGadgetsInGroupSuite(groupInstance, suite));
         toCreate.addAll(getMonstersInGroupSuite(groupInstance, suite));
+        if (group.isFlow()) {
+            int index = group.suites.indexOf(suite) + 1;
+            for (var npc : suite.sceneNpcs) {
+                if (scene.getEntityByConfigId(npc.config_id, group.id) == null)
+                    toCreate.add(createNPC(npc, group.block_id, index));
+            }
+        }
         if (entities != null) entities.addAll(toCreate);
         else this.addEntities(toCreate);
 
@@ -1031,22 +1086,23 @@ public class SceneScriptManager {
     }
 
     public void refreshGroupSuite(SceneGroupInstance groupInstance, SceneSuite suite) {
-        // we added trigger first
-        registerTrigger(suite.sceneTriggers);
+        addGroupSuite(groupInstance, suite, null);
+    }
 
-        var group = groupInstance.getLuaGroup();
-        var toCreate = new ArrayList<GameEntity>();
-        toCreate.addAll(getGadgetsInGroupSuite(groupInstance, suite));
-        toCreate.addAll(getMonstersInGroupSuite(groupInstance, suite));
-        addEntities(toCreate);
-
-        registerRegionInGroupSuite(group, suite);
+    private void removeFlowNpcs(SceneGroup group, SceneSuite suite) {
+        if (!group.isFlow() || suite.flowNpcIds.isEmpty()) return;
+        var npcs = scene.getEntities().values().stream()
+                .filter(e -> e instanceof EntityNPC && e.getGroupId() == group.id
+                        && suite.flowNpcIds.contains(e.getConfigId()))
+                .toList();
+        scene.removeEntities(npcs, VisionTypeOuterClass.VisionType.VisionType_VISION_MISS);
     }
 
     public void removeGroupSuite(SceneGroup group, SceneSuite suite) {
         deregisterTrigger(suite.sceneTriggers);
         removeMonstersInGroup(group, suite);
         removeGadgetsInGroup(group, suite);
+        removeFlowNpcs(group, suite);
 
         suite.sceneRegions.forEach(this::deregisterRegion);
     }
@@ -1056,6 +1112,7 @@ public class SceneScriptManager {
 
         killMonstersInGroup(group, suite);
         killGadgetsInGroup(group, suite);
+        removeFlowNpcs(group, suite);
 
         suite.sceneRegions.forEach(this::deregisterRegion);
     }

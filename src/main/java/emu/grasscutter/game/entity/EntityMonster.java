@@ -377,6 +377,13 @@ public class EntityMonster extends GameEntity {
         }
         var challenge = Optional.ofNullable(scene.getChallenge());
         var scriptManager = scene.getScriptManager();
+        // A flow death callback can immediately enter a new stage reusing this config.
+        var flow = scriptManager.getGroupInstanceById(getGroupId());
+        if (flow != null && flow.getLuaGroup() != null && flow.getLuaGroup().isFlow()
+                && metaMonster != null) {
+            flow.getDeadEntities().add(metaMonster.config_id);
+            flow.save();
+        }
 
         Optional.ofNullable(this.getSpawnEntry()).ifPresent(scene.getDeadSpawnedEntities()::add);
 
@@ -459,7 +466,8 @@ public class EntityMonster extends GameEntity {
 
         SceneGroupInstance groupInstance =
                 scene.getScriptManager().getGroupInstanceById(this.getGroupId());
-        if (groupInstance != null && metaMonster != null)
+        if (groupInstance != null && metaMonster != null
+                && (groupInstance.getLuaGroup() == null || !groupInstance.getLuaGroup().isFlow()))
             groupInstance.getDeadEntities().add(metaMonster.config_id);
 
         scene.triggerDungeonEvent(
