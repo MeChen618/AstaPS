@@ -191,7 +191,7 @@ public class ScriptLib {
             var entity =
                     getSceneScriptManager()
                             .getScene()
-                            .getEntityByConfigId(o.config_id, getCurrentGroup().get().id);
+                            .getEntityByConfigId(o.config_id, group.id);
             if (entity == null) {
                 return;
             }
@@ -219,7 +219,7 @@ public class ScriptLib {
             var entity =
                     getSceneScriptManager()
                             .getScene()
-                            .getEntityByConfigId(cfgId, getCurrentGroup().get().id);
+                            .getEntityByConfigId(cfgId, group.id);
             if (entity == null || cfgId == 0) {
                 continue;
             }

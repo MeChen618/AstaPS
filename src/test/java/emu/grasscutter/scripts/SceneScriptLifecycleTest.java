@@ -193,6 +193,30 @@ final class SceneScriptLifecycleTest {
     }
 
     @Test
+    void timerAndTimeAxisExposeTheSourceNameToLua() {
+        var events = new ArrayList<ScriptArgs>();
+        var manager = timerManager(events);
+        manager.createGroupTimerEvent(7, "wave", 1.0);
+        var lib = new ScriptLib();
+        lib.setSceneScriptManager(manager);
+        lib.setCurrentGroup(group());
+        try {
+            assertEquals(0, lib.InitTimeAxis("killlightriver", new int[] {3}, false));
+            tick(axisTicks(3));
+            assertEquals(2, events.size());
+            var check = org.luaj.vm2.lib.jse.JsePlatform.standardGlobals()
+                    .load("return function(e) return e.source_name == e.source end").call();
+            for (var event : events) {
+                assertNotNull(event.getEventSource());
+                assertTrue(check.call(org.luaj.vm2.lib.jse.CoerceJavaToLua.coerce(event)).toboolean());
+            }
+        } finally {
+            lib.removeCurrentGroup();
+            lib.removeSceneScriptManager();
+        }
+    }
+
+    @Test
     void cancelledGroupTimerNeverFires() {
         var events = new ArrayList<ScriptArgs>();
         var manager = timerManager(events);

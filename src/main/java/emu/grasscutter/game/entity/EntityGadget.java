@@ -927,6 +927,7 @@ public class EntityGadget extends EntityBaseGadget {
 
         if (this.metaGadget != null) {
             gadgetInfo.setDraftId(this.metaGadget.draft_id);
+            gadgetInfo.setMarkFlag(this.metaGadget.mark_flag);
             // Boss flower / chests with showcutscene=true: client plays appear transition.
             if (this.metaGadget.isShowcutscene()) {
                 gadgetInfo.setIsShowCutscene(true);
