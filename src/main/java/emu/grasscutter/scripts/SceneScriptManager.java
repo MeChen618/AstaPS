@@ -356,6 +356,7 @@ public class SceneScriptManager {
         if (suiteIndex == 0) return 0;
 
         var suiteData = group.getSuiteByIndex(suiteIndex);
+        if (suiteData == null && group.isFlow()) return 0;
         if (suiteData == null) {
             Grasscutter.getLogger().warn("Group {} suite {} not found", group.id, suiteIndex);
             group.setLoaded(false);
@@ -389,17 +390,15 @@ public class SceneScriptManager {
             return 0;
         }
 
-        groupInstance.setTargetSuiteId(0);
-
-        if (prevSuiteData != null) {
-            removeGroupSuite(group, prevSuiteData);
-        } // Remove old group suite
-
         if (group.isFlow()) {
-            retainFlowBindings(group, suiteData);
-            FlowSuiteController.select(groupInstance, suiteIndex, suiteData);
+            // Lua and quest refreshes share this path, including zero and same-stage resets.
+            // Keep the common variable, timestamp and EVENT_GROUP_REFRESH handling below.
+            FlowSuiteController.reconcile(this, groupInstance, suiteIndex, suiteData, entitiesAdded);
+        } else {
+            groupInstance.setTargetSuiteId(0);
+            if (prevSuiteData != null) removeGroupSuite(group, prevSuiteData);
+            this.addGroupSuite(groupInstance, suiteData, entitiesAdded);
         }
-        this.addGroupSuite(groupInstance, suiteData, entitiesAdded);
 
         // refreshGroup may be called by a trigger.
         // If that trigger has been refreshed, ensure it does not get
@@ -444,23 +443,17 @@ public class SceneScriptManager {
                             getScene().getId());
             if (targetGroupInstance == null) return false;
         }
-        // A stage change can inherit live members from extra flow suites. Removing
-        // only the active suite misses those members and leaves stale gadget states.
-        // As with ordinary refreshes, the caller owns persistence.
         var group = targetGroupInstance.getLuaGroup();
-        if (group != null && group.isFlow()) {
-            if (suiteId == 0) suiteId = group.findInitSuiteIndex(0);
-            // An explicit refresh can also select the same stage. Unlike a Lua
-            // GoToFlowSuite call, it must still reconcile live extra members.
-            return FlowSuiteController.apply(this, groupId, suiteId, 0,
-                    FlowSuiteController.Operation.RESET, ignored -> {});
-        }
+        if (group != null && group.isFlow()
+                && (isDestroyed() || group.id != groupId
+                        || getGroupInstanceById(groupId) != targetGroupInstance)) return false;
         Grasscutter.getLogger().debug("Refreshing group {} suite {}", groupId, suiteId);
         suiteId =
                 refreshGroup(
                         targetGroupInstance,
                         suiteId,
                         false); // If suiteId is zero, the value of suiteId changes
+        if (group != null && group.isFlow() && suiteId <= 0) return false;
         scene.broadcastPacket(new PacketGroupSuiteNotify(groupId, suiteId));
 
         return true;

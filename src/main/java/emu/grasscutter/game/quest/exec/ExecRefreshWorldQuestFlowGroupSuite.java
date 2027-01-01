@@ -22,9 +22,8 @@ public final class ExecRefreshWorldQuestFlowGroupSuite extends QuestExecHandler 
             return false;
         var player = quest.getOwner();
         var scene = player == null ? null : player.getScene();
-        var guide = quest.getQuestData().getGuide();
         if (scene == null || scene.getSceneType() != SceneType.SCENE_WORLD || scene.getHost() != player
-                || guide == null || guide.getGuideScene() != scene.getId()) return false;
+                || !matchesGuide(quest, scene.getId())) return false;
         var scripts = scene.getScriptManager();
         if (scripts.isDestroyed()) return false;
         int entry = player.getEnterSceneToken();
@@ -36,6 +35,13 @@ public final class ExecRefreshWorldQuestFlowGroupSuite extends QuestExecHandler 
                     () -> apply(quest, scripts, entry, stages), 2);
         });
         return true;
+    }
+
+    private static boolean matchesGuide(GameQuest quest, int sceneId) {
+        // A guide is optional navigation data. Ownership of the actual loaded groups,
+        // their parent quest and the stage indices are still required in apply().
+        var guide = quest.getQuestData().getGuide();
+        return guide == null || guide.getGuideScene() == 0 || guide.getGuideScene() == sceneId;
     }
 
     static Map<Integer, Integer> parse(String... params) {
@@ -63,6 +69,7 @@ public final class ExecRefreshWorldQuestFlowGroupSuite extends QuestExecHandler 
         if (owner == null || owner.getScene() != scene || scene.getHost() != owner
                 || owner.getEnterSceneToken() != entry || scripts.isDestroyed() || !scripts.isInit()
                 || quest.getState() != QuestState.QUEST_STATE_FINISHED
+                || !matchesGuide(quest, scene.getId())
                 || owner.getQuestManager().getMainQuestById(quest.getMainQuestId()) != quest.getMainQuest()
                 || quest.getMainQuest().getChildQuestById(quest.getSubQuestId()) != quest)
             return false;

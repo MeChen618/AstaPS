@@ -56,6 +56,9 @@ final class FlowSuiteTest {
             function die(context, evt)
                 return ScriptLib.SetFlowSuite(context, 77, 3)
             end
+            function refresh(context, evt)
+                return ScriptLib.RefreshGroup(context, {group_id = 77, suite = 1})
+            end
             function extra(context, evt)
                 return ScriptLib.AddExtraFlowSuite(context, 77, 2, FlowSuiteOperatePolicy.COMPLETE)
             end
@@ -71,6 +74,7 @@ final class FlowSuiteTest {
     private SceneGroupInstance instance;
     private ScriptLib lib;
     private int saves;
+    private final List<Integer> refreshedStages = new ArrayList<>();
     private boolean enabled;
 
     private SceneGroup load(String text) throws Exception {
@@ -123,6 +127,8 @@ final class FlowSuiteTest {
                 for (var e : entities) scene.getEntities().put(e.getId(), e);
             }
             @Override public Future<?> callEvent(ScriptArgs args) {
+                if (args.type == EventType.EVENT_GROUP_REFRESH && args.getGroupId() == 77)
+                    refreshedStages.add(instance.getActiveSuiteId());
                 return CompletableFuture.completedFuture(null);
             }
             @Override public void saveFlowState(SceneGroupInstance saved) {
@@ -422,6 +428,46 @@ final class FlowSuiteTest {
         assertEquals(101, ((EntityGadget) entity(21)).getState());
         assertNull(entity(22));
         assertNull(entity(11));
+        assertEquals(0, scene.kills);
+    }
+
+    @Test
+    void questRefreshQueuesExactlyOneInitializationEventForEachResultingSuite() {
+        start();
+        refreshedStages.clear();
+        assertTrue(scripts.refreshGroupSuite(77, 3));
+        assertTrue(scripts.refreshGroupSuite(77, 0));
+        assertTrue(scripts.refreshGroupSuite(77, 1));
+        assertFalse(scripts.refreshGroupSuite(77, 99));
+        assertEquals(List.of(3, 1, 1), refreshedStages);
+    }
+
+    @Test
+    void luaRefreshGroupRetiresExtraMembersAndInitializesTheResult() {
+        start();
+        assertEquals(0, call("extra"));
+        assertNotNull(entity(22));
+        assertNotNull(entity(11));
+        refreshedStages.clear();
+        assertEquals(0, call("refresh"));
+        assertEquals(List.of(1), refreshedStages);
+        assertNull(entity(22));
+        assertNull(entity(11));
+        assertEquals(101, ((EntityGadget) entity(21)).getState());
+        assertEquals(0, scene.kills);
+    }
+
+    @Test
+    void directGroupRefreshRetiresExtrasWithOrWithoutAnExplicitSuite() {
+        start();
+        assertEquals(0, call("extra"));
+        scripts.refreshGroup(instance);
+        assertNull(entity(22));
+        assertNull(entity(11));
+        assertEquals(0, call("extra"));
+        assertEquals(3, scripts.refreshGroup(instance, 3, false));
+        assertNull(entity(21));
+        assertEquals(9, ((EntityGadget) entity(22)).getState());
         assertEquals(0, scene.kills);
     }
 }

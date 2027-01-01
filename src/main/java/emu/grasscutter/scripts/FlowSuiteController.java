@@ -11,7 +11,7 @@ import java.util.function.Consumer;
 
 /** Lua operations on the stages of one loaded group. The selected stage survives a reload. */
 final class FlowSuiteController {
-    enum Operation { GO, RESET, SELECT, ADD, REMOVE, KILL }
+    enum Operation { GO, SELECT, ADD, REMOVE, KILL }
 
     private FlowSuiteController() {}
 
@@ -36,21 +36,14 @@ final class FlowSuiteController {
                 // pending target so older builds can round-trip a deferred selection.
                 case SELECT -> instance.setTargetSuiteId(
                         index == instance.getActiveSuiteId() ? 0 : index);
-                case GO, RESET -> {
-                    if (operation == Operation.GO && instance.getActiveSuiteId() == index) return false;
-                    scripts.retainFlowBindings(group, suite);
-                    var obsolete = scene.getEntities().values().stream()
-                            .filter(e -> e.getGroupId() == groupId)
-                            .filter(e -> obsolete(group, suite, e))
-                            .toList();
-                    scene.removeEntities(obsolete, VisionType.VisionType_VISION_MISS);
-                    select(instance, index, suite);
-                    add(scripts, instance, suite, true);
+                case GO -> {
+                    if (instance.getActiveSuiteId() == index) return false;
+                    reconcile(scripts, instance, index, suite, null);
                     scene.broadcastPacket(new PacketGroupSuiteNotify(groupId, index));
                 }
                 case ADD -> {
                     prepareMembers(instance, suite);
-                    add(scripts, instance, suite, policy == 1);
+                    add(scripts, instance, suite, policy == 1, null);
                 }
                 case REMOVE, KILL -> {
                     scripts.deregisterTrigger(suite.sceneTriggers);
@@ -76,6 +69,23 @@ final class FlowSuiteController {
         return true;
     }
 
+    /** Reconcile all live members, including those added by extra suites. */
+    static void reconcile(SceneScriptManager scripts, SceneGroupInstance instance, int index,
+            SceneSuite suite, List<GameEntity> entitiesAdded) {
+        var scene = scripts.getScene();
+        var group = instance.getLuaGroup();
+        synchronized (scene) {
+            scripts.retainFlowBindings(group, suite);
+            var obsolete = scene.getEntities().values().stream()
+                    .filter(e -> e.getGroupId() == group.id)
+                    .filter(e -> obsolete(group, suite, e))
+                    .toList();
+            scene.removeEntities(obsolete, VisionType.VisionType_VISION_MISS);
+            select(instance, index, suite);
+            add(scripts, instance, suite, true, entitiesAdded);
+        }
+    }
+
     private static boolean obsolete(SceneGroup group, SceneSuite next, GameEntity entity) {
         int id = entity.getConfigId();
         return entity instanceof EntityMonster && group.monsters.containsKey(id) && !next.monsters.contains(id)
@@ -91,7 +101,7 @@ final class FlowSuiteController {
                         && (!complete || gadget.getState() == suite.flowGadgetStates.get(id));
     }
 
-    static void select(SceneGroupInstance instance, int index, SceneSuite suite) {
+    private static void select(SceneGroupInstance instance, int index, SceneSuite suite) {
         prepareMembers(instance, suite);
         instance.ensureCachedVariables();
         instance.getCachedVariables().putAll(suite.flowVariables);
@@ -106,7 +116,7 @@ final class FlowSuiteController {
     }
 
     private static void add(SceneScriptManager scripts, SceneGroupInstance instance,
-            SceneSuite suite, boolean complete) {
+            SceneSuite suite, boolean complete, List<GameEntity> entitiesAdded) {
         var scene = scripts.getScene();
         var group = instance.getLuaGroup();
         for (var config : suite.sceneGadgets) {
@@ -117,6 +127,6 @@ final class FlowSuiteController {
                 if (existing instanceof EntityGadget gadget) gadget.updateState(state);
             }
         }
-        scripts.addGroupSuite(instance, suite);
+        scripts.addGroupSuite(instance, suite, entitiesAdded);
     }
 }

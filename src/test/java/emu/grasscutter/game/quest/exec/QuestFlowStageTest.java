@@ -130,6 +130,35 @@ final class QuestFlowStageTest {
     }
 
     @Test
+    void optionalGuideSceneStillRequiresLoadedMatchingParentAndSubtype() {
+        task.getQuestData().getGuide().setGuideScene(0);
+        assertFalse(handler.execute(task, null, "91,2;93,2"));
+        var config = groups.get(91).getLuaGroup().init_config;
+        config.father_quest++;
+        assertFalse(handler.execute(task, null, "91,2"));
+        config.father_quest--;
+        config.sub_flow_type = 0;
+        assertFalse(handler.execute(task, null, "91,2"));
+        assertEquals(0, changes);
+        config.sub_flow_type = 1;
+        assertTrue(handler.execute(task, null, "91,2"));
+        assertEquals(2, groups.get(91).getActiveSuiteId());
+        assertEquals(1, groupWrites);
+    }
+
+    @Test
+    void missingGuideDoesNotPreventAValidatedLocalTransition() {
+        var data = new Gson().fromJson(
+                "{mainId:99051,subId:9905102,finishCond:[],failCond:[]}", QuestData.class);
+        var parent = task.getMainQuest();
+        var noGuide = new GameQuest(parent, data);
+        parent.getChildQuests().put(9905102, noGuide);
+        noGuide.setState(QuestState.QUEST_STATE_FINISHED);
+        assertTrue(handler.execute(noGuide, null, "92,2"));
+        assertEquals(2, groups.get(92).getActiveSuiteId());
+    }
+
+    @Test
     void deferredFinishWaitsForFirstVisibilityPass() {
         var delayed = groups.remove(91);
         ready = false;
