@@ -704,11 +704,9 @@ public class Avatar {
         this.setNameCardId(data.getNameCardId());
 
         // Get hp percent, set to 100% if none
-        float hpPercent =
-                this.getFightProperty(FightProperty.FIGHT_PROP_MAX_HP) <= 0
-                        ? 1f
-                        : this.getFightProperty(FightProperty.FIGHT_PROP_CUR_HP)
-                                / this.getFightProperty(FightProperty.FIGHT_PROP_MAX_HP);
+        float previousMaxHp = this.getFightProperty(FightProperty.FIGHT_PROP_MAX_HP);
+        float previousHp = this.getFightProperty(FightProperty.FIGHT_PROP_CUR_HP);
+        float hpPercent = previousMaxHp <= 0 ? 1f : previousHp / previousMaxHp;
 
         // Store current energy value for later
         float currentEnergy =
@@ -962,10 +960,11 @@ public class Avatar {
 
         if (equipmentPreview) return;
 
-        // Packet
+        // Hydro applies after max-HP modifiers. Its first coalesced packet must already
+        // contain the final stats, even when no trailing update is scheduled.
+        boolean hydro = WaterResonanceHelper.hasWaterResonance(getPlayer());
         if (getPlayer() != null && getPlayer().hasSentLoginPackets()) {
-            // Update stats for client (coalesced, see queueFightPropNotify)
-            this.queueFightPropNotify();
+            if (!hydro) this.queueFightPropNotify();
             // Update client abilities
             EntityAvatar entity = this.getAsEntity();
             if (entity != null
@@ -977,8 +976,15 @@ public class Avatar {
 
         runRecalcHook("Symphonist recalc hook", () -> SymphonistWeaponHelper.onAfterRecalc(this));
         runRecalcHook("MaxHPRatio afterRecalc", () -> AbilityMaxHpRatioHelper.afterRecalc(this));
-        runRecalcHook("WaterResonance afterRecalc", () -> WaterResonanceHelper.afterRecalc(this));
+        if (hydro) {
+            runRecalcHook(
+                    "WaterResonance afterRecalc",
+                    () -> WaterResonanceHelper.afterRecalc(this, previousMaxHp, previousHp));
+        }
         AvatarStatePersist.afterRecalc(this);
+        if (hydro && getPlayer() != null && getPlayer().hasSentLoginPackets()) {
+            this.queueFightPropNotify();
+        }
     }
 
     /**

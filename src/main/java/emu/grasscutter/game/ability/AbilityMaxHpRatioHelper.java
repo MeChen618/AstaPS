@@ -190,7 +190,10 @@ public final class AbilityMaxHpRatioHelper {
             entity.setFightProperty(FightProperty.FIGHT_PROP_CUR_HP, newCur);
 
             Player player = avatar.getPlayer();
-            if (player != null && player.hasSentLoginPackets()) {
+            // With Hydro this value is intermediate. The resonance hook publishes the
+            // final entity HP and recalcStats queues the final avatar properties.
+            if (player != null && player.hasSentLoginPackets()
+                    && !WaterResonanceHelper.hasWaterResonance(player)) {
                 // Coalesced with the send at the end of recalcStats: two full-props packets per
                 // recalc is what turned one modifier change into a four-packet burst.
                 avatar.queueFightPropNotify();

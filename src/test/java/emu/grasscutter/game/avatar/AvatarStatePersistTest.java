@@ -36,7 +36,7 @@ final class AvatarStatePersistTest {
         assertEquals(42f, avatar.getFightProperty(FightProperty.FIGHT_PROP_CUR_SPECIAL_ENERGY));
     }
 
-    private static Avatar newAvatar() throws Exception {
+    static Avatar newAvatar() throws Exception {
         var data =
                 new Gson()
                         .fromJson(

@@ -439,17 +439,16 @@ public final class AbilityManager extends BasePlayerManager {
             TpsWeaponSystem.onAmmunitionInvoke(this.player, invoke);
             return;
         }
-        Grasscutter.getLogger()
-                .trace(
-                        "Ability invoke: "
-                                + invoke
-                                + " "
-                                + invoke.getArgumentType()
-                                + " ("
-                                + invoke.getArgumentTypeValue()
-                                + "): "
-                                + this.player.getScene().getEntityById(invoke.getEntityId()));
         var entity = this.player.getScene().getEntityById(invoke.getEntityId());
+        if (Grasscutter.getLogger().isTraceEnabled()) {
+            Grasscutter.getLogger()
+                    .trace(
+                            "Ability invoke: {} {} ({}): {}",
+                            invoke,
+                            invoke.getArgumentType(),
+                            invoke.getArgumentTypeValue(),
+                            entity);
+        }
         try {
             SkirkInvokeLog.maybeLog(this.player, invoke, entity);
         } catch (Throwable ignored) {
@@ -482,13 +481,11 @@ public final class AbilityManager extends BasePlayerManager {
                             invoke.getEntityId());
         }
 
-        if (invoke.getHead().getTargetId() != 0) {
+        if (invoke.getHead().getTargetId() != 0 && Grasscutter.getLogger().isTraceEnabled()) {
             Grasscutter.getLogger()
                     .trace(
-                            "Target: "
-                                    + this.player
-                                            .getScene()
-                                            .getEntityById(invoke.getHead().getTargetId()));
+                            "Target: {}",
+                            this.player.getScene().getEntityById(invoke.getHead().getTargetId()));
         }
         if (invoke.getArgumentType()
                 == AbilityInvokeArgument
