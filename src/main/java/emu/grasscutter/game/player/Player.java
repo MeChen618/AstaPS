@@ -2039,7 +2039,7 @@ public class Player implements PlayerHook, FieldFetch {
         getStaminaManager().onPlayerLogin();
         session.send(new PacketPlayerDataNotify(this));
         session.send(new PacketStoreWeightLimitNotify());
-        session.send(new PacketPlayerStoreNotify(this));
+        PacketPlayerStoreNotify.buildPackets(this).forEach(session::send);
         new ReliquarySystem(this, 0).sendFilter();
         session.send(new PacketAvatarDataNotify(this));
         session.send(new PacketCraftingAvatarDataNotify());
@@ -2061,9 +2061,9 @@ public class Player implements PlayerHook, FieldFetch {
         } catch (Throwable ignored) {
         }
 
-        session.send(new PacketFinishedParentQuestNotify(this));
+        PacketFinishedParentQuestNotify.buildPackets(this).forEach(session::send);
         session.send(new PacketBattlePassAllDataNotify(this));
-        session.send(new PacketQuestListNotify(this));
+        PacketQuestListNotify.buildPackets(this).forEach(session::send);
         session.send(new PacketQuestGlobalVarNotify(this));
         // Tips met before they were tracked, so the codex matches this account's progress.
         try {

@@ -6,9 +6,25 @@ import emu.grasscutter.game.quest.QuestManager;
 import emu.grasscutter.game.quest.enums.ParentQuestState;
 import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.FinishedParentQuestUpdateNotifyOuterClass.FinishedParentQuestUpdateNotify;
+import emu.grasscutter.net.proto.ParentQuestOuterClass.ParentQuest;
+import java.util.Collection;
 import java.util.List;
 
 public class PacketFinishedParentQuestUpdateNotify extends BasePacket {
+
+    private PacketFinishedParentQuestUpdateNotify() {
+        super(PacketOpcodes.FinishedParentQuestUpdateNotify);
+    }
+
+    public static PacketFinishedParentQuestUpdateNotify fromProtos(
+            Collection<ParentQuest> quests) {
+        var packet = new PacketFinishedParentQuestUpdateNotify();
+        packet.setData(
+                FinishedParentQuestUpdateNotify.newBuilder()
+                        .addAllParentQuestList(quests)
+                        .build());
+        return packet;
+    }
 
     public PacketFinishedParentQuestUpdateNotify(GameMainQuest quest) {
         super(PacketOpcodes.FinishedParentQuestUpdateNotify);
