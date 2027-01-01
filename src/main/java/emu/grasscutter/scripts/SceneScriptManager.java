@@ -393,7 +393,7 @@ public class SceneScriptManager {
         if (group.isFlow()) {
             // Lua and quest refreshes share this path, including zero and same-stage resets.
             // Keep the common variable, timestamp and EVENT_GROUP_REFRESH handling below.
-            FlowSuiteController.reconcile(this, groupInstance, suiteIndex, suiteData, entitiesAdded);
+            FlowSuiteController.reconcile(this, groupInstance, suiteIndex, suiteData, entitiesAdded, true);
         } else {
             groupInstance.setTargetSuiteId(0);
             if (prevSuiteData != null) removeGroupSuite(group, prevSuiteData);

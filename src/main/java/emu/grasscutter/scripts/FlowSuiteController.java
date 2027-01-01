@@ -38,7 +38,7 @@ final class FlowSuiteController {
                         index == instance.getActiveSuiteId() ? 0 : index);
                 case GO -> {
                     if (instance.getActiveSuiteId() == index) return false;
-                    reconcile(scripts, instance, index, suite, null);
+                    reconcile(scripts, instance, index, suite, null, false);
                     scene.broadcastPacket(new PacketGroupSuiteNotify(groupId, index));
                 }
                 case ADD -> {
@@ -71,14 +71,18 @@ final class FlowSuiteController {
 
     /** Reconcile all live members, including those added by extra suites. */
     static void reconcile(SceneScriptManager scripts, SceneGroupInstance instance, int index,
-            SceneSuite suite, List<GameEntity> entitiesAdded) {
+            SceneSuite suite, List<GameEntity> entitiesAdded, boolean resetMonsters) {
         var scene = scripts.getScene();
         var group = instance.getLuaGroup();
         synchronized (scene) {
             scripts.retainFlowBindings(group, suite);
             var obsolete = scene.getEntities().values().stream()
                     .filter(e -> e.getGroupId() == group.id)
-                    .filter(e -> obsolete(group, suite, e))
+                    // Explicit resets respawn even shared monsters at full health. A Lua
+                    // GoToFlowSuite transition keeps live members that belong to both stages.
+                    .filter(e -> obsolete(group, suite, e)
+                            || (resetMonsters && e instanceof EntityMonster
+                                    && suite.monsters.contains(e.getConfigId())))
                     .toList();
             scene.removeEntities(obsolete, VisionType.VisionType_VISION_MISS);
             select(instance, index, suite);

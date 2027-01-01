@@ -10,6 +10,7 @@ import emu.grasscutter.data.binout.config.ConfigGlobalCombat;
 import emu.grasscutter.data.excels.GadgetData;
 import emu.grasscutter.data.excels.monster.MonsterData;
 import emu.grasscutter.game.entity.*;
+import emu.grasscutter.game.props.FightProperty;
 import emu.grasscutter.game.props.SceneType;
 import emu.grasscutter.game.world.*;
 import emu.grasscutter.net.packet.BasePacket;
@@ -95,7 +96,7 @@ final class FlowSuiteTest {
         oldGadget = GameData.getGadgetDataMap().put(991606,
                 gson.fromJson("{id:991606,jsonName:'Test'}", GadgetData.class));
         oldMonster = GameData.getMonsterDataMap().put(991607,
-                gson.fromJson("{id:991607,type:'MONSTER_ENV_ANIMAL'}", MonsterData.class));
+                gson.fromJson("{id:991607,hpBase:100,type:'MONSTER_ENV_ANIMAL'}", MonsterData.class));
         group = load(SCRIPT);
         instance = new SceneGroupInstance(group, player);
         attach();
@@ -416,6 +417,37 @@ final class FlowSuiteTest {
         assertEquals(101, ((EntityGadget) entity(21)).getState());
         assertNull(entity(22));
         assertNull(entity(11));
+    }
+
+    @Test
+    void refreshingTheCurrentSuiteRecreatesWoundedMonstersWithoutAwardingKills() {
+        start();
+        assertEquals(0, lib.GoToFlowSuite(77, 2));
+        var before = assertInstanceOf(EntityMonster.class, entity(11));
+        var hp = FightProperty.FIGHT_PROP_CUR_HP;
+        float initial = before.getFightProperty(hp);
+        assertTrue(initial > 0);
+        before.setFightProperty(hp, initial / 2);
+        scripts.refreshGroup(instance); // /group refresh, no suite argument
+        var after = assertInstanceOf(EntityMonster.class, entity(11));
+        assertNotSame(before, after);
+        assertEquals(initial, after.getFightProperty(hp));
+        assertEquals(0, scene.kills);
+        assertEquals(2, instance.getActiveSuiteId());
+    }
+
+    @Test
+    void goToAnotherStagePreservesSharedLivingMonsters() {
+        start();
+        assertEquals(0, lib.GoToFlowSuite(77, 2));
+        var before = assertInstanceOf(EntityMonster.class, entity(11));
+        var hp = FightProperty.FIGHT_PROP_CUR_HP;
+        float remaining = before.getFightProperty(hp) / 2;
+        before.setFightProperty(hp, remaining);
+        assertEquals(0, lib.GoToFlowSuite(77, 3));
+        assertSame(before, entity(11));
+        assertEquals(remaining, before.getFightProperty(hp));
+        assertEquals(0, scene.kills);
     }
 
     @Test
