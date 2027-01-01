@@ -18,6 +18,7 @@ import emu.grasscutter.game.ability.ArlecchinoBoLUtil;
 import emu.grasscutter.game.ability.ArlecchinoBurstBoL;
 import emu.grasscutter.game.ability.PartyReviveHelper;
 import emu.grasscutter.game.avatar.Avatar;
+import emu.grasscutter.game.dungeons.DomainDungeonHelper;
 import emu.grasscutter.game.dungeons.DungeonManager;
 import emu.grasscutter.game.dungeons.DungeonSettleListener;
 import emu.grasscutter.game.dungeons.challenge.WorldChallenge;
@@ -39,6 +40,7 @@ import emu.grasscutter.net.proto.VisionTypeOuterClass.VisionType;
 import emu.grasscutter.scripts.SceneIndexManager;
 import emu.grasscutter.scripts.SceneScriptManager;
 import emu.grasscutter.scripts.constants.EventType;
+import emu.grasscutter.scripts.constants.VisionLevelType;
 import emu.grasscutter.scripts.data.SceneBlock;
 import emu.grasscutter.scripts.data.SceneGroup;
 import emu.grasscutter.scripts.data.ScriptArgs;
@@ -1281,6 +1283,41 @@ public class Scene {
         return true;
     }
 
+    // Domain entry preloads the arena controller. The coarse SUPER grid cannot report it
+    // under the distance guard, but start and settle scripts both need the same live gadget.
+    // Retain only that local group. Never load a group from the skipped cell.
+    private boolean keepDomainController(SceneGroup group) {
+        if (getSceneType() != SceneType.SCENE_DUNGEON || !DomainDungeonHelper.isDomainScene(this)
+                || group.gadgets == null || group.gadgets.size() != 1
+                || (group.monsters != null && !group.monsters.isEmpty())
+                || (group.npcs != null && !group.npcs.isEmpty())
+                || (group.regions != null && !group.regions.isEmpty())
+                || (group.getGarbageGadgets() != null && !group.getGarbageGadgets().isEmpty()))
+            return false;
+
+        var game = Grasscutter.getConfig().server.game;
+        var level = VisionLevelType.VISION_LEVEL_SUPER;
+        var option = game.visionOptions[level.ordinal()];
+        if (!game.gameOptions.isPreventEntityError || option.gridWidth <= Grid.MAX_ENTITY_LOAD_RANGE
+                || !level.name().equals(option.name)) return false;
+
+        var config = group.gadgets.values().iterator().next();
+        if (config.vision_level > level.ordinal()
+                || !(getEntityByConfigId(config.config_id, group.id) instanceof EntityGadget gadget)
+                || gadget.getMetaGadget() != config || gadget.getGadgetId() != config.gadget_id) return false;
+        var data = gadget.getGadgetData();
+        if (data == null || !level.name().equals(data.getVisionLevel())) return false;
+        var name = data.getJsonName();
+        if (name == null || !name.startsWith("SceneObj_Gear_Other_Dungeon")
+                || !name.contains("_Controller")) return false;
+
+        int range = Math.min(Grid.MAX_ENTITY_LOAD_RANGE, option.visionRange);
+        for (var player : players) {
+            if (player.getPosition().computeDistance(gadget.getPosition()) <= range) return true;
+        }
+        return false;
+    }
+
     public void checkGroups() {
         Set<Integer> visible =
                 this.players.stream()
@@ -1289,7 +1326,8 @@ public class Scene {
                         .collect(Collectors.toSet());
 
         for (var group : this.loadedGroups) {
-            if (!visible.contains(group.id) && !group.dynamic_load && !group.dontUnload)
+            if (!visible.contains(group.id) && !group.dynamic_load && !group.dontUnload
+                    && !keepDomainController(group))
                 unloadGroup(scriptManager.getBlocks().get(group.block_id), group.id);
         }
 

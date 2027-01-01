@@ -9,7 +9,7 @@ import java.util.*;
 
 public class Grid {
     /** Hard cap for loading scene entities around a player, in metres. */
-    private static final int MAX_ENTITY_LOAD_RANGE = 500;
+    public static final int MAX_ENTITY_LOAD_RANGE = 500;
 
     public transient RTree<Map.Entry<GridPosition, Set<Integer>>, Geometry> gridOptimized = null;
     private transient Set<Integer> nearbyGroups = new HashSet<>(100);
