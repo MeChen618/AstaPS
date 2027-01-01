@@ -154,9 +154,12 @@ public class GadgetChest extends GadgetContent {
             finishBossClaim(player, bossMeta);
             return false;
         }
-        if (Grasscutter.getConfig().server.game.enableScriptInBigWorld) {
-            SceneGadget meta = resolveChestMeta();
-            DropSystem dropSystem = player.getServer().getDropSystem();
+        // The world-boss path above has already returned. A dungeon flower must still
+        // use the two-step dungeon claim handler when overworld scripting is enabled.
+        boolean dungeonFlower = bossMeta != null && bossMeta.boss_chest != null;
+        if (dungeonFlower && (player.getScene() != getGadget().getScene()
+                || req.getGadgetEntityId() != getGadget().getId())) return false;
+        if (Grasscutter.getConfig().server.game.enableScriptInBigWorld && !dungeonFlower) {
             if (!canOpenOrdinary(player)) {
                 return false;
             }
@@ -170,7 +173,7 @@ public class GadgetChest extends GadgetContent {
                 return false;
             }
             if (!grantOrdinaryChestLoot(player)) return false;
-            finishOpen(player, meta);
+            finishOpen(player, bossMeta);
             return false;
         }
 
@@ -182,6 +185,7 @@ public class GadgetChest extends GadgetContent {
                         .getWorldDataSystem()
                         .getChestInteractHandlerMap()
                         .get(getGadget().getGadgetData().getJsonName());
+        if (dungeonFlower && !(handler instanceof BossChestInteractHandler)) return false;
         if (handler == null) {
             if (!canOpenOrdinary(player)) {
                 return false;
@@ -215,14 +219,10 @@ public class GadgetChest extends GadgetContent {
 
         boolean success;
         if (handler instanceof BossChestInteractHandler bossHandler) {
-            var gadgetMeta = getGadget().getMetaGadget();
-            boolean bossChestPresent = gadgetMeta != null && gadgetMeta.boss_chest != null;
-            if (bossChestPresent && finishIfAbandoned(player, gadgetMeta)) {
-                return false;
-            }
-            if (bossChestPresent && !canClaimBossFlower(player)) {
-                return false;
-            }
+            if (dungeonFlower
+                    && (req.getOpType() != InterOpTypeOuterClass.InterOpType.InterOpType_INTER_OP_FINISH
+                            || finishIfAbandoned(player, bossMeta)
+                            || !canClaimBossFlower(player))) return false;
             success =
                     bossHandler.onInteract(
                             this,
@@ -236,8 +236,8 @@ public class GadgetChest extends GadgetContent {
         if (!success) {
             return false;
         }
-        if (getGadget().getMetaGadget() != null && getGadget().getMetaGadget().boss_chest != null) {
-            finishBossClaim(player, getGadget().getMetaGadget());
+        if (dungeonFlower) {
+            finishBossClaim(player, bossMeta);
         } else {
             finishOpen(player, null);
         }

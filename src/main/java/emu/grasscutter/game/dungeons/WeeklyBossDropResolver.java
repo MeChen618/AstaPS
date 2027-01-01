@@ -1,13 +1,16 @@
 package emu.grasscutter.game.dungeons;
 
+import emu.grasscutter.data.GameData;
+import emu.grasscutter.data.excels.dungeon.DungeonData;
+import java.util.Comparator;
 import java.util.Map;
 import java.util.Set;
+import java.util.function.IntFunction;
 import java.util.stream.Collectors;
 
 /**
- * Select a weekly-boss native source only by an unambiguous match of its boss-exclusive talent
- * materials to the 7.1 dungeon reward preview. Source names and IDs stay in native data, not
- * invented loot identifiers.
+ * Match native weekly reward roots against the dungeon preview. Elemental variants can share
+ * the same talent materials, so use the claiming flower's native tag when available.
  */
 final class WeeklyBossDropResolver {
     private WeeklyBossDropResolver() {}
@@ -25,27 +28,28 @@ final class WeeklyBossDropResolver {
      * Lowest-difficulty rows (e.g. 103, 2020) advertise no talent material, so fall back to a
      * sibling weekly-boss row in the same scene; without this those claims would be refused.
      */
-    static int bossIdentity(emu.grasscutter.data.excels.dungeon.DungeonData data) {
-        if (data == null) return 0;
-        int own = bossIdentity(advertisedItems(data));
-        if (own > 0) return own;
-        var all = emu.grasscutter.data.GameData.getDungeonDataMap();
-        if (all == null) return 0;
-        return all.values().stream()
-                .filter(d ->
-                        d != null
-                                && d.getId() != data.getId()
-                                && d.getSceneId() == data.getSceneId()
-                                && d.getType() == data.getType()
-                                && d.getSubType() == data.getSubType())
-                .mapToInt(d -> bossIdentity(advertisedItems(d)))
-                .filter(id -> id > 0)
-                .min()
-                .orElse(0);
+    static int bossIdentity(DungeonData data) {
+        var source = identitySource(data);
+        return source == null ? 0 : bossIdentity(advertisedItems(source));
     }
 
-    private static Set<Integer> advertisedItems(
-            emu.grasscutter.data.excels.dungeon.DungeonData data) {
+    private static DungeonData identitySource(DungeonData data) {
+        if (data == null || bossIdentity(advertisedItems(data)) > 0) return data;
+        var all = GameData.getDungeonDataMap();
+        if (all == null) return null;
+        return all.values().stream()
+                .filter(d -> d != null
+                        && d.getId() != data.getId()
+                        && d.getSceneId() == data.getSceneId()
+                        && d.getType() == data.getType()
+                        && d.getSubType() == data.getSubType()
+                        && bossIdentity(advertisedItems(d)) > 0)
+                .min(Comparator.comparingInt((DungeonData d) -> bossIdentity(advertisedItems(d)))
+                        .thenComparingInt(DungeonData::getId))
+                .orElse(null);
+    }
+
+    private static Set<Integer> advertisedItems(DungeonData data) {
         var preview = data.getRewardPreviewData();
         if (preview == null && data.getPassRewardPreviewID() > 0) {
             preview =
@@ -55,26 +59,57 @@ final class WeeklyBossDropResolver {
         return preview == null ? null : preview.getAdvertisedItemIds();
     }
 
+    static int resolveRoot(
+            DungeonData data,
+            String tag,
+            IntFunction<Map<String, Integer>> rootsAtLevel,
+            IntFunction<Set<Integer>> leafIds) {
+        var identity = identitySource(data);
+        if (identity == null) return 0;
+        var roots = rootsAtLevel.apply(data.getShowLevel());
+        if (tag == null) {
+            if (identity != data) return 0;
+            return matchRoot(roots, leafIds, advertisedItems(data));
+        }
+
+        // A low tier can advertise only Dream Solvent. Some unrelated dungeons also reuse
+        // a flower tag. Verify the same tag against a sibling's exclusive materials first.
+        if (identity != data && !matches(
+                rootsAtLevel.apply(identity.getShowLevel()).get(tag),
+                leafIds, bossMaterials(advertisedItems(identity)))) return 0;
+
+        var root = roots.get(tag);
+        var advertised = advertisedItems(data);
+        if (advertised == null || !matches(root, leafIds, bossMaterials(advertised))) return 0;
+        return root;
+    }
+
+    private static boolean matches(
+            Integer root, IntFunction<Set<Integer>> leafIds, Set<Integer> expected) {
+        if (root == null || root <= 0 || expected.isEmpty()) return false;
+        var source = leafIds.apply(root);
+        return source != null
+                && bossMaterials(source).equals(expected)
+                && source.stream().allMatch(id -> GameData.getItemDataMap().containsKey(id));
+    }
+
     static int matchRoot(
             Map<String, Integer> roots,
             Map<Integer, Set<Integer>> leaves,
             Set<Integer> advertisedItems) {
-        if (roots == null || leaves == null || advertisedItems == null) return 0;
+        if (leaves == null) return 0;
+        return matchRoot(roots, leaves::get, advertisedItems);
+    }
+
+    private static int matchRoot(
+            Map<String, Integer> roots,
+            IntFunction<Set<Integer>> leafIds,
+            Set<Integer> advertisedItems) {
+        if (roots == null || bossIdentity(advertisedItems) == 0) return 0;
         Set<Integer> expected = bossMaterials(advertisedItems);
-        // Difficulty-60 previews often advertise no boss-exclusive material:
-        // generic gems and Mora cannot uniquely establish the Boss identity.
-        if (expected.isEmpty()) return 0;
         int selected = 0;
         for (int candidate : roots.values()) {
-            Set<Integer> source = leaves.get(candidate);
-            if (source == null || source.isEmpty()) continue;
-            Set<Integer> actual = bossMaterials(source);
-            if (!actual.equals(expected)) continue;
-            if (source.stream()
-                    .anyMatch(id ->
-                            !emu.grasscutter.data.GameData.getItemDataMap().containsKey(id))) {
-                continue;
-            }
+            if (!matches(candidate, leafIds, expected)) continue;
             if (selected != 0 && selected != candidate) return 0;
             selected = candidate;
         }

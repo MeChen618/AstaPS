@@ -85,15 +85,28 @@ public final class DropSystem extends BaseGameSystem {
         if (level <= 0) return Map.of();
         var roots = new java.util.TreeMap<String, Integer>();
         chestReward.forEach((tag, entries) -> {
-            if (entries.stream()
-                    .noneMatch(entry ->
-                            entry instanceof ChestDropData chest && chest.getSourceType() == 35)) {
-                return;
-            }
-            int root = queryDropData(tag, level, chestReward);
+            int root = weeklyRootAtLevel(entries, level);
             if (hasUsableDungeonRewardRoot(root)) roots.put(tag, root);
         });
         return Map.copyOf(roots);
+    }
+
+    // A tag may be reused by other source types. Only a weekly row may win the level lookup.
+    static int weeklyRootAtLevel(List<BaseDropData> entries, int level) {
+        int minLevel = 0;
+        int root = 0;
+        for (var entry : entries) {
+            if (!(entry instanceof ChestDropData chest) || chest.getSourceType() != 35) continue;
+            int threshold = chest.getMinLevel();
+            if (threshold <= 0 || threshold > level || threshold < minLevel) continue;
+            if (threshold == minLevel && root != chest.getDropId()) {
+                root = 0; // Two different tables at the same tier are ambiguous.
+            } else {
+                minLevel = threshold;
+                root = chest.getDropId();
+            }
+        }
+        return root;
     }
 
     /** Use native roots only when they contain at least one positive-weight entry. */
