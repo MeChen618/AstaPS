@@ -103,10 +103,10 @@ public final class GridPosition implements Serializable {
 
     @Override
     public int hashCode() {
-        int result = x ^ (x >>> 32);
-        result = 31 * result + (z ^ (z >>> 32));
-        result = 31 * result + (width ^ (width >>> 32));
-        return result;
+        // These are ints. Shifting an int by 32 leaves it unchanged, so folding
+        // as if it were a long used to send every cell to the same map bucket.
+        int result = 31 * x + width;
+        return 31 * result + z;
     }
 
     @Override
