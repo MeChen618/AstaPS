@@ -84,8 +84,8 @@ public final class SceneGroupInstance {
     }
 
     public void cacheGadgetState(SceneGadget g, int state) {
-        if (g.persistent) // Only cache when is persistent
-        cachedGadgetStates.put(g.config_id, state);
+        if (g.persistent || (luaGroup != null && luaGroup.isFlow()))
+            cachedGadgetStates.put(g.config_id, state);
     }
 
     public int getCachedGadgetState(SceneGadget g) {

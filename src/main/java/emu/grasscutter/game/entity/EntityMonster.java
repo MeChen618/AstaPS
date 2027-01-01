@@ -236,6 +236,22 @@ public class EntityMonster extends GameEntity {
         return getMonsterId();
     }
 
+    @Override
+    public void onRemoved() {
+        super.onRemoved();
+        // Group refreshes despawn without a death. The weapon has its own scene index.
+        if (weaponEntity != null)
+            getScene().getWeaponEntities().remove(weaponEntity.getId(), weaponEntity);
+    }
+
+    @Override
+    public void onCreate() {
+        super.onCreate();
+        // A temporarily suspended monster can return to the scene as the same object.
+        if (weaponEntity != null)
+            getScene().getWeaponEntities().putIfAbsent(weaponEntity.getId(), weaponEntity);
+    }
+
     public int getMonsterWeaponId() {
         return this.getMonsterData().getWeaponId();
     }
@@ -377,6 +393,13 @@ public class EntityMonster extends GameEntity {
         }
         var challenge = Optional.ofNullable(scene.getChallenge());
         var scriptManager = scene.getScriptManager();
+        // A flow death callback can immediately enter a new stage reusing this config.
+        var flow = scriptManager.getGroupInstanceById(getGroupId());
+        if (flow != null && flow.getLuaGroup() != null && flow.getLuaGroup().isFlow()
+                && metaMonster != null) {
+            flow.getDeadEntities().add(metaMonster.config_id);
+            flow.save();
+        }
 
         Optional.ofNullable(this.getSpawnEntry()).ifPresent(scene.getDeadSpawnedEntities()::add);
 
@@ -459,7 +482,8 @@ public class EntityMonster extends GameEntity {
 
         SceneGroupInstance groupInstance =
                 scene.getScriptManager().getGroupInstanceById(this.getGroupId());
-        if (groupInstance != null && metaMonster != null)
+        if (groupInstance != null && metaMonster != null
+                && (groupInstance.getLuaGroup() == null || !groupInstance.getLuaGroup().isFlow()))
             groupInstance.getDeadEntities().add(metaMonster.config_id);
 
         scene.triggerDungeonEvent(
