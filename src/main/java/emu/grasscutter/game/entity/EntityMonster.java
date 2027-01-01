@@ -236,6 +236,22 @@ public class EntityMonster extends GameEntity {
         return getMonsterId();
     }
 
+    @Override
+    public void onRemoved() {
+        super.onRemoved();
+        // Group refreshes despawn without a death. The weapon has its own scene index.
+        if (weaponEntity != null)
+            getScene().getWeaponEntities().remove(weaponEntity.getId(), weaponEntity);
+    }
+
+    @Override
+    public void onCreate() {
+        super.onCreate();
+        // A temporarily suspended monster can return to the scene as the same object.
+        if (weaponEntity != null)
+            getScene().getWeaponEntities().putIfAbsent(weaponEntity.getId(), weaponEntity);
+    }
+
     public int getMonsterWeaponId() {
         return this.getMonsterData().getWeaponId();
     }

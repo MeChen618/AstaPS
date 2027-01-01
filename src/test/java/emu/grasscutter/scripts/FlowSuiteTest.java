@@ -14,7 +14,6 @@ import emu.grasscutter.game.props.FightProperty;
 import emu.grasscutter.game.props.SceneType;
 import emu.grasscutter.game.world.*;
 import emu.grasscutter.net.packet.BasePacket;
-import emu.grasscutter.net.proto.VisionTypeOuterClass.VisionType;
 import emu.grasscutter.scripts.constants.EventType;
 import emu.grasscutter.scripts.data.*;
 import java.nio.file.*;
@@ -108,9 +107,6 @@ final class FlowSuiteTest {
                 return scripts == null ? super.getScriptManager() : scripts;
             }
             @Override public void broadcastPacket(BasePacket packet) {}
-            @Override public void removeEntities(List<GameEntity> entities, VisionType reason) {
-                for (var e : entities) getEntities().remove(e.getId());
-            }
             @Override public void killEntity(GameEntity target, int attacker) {
                 assertFalse(Thread.holdsLock(this));
                 super.killEntity(target, attacker);
@@ -434,6 +430,30 @@ final class FlowSuiteTest {
         assertEquals(initial, after.getFightProperty(hp));
         assertEquals(0, scene.kills);
         assertEquals(2, instance.getActiveSuiteId());
+    }
+
+    @Test
+    void repeatedResetsRetireOnlyTheRemovedMonstersWeapon() {
+        GameData.getMonsterDataMap().put(991607, new Gson().fromJson(
+                "{id:991607,hpBase:100,weaponId:991606,type:'MONSTER_ENV_ANIMAL'}", MonsterData.class));
+        start();
+        assertEquals(0, lib.GoToFlowSuite(77, 2));
+        var unrelated = new EntityWeapon(scene, 991606);
+        scene.getWeaponEntities().put(unrelated.getId(), unrelated);
+        for (int i = 0; i < 3; i++) {
+            var previous = assertInstanceOf(EntityMonster.class, entity(11)).getWeaponEntity();
+            assertSame(previous, scene.getWeaponEntities().get(previous.getId()));
+            scripts.refreshGroup(instance);
+            var next = assertInstanceOf(EntityMonster.class, entity(11)).getWeaponEntity();
+            assertNotSame(previous, next);
+            assertFalse(scene.getWeaponEntities().containsKey(previous.getId()));
+            assertSame(next, scene.getWeaponEntities().get(next.getId()));
+            assertSame(unrelated, scene.getWeaponEntities().get(unrelated.getId()));
+            assertEquals(2, scene.getWeaponEntities().size());
+        }
+        assertEquals(0, lib.GoToFlowSuite(77, 1));
+        assertEquals(Set.of(unrelated.getId()), scene.getWeaponEntities().keySet());
+        assertEquals(0, scene.kills);
     }
 
     @Test
