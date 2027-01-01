@@ -4,10 +4,12 @@ import emu.grasscutter.Grasscutter;
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.excels.GlobalWatcherConfigData;
 import emu.grasscutter.data.excels.codex.PushTipsConfigData;
+import emu.grasscutter.game.achievement.AchievementWatchers;
 import emu.grasscutter.game.inventory.GameItem;
 import emu.grasscutter.game.props.ActionReason;
 import emu.grasscutter.game.props.WatcherTriggerType;
 import emu.grasscutter.net.packet.BasePacket;
+import emu.grasscutter.net.packet.PacketOpcodes;
 import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
 import emu.grasscutter.server.packet.send.PacketCodexDataUpdateNotify;
 import emu.grasscutter.server.packet.send.PacketGetPushTipsRewardRsp;
@@ -68,6 +70,7 @@ public final class PushTipsManager {
     private final Consumer<BasePacket> out;
     private final Runnable save;
     private final RewardGranter rewards;
+    private final Runnable refreshWatchers;
 
     public PushTipsManager(
             int uid,
@@ -76,6 +79,18 @@ public final class PushTipsManager {
             Consumer<BasePacket> out,
             Runnable save,
             RewardGranter rewards) {
+        this(uid, codexSource, catalog, out, save, rewards, () -> {});
+    }
+
+    private PushTipsManager(
+            int uid,
+            Supplier<PlayerCodex> codexSource,
+            Catalog catalog,
+            Consumer<BasePacket> out,
+            Runnable save,
+            RewardGranter rewards,
+            Runnable refreshWatchers) {
+        this.refreshWatchers = refreshWatchers;
         this.uid = uid;
         this.codexSource = codexSource;
         this.catalog = catalog;
@@ -91,7 +106,8 @@ public final class PushTipsManager {
                 GAME_DATA,
                 player::sendPacket,
                 player::save,
-                rewardId -> grantReward(player, rewardId));
+                rewardId -> grantReward(player, rewardId),
+                () -> AchievementWatchers.sendAll(player));
     }
 
     private PlayerCodex codex() {
@@ -195,7 +211,7 @@ public final class PushTipsManager {
             if (watcher == null || !watcher.isUsed() || watcher.getTriggerConfig() == null)
                 continue;
             if (watcher.getTriggerConfig().getTriggerType() != type) continue;
-            if (!emu.grasscutter.game.achievement.AchievementWatchers.paramsMatch(
+            if (!AchievementWatchers.paramsMatch(
                     watcher.getTriggerConfig().getParamList(), params)) continue;
             if (Math.max(1, addProgress) < watcher.getProgress()) continue;
             if (this.unlock(
@@ -294,7 +310,20 @@ public final class PushTipsManager {
             if (other.getWatcherId() == watcherId && !state.containsKey(other.getPushTipsId()))
                 return;
         }
-        this.out.accept(new PacketWatcherChangeNotify(List.of(), List.of(watcherId)));
+        if (PacketOpcodes.WatcherChangeNotify > 0) {
+            this.out.accept(new PacketWatcherChangeNotify(List.of(), List.of(watcherId)));
+            return;
+        }
+
+        // 7.3 has no bound removal delta. Refresh the login list once for the Anemoculus
+        // guide, keeping all pending achievements and other tutorials in the snapshot.
+        var watcher = this.catalog.watcher(watcherId);
+        if (watcher != null
+                && watcher.getTriggerConfig() != null
+                && watcher.getTriggerConfig().getTriggerType()
+                        == WatcherTriggerType.TRIGGER_WIND_CRYSTAL) {
+            this.refreshWatchers.run();
+        }
     }
 
     // ---------------------------------------------------------------- client requests

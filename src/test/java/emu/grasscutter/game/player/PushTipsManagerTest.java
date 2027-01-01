@@ -178,7 +178,8 @@ final class PushTipsManagerTest {
 
         assertEquals(1, count(PacketOpcodes.PushTipsChangeNotify));
         assertEquals(1, count(PacketOpcodes.CodexDataUpdateNotify));
-        assertEquals(1, count(PacketOpcodes.WatcherChangeNotify));
+        assertFalse(manager.pendingWatcherIds().contains(10026));
+        assertTrue(sent.stream().allMatch(packet -> packet.getOpcode() > 0));
     }
 
     @Test
@@ -239,13 +240,13 @@ final class PushTipsManagerTest {
 
     @Test
     void typeEventUnlocksWindCrystalTutorial() {
-        // 官方 8001 / 提示 1037：靠近风神瞳时客户端按 TRIGGER_WIND_CRYSTAL 上报，不带观察器号。
+        // The client can report the Anemoculus trigger by type, without a watcher ID.
         catalog.addWatcher(
                 "{\"id\":8001,\"triggerConfig\":{\"triggerType\":\"TRIGGER_WIND_CRYSTAL\","
                         + "\"paramList\":[\"\",\"\",\"\",\"\",\"\"]},\"progress\":1}");
         catalog.addTip(
                 "{\"pushTipsId\":1037,\"codexType\":\"CODEX_ADVENTURE\",\"watcherId\":8001}",
-                60100013);
+                60700006);
         assertTrue(manager.pendingWatcherIds().contains(8001));
 
         assertEquals(0, manager.onTypeEvent(WatcherTriggerType.TRIGGER_NEW_MONSTER, List.of(), 1));
@@ -253,7 +254,7 @@ final class PushTipsManagerTest {
 
         assertEquals(PushTipsManager.STATE_START, manager.states().get(1037));
         assertFalse(manager.pendingWatcherIds().contains(8001), "观察器撤掉后客户端不再每秒上报");
-        assertEquals(1, count(PacketOpcodes.WatcherChangeNotify));
+        assertTrue(sent.stream().allMatch(packet -> packet.getOpcode() > 0));
         assertEquals(0, manager.onTypeEvent(WatcherTriggerType.TRIGGER_WIND_CRYSTAL, List.of(), 1));
     }
 
