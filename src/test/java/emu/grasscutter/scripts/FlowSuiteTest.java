@@ -435,9 +435,15 @@ final class FlowSuiteTest {
     @Test
     void repeatedResetsRetireOnlyTheRemovedMonstersWeapon() {
         GameData.getMonsterDataMap().put(991607, new Gson().fromJson(
-                "{id:991607,hpBase:100,weaponId:991606,type:'MONSTER_ENV_ANIMAL'}", MonsterData.class));
+                "{id:991607,hpBase:100,weaponId:991606,affix:[],type:'MONSTER_ENV_ANIMAL'}", MonsterData.class));
         start();
         assertEquals(0, lib.GoToFlowSuite(77, 2));
+        var monster = assertInstanceOf(EntityMonster.class, entity(11));
+        var savedWeapon = monster.getWeaponEntity();
+        scene.removeEntity(monster);
+        assertNull(scene.getEntityById(savedWeapon.getId()));
+        scene.addEntity(monster);
+        assertSame(savedWeapon, scene.getEntityById(savedWeapon.getId()));
         var unrelated = new EntityWeapon(scene, 991606);
         scene.getWeaponEntities().put(unrelated.getId(), unrelated);
         for (int i = 0; i < 3; i++) {
@@ -446,8 +452,8 @@ final class FlowSuiteTest {
             scripts.refreshGroup(instance);
             var next = assertInstanceOf(EntityMonster.class, entity(11)).getWeaponEntity();
             assertNotSame(previous, next);
-            assertFalse(scene.getWeaponEntities().containsKey(previous.getId()));
-            assertSame(next, scene.getWeaponEntities().get(next.getId()));
+            assertNull(scene.getEntityById(previous.getId()));
+            assertSame(next, scene.getEntityById(next.getId()));
             assertSame(unrelated, scene.getWeaponEntities().get(unrelated.getId()));
             assertEquals(2, scene.getWeaponEntities().size());
         }
