@@ -398,10 +398,11 @@ public class GachaBanner {
         // Grasscutter.getLogger().info("record = " + record);
         PlayerGachaBannerInfo gachaInfo = player.getGachaInfo().getBannerInfo(this);
         int linkedCharacterWish = GachaEpitomizedPrefabHelper.resolveChronicleCharacterWish(player);
-        int linkedWeaponWish = GachaEpitomizedPrefabHelper.resolveChronicleWeaponWish(player);
+        int linkedWeaponWish = 0;
         int wishItemId;
         if (this.scheduleId == GachaEpitomizedPrefabHelper.LINKED_WEAPON_SCHEDULE_ID) {
-            wishItemId = linkedWeaponWish > 0 ? linkedWeaponWish : 0;
+            linkedWeaponWish = GachaEpitomizedPrefabHelper.resolveChronicleWeaponWish(player);
+            wishItemId = linkedWeaponWish;
             if (wishItemId > 0) gachaInfo.setWishItemId(wishItemId);
         } else if (this.scheduleId == GachaEpitomizedPrefabHelper.LINKED_CHARACTER_SCHEDULE_ID) {
             wishItemId = linkedCharacterWish > 0 ? linkedCharacterWish : 0;

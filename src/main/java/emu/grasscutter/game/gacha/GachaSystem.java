@@ -590,15 +590,13 @@ public class GachaSystem extends BaseGameSystem {
         }
     }
 
-    private synchronized GetGachaInfoRsp createProto(Player player) {
+    static GetGachaInfoRsp createProto(
+            Player player, Collection<GachaBanner> banners, long currentTime) {
         GetGachaInfoRsp.Builder proto = GetGachaInfoRsp.newBuilder().setGachaRandom(12345);
 
-        long currentTime = System.currentTimeMillis() / 1000L;
-
         int linkedCharWish = GachaEpitomizedPrefabHelper.resolveChronicleCharacterWish(player);
-        int linkedWeaponWish = GachaEpitomizedPrefabHelper.resolveChronicleWeaponWish(player);
         var activeBanners = new ArrayList<GachaBanner>();
-        for (GachaBanner banner : getGachaBanners().values()) {
+        for (GachaBanner banner : banners) {
             if (!banner.isActiveAt(currentTime)) {
                 Grasscutter.getLogger()
                         .debug(
@@ -609,8 +607,14 @@ public class GachaSystem extends BaseGameSystem {
                                 banner.getEndTime());
                 continue;
             }
-            if (banner.getScheduleId() == 5099 && linkedCharWish <= 0
-                    || banner.getScheduleId() == 5098 && linkedWeaponWish <= 0) {
+            if (banner.getScheduleId() == GachaEpitomizedPrefabHelper.LINKED_CHARACTER_SCHEDULE_ID
+                    && linkedCharWish <= 0) {
+                continue;
+            }
+            // Resolving a legacy weapon wish can move it out of the shared Chronicle record.
+            // Only an active linked weapon schedule should request that move.
+            if (banner.getScheduleId() == GachaEpitomizedPrefabHelper.LINKED_WEAPON_SCHEDULE_ID
+                    && GachaEpitomizedPrefabHelper.resolveChronicleWeaponWish(player) <= 0) {
                 continue;
             }
             activeBanners.add(banner);
@@ -624,14 +628,14 @@ public class GachaSystem extends BaseGameSystem {
             Grasscutter.getLogger()
                     .warn(
                             "[Gacha] No banner is currently active - the wish screen will be empty. Check the beginTime/endTime of the {} banner(s) in Banners.json.",
-                            getGachaBanners().size());
+                            banners.size());
         }
 
         return proto.build();
     }
 
-    public GetGachaInfoRsp toProto(Player player) {
-        return createProto(player);
+    public synchronized GetGachaInfoRsp toProto(Player player) {
+        return createProto(player, getGachaBanners().values(), System.currentTimeMillis() / 1000L);
     }
 
     private class BannerPools {
