@@ -1957,6 +1957,8 @@ public class Player implements PlayerHook, FieldFetch {
         awaitLoad("quests", questsLoad);
         awaitLoad("battle pass", battlePassLoad);
         awaitLoad("daily tasks", dailyTasksLoad);
+        // Inventory postLoad can run before the quest loader.
+        if (getAvatars() != null) getAvatars().refreshQuestProudSkills(0);
     }
 
     private void awaitLoad(String what, java.util.concurrent.Future<?> load) {

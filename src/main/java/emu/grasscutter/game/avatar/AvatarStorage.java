@@ -16,6 +16,7 @@ import emu.grasscutter.server.packet.send.PacketAvatarEquipChangeNotify;
 import emu.grasscutter.server.packet.send.PacketAvatarFlycloakChangeNotify;
 import emu.grasscutter.server.packet.send.PacketAvatarTraceEffectChangeNotify;
 import emu.grasscutter.server.packet.send.PacketAvatarWeaponSkinDataNotify;
+import emu.grasscutter.server.packet.send.PacketProudSkillChangeNotify;
 import emu.grasscutter.server.packet.send.PacketSceneEntityUpdateNotify;
 import emu.grasscutter.server.packet.send.PacketSceneTeamUpdateNotify;
 import it.unimi.dsi.fastutil.ints.Int2ObjectMap;
@@ -290,6 +291,29 @@ public class AvatarStorage extends BasePlayerManager implements Iterable<Avatar>
         }
 
         this.setLoaded(true);
+    }
+
+    /** Recheck only newly eligible passives. A zero quest ID reconciles parallel login loads. */
+    public void refreshQuestProudSkills(int finishedQuest) {
+        for (var avatar : this) {
+            var depot = GameData.getAvatarSkillDepotDataMap().get(avatar.getSkillDepotId());
+            if (depot == null || depot.getSpecialProudSkillOpens() == null) continue;
+            for (var open : depot.getSpecialProudSkillOpens()) {
+                if (open == null || !open.hasQuestRequirements()
+                        || (finishedQuest != 0 && !open.getQuestIds().contains(finishedQuest))) continue;
+                int skill = open.getProudSkillGroupId() * 100 + 1;
+                if (!avatar.getProudSkillList().contains(skill)
+                        && GameData.getProudSkillDataMap().containsKey(skill)
+                        && ProudSkillUnlockRequirements.areSatisfied(getPlayer(), open)) {
+                    avatar.recalcStats(true);
+                    if (finishedQuest > 0 && getPlayer().hasSentLoginPackets()
+                            && avatar.getProudSkillList().contains(skill)) {
+                        getPlayer().sendPacket(new PacketProudSkillChangeNotify(avatar));
+                    }
+                    break;
+                }
+            }
+        }
     }
 
     public void postLoad() {
