@@ -4,6 +4,7 @@ import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.binout.ScenePointEntry;
 import emu.grasscutter.data.common.PointData;
 import emu.grasscutter.data.excels.dungeon.DungeonData;
+import emu.grasscutter.game.dungeons.enums.DungeonStateType;
 import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo;
 import emu.grasscutter.net.proto.DungeonEntryInfoRspOuterClass.DungeonEntryInfoRsp;
@@ -54,10 +55,14 @@ public class PacketDungeonEntryInfoRsp extends BasePacket {
         }
         var dungeonIds = new LinkedHashSet<Integer>();
         if (pointData.getDungeonIds() != null) {
-            for (int id : pointData.getDungeonIds()) if (id > 0) dungeonIds.add(id);
+            for (int id : pointData.getDungeonIds()) {
+                if (id > 0 && isListedDungeon(id)) dungeonIds.add(id);
+            }
         }
         if (additional != null) {
-            for (Integer id : additional) if (id != null && id > 0) dungeonIds.add(id);
+            for (Integer id : additional) {
+                if (id != null && id > 0 && isListedDungeon(id)) dungeonIds.add(id);
+            }
         }
         var point =
                 DungeonEntryPointInfo.newBuilder()
@@ -68,6 +73,12 @@ public class PacketDungeonEntryInfoRsp extends BasePacket {
             point.addDungeonEntryList(DungeonEntryInfo.newBuilder().setDungeonId(id));
         }
         return point.build();
+    }
+
+    /** Test dungeons must never leak into the client's domain entrance list. */
+    private static boolean isListedDungeon(int dungeonId) {
+        DungeonData data = GameData.getDungeonDataMap().get(dungeonId);
+        return data == null || data.getStateType() != DungeonStateType.DUNGEON_STATE_TEST;
     }
 
     private static int pickRecommend(Collection<Integer> dungeonIds, int playerLevel) {

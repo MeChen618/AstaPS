@@ -17,6 +17,7 @@ public class DungeonData extends GameResource {
 
     @Getter private int sceneId;
     @Getter private int showLevel;
+    @Getter private DungeonStateType stateType;
     private DungeonType type;
     private DungeonSubType subType;
     private DungeonPlayType playType;
