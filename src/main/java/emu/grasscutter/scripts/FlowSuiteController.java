@@ -32,7 +32,10 @@ final class FlowSuiteController {
             if (scripts.isDestroyed() || scripts.getGroupInstanceById(groupId) != instance
                     || instance.getLuaGroup() != group) return false;
             switch (operation) {
-                case SELECT -> instance.setFlowSelectedSuiteId(index);
+                // Flow-only stages never use ordinary ban_refresh. Reuse the persisted
+                // pending target so older builds can round-trip a deferred selection.
+                case SELECT -> instance.setTargetSuiteId(
+                        index == instance.getActiveSuiteId() ? 0 : index);
                 case GO, RESET -> {
                     if (operation == Operation.GO && instance.getActiveSuiteId() == index) return false;
                     scripts.retainFlowBindings(group, suite);
@@ -94,7 +97,7 @@ final class FlowSuiteController {
         instance.getCachedVariables().putAll(suite.flowVariables);
         instance.getCachedGadgetStates().putAll(suite.flowGadgetStates);
         instance.setActiveSuiteId(index);
-        instance.setFlowSelectedSuiteId(index);
+        instance.setTargetSuiteId(0);
     }
 
     private static void prepareMembers(SceneGroupInstance instance, SceneSuite suite) {

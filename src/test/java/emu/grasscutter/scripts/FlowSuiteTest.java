@@ -186,11 +186,13 @@ final class FlowSuiteTest {
     void selectionChangesOnlyTheNextEntryAndRetiresOldMembers() {
         start();
         assertEquals(0, call("die"));
+        assertEquals(3, instance.getTargetSuiteId());
         assertEquals(1, instance.getActiveSuiteId());
         assertNotNull(entity(31));
         assertNull(entity(22));
         attach();
         assertEquals(3, scripts.restoreGroup(instance, 0));
+        assertEquals(0, instance.getTargetSuiteId());
         assertEquals(3, scripts.getVariables(77).get("phase"));
         assertNotNull(entity(11));
         assertNull(entity(21));
@@ -348,13 +350,57 @@ final class FlowSuiteTest {
     @Test
     void staleSelectionFallsBackToTheSavedActiveStage() {
         start();
-        instance.setFlowSelectedSuiteId(100);
+        instance.setTargetSuiteId(100);
         scripts.getVariables(77).put("phase", 83);
         attach();
         assertEquals(1, scripts.restoreGroup(instance, 0));
+        assertEquals(0, instance.getTargetSuiteId());
         assertEquals(83, scripts.getVariables(77).get("phase"));
         assertNotNull(entity(31));
     }
+
+    @Test
+    void selectingCurrentStageCancelsOnlyThePendingTransition() {
+        start();
+        scripts.getVariables(77).put("phase", 92);
+        assertEquals(0, lib.SetFlowSuite(77, 3));
+        assertEquals(0, lib.SetFlowSuite(77, 1));
+        assertEquals(0, instance.getTargetSuiteId());
+        attach();
+        assertEquals(1, scripts.restoreGroup(instance, 0));
+        assertEquals(92, scripts.getVariables(77).get("phase"));
+    }
+
+    @Test
+    void immediateTransitionSupersedesADifferentPendingSelection() {
+        start();
+        assertEquals(0, lib.SetFlowSuite(77, 3));
+        assertEquals(0, lib.GoToFlowSuite(77, 2));
+        assertEquals(0, instance.getTargetSuiteId());
+        attach();
+        assertEquals(2, scripts.restoreGroup(instance, 0));
+        assertEquals(2, scripts.getVariables(77).get("phase"));
+    }
+
+    @Test
+    void ordinaryPendingRefreshIsNeverConsumedAsAFlowSelection() throws Exception {
+        group = load(SCRIPT + """
+                suites = {{gadgets={21},monsters={},triggers={},regions={},ban_refresh=true},
+                          {gadgets={22},monsters={},triggers={},regions={}}}
+                """);
+        assertFalse(group.isFlow());
+        instance = new SceneGroupInstance(group, player);
+        instance.setActiveSuiteId(1);
+        instance.setTargetSuiteId(2);
+        attach();
+        assertEquals(1, scripts.restoreGroup(instance, 0));
+        assertEquals(2, instance.getTargetSuiteId());
+        assertNotNull(entity(21));
+        assertNull(entity(22));
+        assertNotEquals(0, lib.SetFlowSuite(77, 1));
+        assertEquals(2, instance.getTargetSuiteId());
+    }
+
     @Test
     void resetWithTheInitialStageAlreadyActive() {
         start();
@@ -364,5 +410,18 @@ final class FlowSuiteTest {
         assertEquals(101, ((EntityGadget) entity(21)).getState());
         assertNull(entity(22));
         assertNull(entity(11));
+    }
+
+    @Test
+    void explicitRefreshOfCurrentStageAlsoRetiresExtras() {
+        start();
+        assertEquals(0, call("extra"));
+        assertNotNull(entity(22));
+        assertTrue(scripts.refreshGroupSuite(77, 1));
+        assertEquals(1, instance.getActiveSuiteId());
+        assertEquals(101, ((EntityGadget) entity(21)).getState());
+        assertNull(entity(22));
+        assertNull(entity(11));
+        assertEquals(0, scene.kills);
     }
 }

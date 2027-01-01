@@ -19,8 +19,6 @@ public final class SceneGroupInstance {
     @Getter private transient SceneGroup luaGroup;
     @Getter @Setter private int targetSuiteId;
     @Getter @Setter private int activeSuiteId;
-    /** A SetFlowSuite request changes the next load, not the current set of entities. */
-    @Getter @Setter private int flowSelectedSuiteId;
     @Getter private Set<Integer> deadEntities; // Config_ids
     // Explicit Lua gadget removal must survive later group loads. Ordinary
     // combat kills retain their pre-existing oneoff/persistent spawn policy.

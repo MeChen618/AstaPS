@@ -299,10 +299,13 @@ public class SceneScriptManager {
         var group = instance.getLuaGroup();
         int savedSuite = instance.getActiveSuiteId();
         boolean flow = group != null && group.isFlow();
-        int selected = instance.getFlowSelectedSuiteId();
-        if (flow && overrideSuite == 0 && selected != savedSuite
-                && group.getSuiteByIndex(selected) != null)
-            return refreshGroup(instance, selected, false);
+        if (flow && overrideSuite == 0) {
+            int selected = instance.getTargetSuiteId();
+            if (selected != savedSuite && group.getSuiteByIndex(selected) != null)
+                return refreshGroup(instance, selected, false);
+            // Ignore a stale target without resetting progress in the saved stage.
+            instance.setTargetSuiteId(0);
+        }
         if (getScene() != null
                 && (getScene().getSceneType() == SceneType.SCENE_WORLD || flow)
                 && overrideSuite == 0
@@ -445,16 +448,12 @@ public class SceneScriptManager {
         // only the active suite misses those members and leaves stale gadget states.
         // As with ordinary refreshes, the caller owns persistence.
         var group = targetGroupInstance.getLuaGroup();
-        boolean resetFlow = group != null && group.isFlow() && suiteId == 0;
-        if (resetFlow) {
-            suiteId = group.findInitSuiteIndex(0);
-            if (suiteId <= 0) return false;
-        }
-        if (group != null && group.isFlow() && suiteId > 0
-                && (resetFlow || targetGroupInstance.getActiveSuiteId() != suiteId)) {
+        if (group != null && group.isFlow()) {
+            if (suiteId == 0) suiteId = group.findInitSuiteIndex(0);
+            // An explicit refresh can also select the same stage. Unlike a Lua
+            // GoToFlowSuite call, it must still reconcile live extra members.
             return FlowSuiteController.apply(this, groupId, suiteId, 0,
-                    resetFlow ? FlowSuiteController.Operation.RESET : FlowSuiteController.Operation.GO,
-                    ignored -> {});
+                    FlowSuiteController.Operation.RESET, ignored -> {});
         }
         Grasscutter.getLogger().debug("Refreshing group {} suite {}", groupId, suiteId);
         suiteId =
