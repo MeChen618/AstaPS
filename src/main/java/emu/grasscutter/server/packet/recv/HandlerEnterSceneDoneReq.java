@@ -182,5 +182,6 @@ public class HandlerEnterSceneDoneReq extends PacketHandler {
         }
         emu.grasscutter.game.quest.AmberFlightExamSupport.onSceneLoaded(player);
         emu.grasscutter.game.quest.MondstadtStoryQuestSupport.onSceneLoaded(player);
+        emu.grasscutter.game.quest.LiyueWangshuMonsterRecovery.onSceneLoaded(player);
     }
 }
