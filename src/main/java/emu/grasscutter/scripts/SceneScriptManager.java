@@ -65,6 +65,10 @@ public class SceneScriptManager {
     private final Set<SceneTrigger> ongoingTriggers;
     private final Map<String, Set<SceneTrigger>> triggersByGroupScene;
     private final Map<Integer, Set<Pair<String, Integer>>> activeGroupTimers;
+
+    /** Runtime-only suites added on top of the active suite by AddExtraGroupSuite. */
+    private final Map<Integer, Set<Integer>> extraGroupSuites = new ConcurrentHashMap<>();
+
     private final LiyueCloudDungeonTimers liyueDungeonTimers = new LiyueCloudDungeonTimers(this);
     private CompletableFuture<Void> liyueFireEvents = CompletableFuture.completedFuture(null);
     private final Map<Integer, CompletableFuture<Void>> amberQuestEvents = new HashMap<>();
@@ -316,6 +320,7 @@ public class SceneScriptManager {
             // The previous scene's entities/triggers are gone. Recreate the saved suite,
             // without resetting variables or refresh timestamps. Keep the loader's
             // existing refresh notification so scripts can initialize their runtime hooks.
+            removeExtraGroupSuites(group, instance);
             addGroupSuite(instance, group.getSuiteByIndex(savedSuite));
             callEvent(new ScriptArgs(instance.getGroupId(), EventType.EVENT_GROUP_REFRESH));
             return savedSuite;
@@ -395,8 +400,12 @@ public class SceneScriptManager {
             // Lua and quest refreshes share this path, including zero and same-stage resets.
             // Keep the common variable, timestamp and EVENT_GROUP_REFRESH handling below.
             FlowSuiteController.reconcile(this, groupInstance, suiteIndex, suiteData, entitiesAdded, true);
+            extraGroupSuites.remove(group.id);
         } else {
             groupInstance.setTargetSuiteId(0);
+            // A refresh replaces the whole group state: extra suites from the previous
+            // stage must not leak triggers, regions or entities into the next stage.
+            removeExtraGroupSuites(group, groupInstance);
             if (prevSuiteData != null) removeGroupSuite(group, prevSuiteData);
             this.addGroupSuite(groupInstance, suiteData, entitiesAdded);
         }
@@ -1018,6 +1027,7 @@ public class SceneScriptManager {
     public void unregisterGroup(SceneGroup group) {
         if (LiyueCloudDungeonSupport.isTimerGroup(getScene(), group.id))
             liyueDungeonTimers.cancelGroup(group.id);
+        this.extraGroupSuites.remove(group.id);
         this.sceneGroups.remove(group.id);
         this.sceneGroupsInstances.values().removeIf(i -> i.getLuaGroup().equals(group));
         this.cachedSceneGroupsInstances.values().stream()
@@ -1081,6 +1091,47 @@ public class SceneScriptManager {
         this.addGroupSuite(groupInstance, suite, null);
     }
 
+    /** Add an extra suite and remember it so the next group refresh retires its members. */
+    void addExtraGroupSuite(SceneGroupInstance groupInstance, int suiteId, SceneSuite suite) {
+        addGroupSuite(groupInstance, suite);
+        var group = groupInstance.getLuaGroup();
+        if (group != null && !group.isFlow() && suiteId > 0) {
+            extraGroupSuites
+                    .computeIfAbsent(group.id, ignored -> ConcurrentHashMap.newKeySet())
+                    .add(suiteId);
+        }
+    }
+
+    Set<Integer> getExtraGroupSuites(int groupId) {
+        var suites = extraGroupSuites.get(groupId);
+        return suites == null ? Set.of() : Set.copyOf(suites);
+    }
+
+    private static int suiteIndex(SceneGroup group, SceneSuite suite) {
+        if (group == null || suite == null || group.suites == null) return 0;
+        return group.suites.indexOf(suite) + 1;
+    }
+
+    private void untrackExtraGroupSuite(int groupId, int suiteId) {
+        if (suiteId <= 0) return;
+        extraGroupSuites.computeIfPresent(
+                groupId,
+                (ignored, suites) -> {
+                    suites.remove(suiteId);
+                    return suites.isEmpty() ? null : suites;
+                });
+    }
+
+    private void removeExtraGroupSuites(SceneGroup group, SceneGroupInstance groupInstance) {
+        var extraSuites = extraGroupSuites.remove(group.id);
+        if (extraSuites == null || extraSuites.isEmpty()) return;
+        for (int suiteId : extraSuites) {
+            if (suiteId <= 0 || suiteId == groupInstance.getActiveSuiteId()) continue;
+            var extraSuite = group.getSuiteByIndex(suiteId);
+            if (extraSuite != null) removeGroupSuite(group, extraSuite);
+        }
+    }
+
     public void addGroupSuite(
             SceneGroupInstance groupInstance, SceneSuite suite, List<GameEntity> entities) {
         var group = groupInstance.getLuaGroup();
@@ -1122,6 +1173,7 @@ public class SceneScriptManager {
     }
 
     public void removeGroupSuite(SceneGroup group, SceneSuite suite) {
+        untrackExtraGroupSuite(group.id, suiteIndex(group, suite));
         deregisterTrigger(suite.sceneTriggers);
         removeMonstersInGroup(group, suite);
         removeGadgetsInGroup(group, suite);
@@ -1131,6 +1183,7 @@ public class SceneScriptManager {
     }
 
     public void killGroupSuite(SceneGroup group, SceneSuite suite) {
+        untrackExtraGroupSuite(group.id, suiteIndex(group, suite));
         deregisterTrigger(suite.sceneTriggers);
 
         killMonstersInGroup(group, suite);
@@ -2006,6 +2059,7 @@ public class SceneScriptManager {
         sceneGroupsInstances.clear();
         cachedSceneGroupsInstances.clear();
         loadedGroupSetPerBlock.clear();
+        extraGroupSuites.clear();
         variables.clear();
     }
 }
