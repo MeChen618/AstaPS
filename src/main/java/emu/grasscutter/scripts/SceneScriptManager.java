@@ -320,7 +320,15 @@ public class SceneScriptManager {
             callEvent(new ScriptArgs(instance.getGroupId(), EventType.EVENT_GROUP_REFRESH));
             return savedSuite;
         }
-        return refreshGroup(instance, overrideSuite, false);
+        int result = refreshGroup(instance, overrideSuite, false);
+        if (result == 0
+                && overrideSuite > 0
+                && (group == null || !group.isFlow())
+                && instance.getActiveSuiteId() != overrideSuite
+                && instance.getTargetSuiteId() == overrideSuite) {
+            result = refreshGroup(instance, overrideSuite, false);
+        }
+        return result;
     }
 
     public void refreshGroup(SceneGroupInstance groupInstance) {
@@ -384,7 +392,7 @@ public class SceneScriptManager {
 
         if (waitForOne
                 && (groupInstance.getTargetSuiteId() == 0
-                        || prevSuiteIndex != groupInstance.getTargetSuiteId())) {
+                        || groupInstance.getTargetSuiteId() != suiteIndex)) {
             groupInstance.setTargetSuiteId(suiteIndex);
             Grasscutter.getLogger()
                     .debug("Group {} suite {} wating one more refresh", group.id, suiteIndex);
@@ -449,11 +457,19 @@ public class SceneScriptManager {
                 && (isDestroyed() || group.id != groupId
                         || getGroupInstanceById(groupId) != targetGroupInstance)) return false;
         Grasscutter.getLogger().debug("Refreshing group {} suite {}", groupId, suiteId);
+        int requestedSuite = suiteId;
         suiteId =
                 refreshGroup(
                         targetGroupInstance,
                         suiteId,
                         false); // If suiteId is zero, the value of suiteId changes
+        if (suiteId == 0
+                && requestedSuite > 0
+                && (group == null || !group.isFlow())
+                && targetGroupInstance.getActiveSuiteId() != requestedSuite
+                && targetGroupInstance.getTargetSuiteId() == requestedSuite) {
+            suiteId = refreshGroup(targetGroupInstance, requestedSuite, false);
+        }
         if (group != null && group.isFlow() && suiteId <= 0) return false;
         scene.broadcastPacket(new PacketGroupSuiteNotify(groupId, suiteId));
 

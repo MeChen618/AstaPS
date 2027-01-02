@@ -7,7 +7,7 @@ import emu.grasscutter.game.world.SceneGroupInstance;
 import emu.grasscutter.server.packet.send.PacketGroupSuiteNotify;
 import java.util.concurrent.ThreadLocalRandom;
 
-/** Scene-load overrides only for MQ1008's task amber/NPC and MQ1009's three offerings. */
+/** Scene-load overrides for MQ1003's hunter group, MQ1008's amber/NPC and MQ1009's offerings. */
 public final class LiyueSceneGroupRecovery {
     private LiyueSceneGroupRecovery() {}
 
@@ -48,6 +48,9 @@ public final class LiyueSceneGroupRecovery {
                                             .getCurrentProgress(String.valueOf(group))
                                     < 1;
             return pending ? 2 : 1;
+        }
+        if (group == 133104424) {
+            return LiyueWangshuMonsterRecovery.suiteFor(activeMain(scene, 1003));
         }
         if (group != 133103908 && group != 133103907) return 0;
         var main = activeMain(scene, 1008);
